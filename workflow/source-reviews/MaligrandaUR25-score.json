@@ -1,0 +1,175 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical inequalities across Secs. 2 and 4 (Eqs. 5-25, 32-36) on general complex inner product spaces AND all three canonical three-level analytical models in Sec. 3 & Appendix A (Eqs. 26-31, including the exact universal collapse of all eight bounds to 1 at phi = pi/2 in Fig. 2) are proved unconditionally from first principles. Three printing typos (e001 in Eq. 36 U^perp, e002 in Eqs. 29/31 conjugate phase, e003 in App. A.2 sign swap / p. 8 remark) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality": {
+              "coverage": "full",
+              "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds": {
+              "coverage": "full",
+              "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds": {
+              "coverage": "full",
+              "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25": {
+              "coverage": "full",
+              "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21": {
+              "coverage": "full",
+              "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23": {
+              "coverage": "full",
+              "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq": {
+              "coverage": "full",
+              "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14": {
+              "coverage": "full",
+              "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18": {
+              "coverage": "full",
+              "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm": {
+              "coverage": "full",
+              "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality": {
+              "coverage": "full",
+              "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds": {
+              "coverage": "full",
+              "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35": {
+              "coverage": "full",
+              "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected": {
+              "coverage": "full",
+              "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_oscillating_field_analytical_and_bounds": {
+              "coverage": "full",
+              "note": "Exact analytical evaluation and all four bound families for Sec. 3.1 / App. A.1 oscillating field (Eqs. 26-27)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_analytical_and_bounds": {
+              "coverage": "full",
+              "note": "Exact analytical evaluation and all four bound families for Sec. 3.2 / App. A.2 spin-1 SU(2) (Eqs. 28-29)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_universal_saturation_pi_div_two": {
+              "coverage": "full",
+              "note": "Exact universal collapse of all eight bounds L_1..L_4 = U_1..U_4 = 1 at phi = pi/2 for all theta and s = +/-1 (Fig. 2)."
+            },
+            "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3_su11_analytical_and_bounds": {
+              "coverage": "full",
+              "note": "Exact analytical evaluation and all four bound families for Sec. 3.3 / App. A.3 two-mode SU(1,1) (Eqs. 30-31)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Maligranda's triangle inequality refinement (Eq. 5) and norm-squared/projected bounds (Eqs. 6-12); all four two-observable covariance- and commutator-sensitive forward and reverse uncertainty families and combined form (Eqs. 13-25); Kato-Saito-Tamura multi-observable generalization (Eqs. 32-36 with Eq. 36 U^perp correction); and complete analytical evaluations and bounds for all three Sec. 3 / Appendix A canonical examples (Eqs. 26-31, Figs. 1-3)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (5)-(12) assert Maligranda's refinement of the triangle inequality and derived sum-of-squares bounds."
+      },
+      "c002": {
+        "math": "Eqs. (13)-(25) assert four families of covariance- and commutator-sensitive forward and reverse variance-sum uncertainty relations and their combined min/max form."
+      },
+      "c003": {
+        "math": "Eqs. (32)-(36) assert multi-vector and multi-observable forward and reverse uncertainty bounds via Kato-Saito-Tamura's inequality."
+      },
+      "c004": {
+        "math": "Sec. 3 & Appendix A Eqs. (26)-(31) assert exact variances, covariances, commutators, orthogonal projections, and bound evaluations for oscillating-field, spin-1 SU(2), and SU(1,1) models, including universal collapse at phi = pi/2 in Fig. 2."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eqs. (5)-(12) against fixed arXiv:2508.02036v1 pp. 2-3; proved unconditionally on arbitrary normed / inner product spaces."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Eqs. (13)-(25) against fixed arXiv:2508.02036v1 pp. 3-5; proved all four families and combined min/max bound unconditionally."
+      },
+      "c003": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Eqs. (32)-(36) against fixed arXiv:2508.02036v1 pp. 10-11; certified min->max typo e001 in Eq. (36) U^perp via disjoint witness and proved corrected Eq. (36)."
+      },
+      "c004": {
+        "errata": [
+          "e002",
+          "e003"
+        ],
+        "test": "Verified Sec. 3 & Appendix A Eqs. (26)-(31) against fixed arXiv:2508.02036v1 pp. 5-10, 12-13; proved all three analytical models and exact phi = pi/2 collapse of all eight bounds to 1, certifying conjugate-phase typo e002 and App. A.2 sign-swap / p. 8 remark typo e003."
+      }
+    },
+    "contributions": {
+      "Sec. 2 Eqs. (5)-(12): Maligranda's triangle inequality refinement and norm-squared / projected bounds": [
+        "c001"
+      ],
+      "Sec. 3 & Appendix A Eqs. (26)-(31), Figs. 1-3: oscillating-field, spin-1 SU(2), and two-mode SU(1,1) analytical evaluations and universal phi = pi/2 saturation": [
+        "c004"
+      ],
+      "Sec. 4 Eqs. (32)-(36): Kato-Saito-Tamura multi-observable forward and reverse uncertainty relations": [
+        "c003"
+      ],
+      "Secs. 2.1-2.3 Eqs. (13)-(25): four covariance- and commutator-sensitive two-observable forward and reverse uncertainty families and combined min/max bound": [
+        "c002"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+  "paper_id": "MaligrandaUR25",
+  "source_sha256": "0983ac87ca2c4e117729bd36e300d29b100c39c037ff45875005870498760a6c"
+}

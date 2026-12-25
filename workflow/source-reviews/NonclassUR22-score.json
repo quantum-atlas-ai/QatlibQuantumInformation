@@ -1,0 +1,174 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All theoretical claims across the main text and Appendices A, B, C, and D of arXiv:2207.11779v2 are proved unconditionally from first principles. Two confirmed source typos (e001 in App. D Eq. D5 and e002 in App. C p. 11 threshold inequality direction) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonclassUR22.appendixD_certainty_and_state_dependent_relations": {
+              "coverage": "full",
+              "note": "Appendix D repaired certainty identities, Eq. (D4) certainty relations, and state-dependent variance relation."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.depolarized_zx_eq4": {
+              "coverage": "full",
+              "note": "Depolarized qubit ZX trade-off <X>^2 + <Z>^2 <= (1-eta)^2 (Eq. 4)."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xyz_ge_two": {
+              "coverage": "full",
+              "note": "Qubit variance bound Var(X) + Var(Y) + Var(Z) >= 2."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xz_ge_one": {
+              "coverage": "full",
+              "note": "Qubit variance bound Var(X) + Var(Z) >= 1."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_xyz_eq2": {
+              "coverage": "full",
+              "note": "Qubit XYZ trade-off <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2)."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_zx_eq1": {
+              "coverage": "full",
+              "note": "Qubit ZX trade-off <X>^2 + <Z>^2 <= 1 (Eq. 1)."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonclassUR22.appendixB_ref41_eight_facets_equiv": {
+              "coverage": "full",
+              "note": "Proves exact equivalence of Appendix B Ref. [41]'s eight facets Eqs. (B1a)-(B1h) with |<X>| + |<Z>| <= 1."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.four_ontic_bound": {
+              "coverage": "full",
+              "note": "Linear certificate establishing |<X>_1| + |<Z>_1| <= 1 on four deterministic ontic states."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12": {
+              "coverage": "full",
+              "note": "Main result Eq. (12): |<X>_1| + |<Z>_1| <= 1 for any finite preparation-noncontextual model."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12_measurable": {
+              "coverage": "full",
+              "note": "Lifts Eq. (12) |<X>_1| + |<Z>_1| <= 1 to arbitrary measurable ontic spaces (Omega, mu)."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_saturates": {
+              "coverage": "full",
+              "note": "Tightness family Eqs. (A35)-(A38) saturates Eq. (12)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonclassUR22.orbit_eq11": {
+              "coverage": "full",
+              "note": "Operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) for qubit A_21-orbits (Eq. 11)."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_theory_no_noncontextual_model": {
+              "coverage": "full",
+              "note": "Impossibility of a preparation-noncontextual ontological model for qubit theory."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.qubit_violation": {
+              "coverage": "full",
+              "note": "Maximal quantum violation |<X>| + |<Z>| = sqrt(2) at Bloch vector (1/sqrt(2), 0, 1/sqrt(2))."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonclassUR22.appendixB_ref41_eight_facets_equiv": {
+              "coverage": "full",
+              "note": "Proves exact equivalence of Appendix B Ref. [41]'s eight facets Eqs. (B1a)-(B1h) with |<X>| + |<Z>| <= 1."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.appendixC_three_obs_octahedral_bound_and_foil_theories": {
+              "coverage": "full",
+              "note": "Appendix C Eq. (C7) on arbitrary measurable ontic spaces, 8-state qubit A_31-orbit, depolarized Eq. (C2) & threshold eta >= 1 - 1/sqrt(3), and quantum sqrt(3) violation."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.eight_ontic_bound_eqC7": {
+              "coverage": "full",
+              "note": "Three-measurement octahedral bound Eq. (C7) on 8 deterministic ontic states."
+            },
+            "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12_measurable": {
+              "coverage": "full",
+              "note": "Lifts Eq. (12) |<X>_1| + |<Z>_1| <= 1 to arbitrary measurable ontic spaces (Omega, mu)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Qubit Pauli expectation, variance, depolarized, and Appendix D certainty relations (Eqs. 1-2, 4, D4-D5); preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 (Eq. 12) for both finite and arbitrary measurable ontic spaces with tight family (Eqs. A35-A38) and Appendix B Ref. [41] equivalence (Eqs. B1-B2); qubit A_21-orbit (Eqs. 10-11), sqrt(2) violation and no-go theorem; and Appendix C three-measurement octahedral bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Eq. C7) on finite and measurable ontic spaces with 8-state qubit orbit, depolarized threshold eta >= 1 - 1/sqrt(3), and quantum sqrt(3) violation."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (1)-(2), (4), and Appendix D assert qubit Bloch/variance/depolarized bounds and certainty relations C_X^2 + C_Y^2 + C_Z^2 <= 2, C_X^2 + C_Z^2 <= 3/2."
+      },
+      "c002": {
+        "math": "Eq. (12) and Appendix A assert |<X>_1| + |<Z>_1| <= 1 for preparation-noncontextual models realizing an A_21-orbit and tightness via Eqs. (A35)-(A38)."
+      },
+      "c003": {
+        "math": "Eqs. (10)-(12) assert qubit A_21-orbit operational equivalence, maximal violation sqrt(2) > 1, and nonexistence of a preparation-noncontextual model for qubit theory."
+      },
+      "c004": {
+        "math": "Appendices B-C assert arbitrary measurable ontic-space generalization, Ref. [41] eight-facet equivalence (Eqs. B1-B2), octahedral bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Eq. C7), depolarized threshold, and quantum sqrt(3) violation."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Eqs. (1)-(2), (4), and Appendix D against fixed arXiv:2207.11779v2 pp. 1-3, 12-13; proved repaired certainty identities and Eq. (D4), certifying Eq. (D5) typo e001."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Eq. (12) and Appendix A against fixed arXiv:2207.11779v2 pp. 4-5, 7-9; proved for both finite and arbitrary measurable ontic spaces."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Eqs. (10)-(12) against fixed arXiv:2207.11779v2 pp. 4-5; proved qubit A_21-orbit, sqrt(2) violation, and no-go theorem."
+      },
+      "c004": {
+        "errata": [
+          "e002"
+        ],
+        "test": "Verified Appendices B-C against fixed arXiv:2207.11779v2 pp. 9-12; proved arbitrary measurable Eq. (12) and Eq. (C7), Ref. [41] equivalence, 8-state qubit orbit, and corrected depolarized threshold eta >= 1 - 1/sqrt(3), certifying p. 11 threshold-direction typo e002."
+      }
+    },
+    "contributions": {
+      "Main text & Appendices B-C Eqs. (B1)-(B2), (C1)-(C7): arbitrary measurable ontic spaces, Ref. [41] eight-facet equivalence, and three-measurement octahedral bound Eq. (C7) with foil theories": [
+        "c004"
+      ],
+      "Main text Eq. (12) & Appendix A Eqs. (A1)-(A38): preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 and saturating family": [
+        "c002"
+      ],
+      "Main text Eqs. (1)-(2), (4) & Appendix D Eqs. (D4)-(D5): qubit Pauli expectation, variance, depolarized, and certainty relations": [
+        "c001"
+      ],
+      "Main text Eqs. (10)-(12): qubit A_21-orbit operational equivalence, sqrt(2) violation, and no-go theorem": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+  "paper_id": "NonclassUR22",
+  "source_sha256": "5b0d53204320c109376506d819426b72b7d7c798bae2dc9e7250b6ccfb832b3c"
+}

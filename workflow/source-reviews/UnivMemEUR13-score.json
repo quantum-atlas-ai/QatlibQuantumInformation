@@ -1,0 +1,160 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All theoretical theorems (Lemma 1, Eq. 11, Theorem 1 in general POVM and non-degenerate forms), Werner-state strict separation theorems (Secs. 2.1.1-2.1.2), and all analytical Sec. 3 open-system dynamical equations (Bell-diagonal Eq. 22, amplitude damping Eqs. 25-30, phase damping Eq. 33, random external field revival Eq. 46, and sudden transition at t_s = -log(3/5)/(2 gamma) Eq. 48) are proved unconditionally from first principles. Four confirmed source printing typos (e001-e004) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9": {
+              "coverage": "full",
+              "note": "Lemma 1 Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8": {
+              "coverage": "full",
+              "note": "Lemma 1 Eqs. (6), (8)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c": {
+              "coverage": "full",
+              "note": "Single-POVM inequality Eq. (7)."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11": {
+              "coverage": "full",
+              "note": "Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat": {
+              "coverage": "full",
+              "note": "Generalized POVM Theorem 1."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10": {
+              "coverage": "full",
+              "note": "Theorem 1 Eqs. (10), (12) in bits."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.1 two-qubit Werner comparison."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.1 strict improvement."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.2 two-qutrit Werner strict improvement over Pati bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.eq22_bell_diagonal_properties": {
+              "coverage": "full",
+              "note": "Sec. 3 Eq. (22) Bell-diagonal state properties and positivity."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.sec311_amplitude_damping_dynamics": {
+              "coverage": "full",
+              "note": "Sec. 3.1.1 local AD CPTP channel, exact Eq. (25) X-state, Eq. (26) concurrence, and Eqs. (28)-(30)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.sec312_phase_damping_dynamics": {
+              "coverage": "full",
+              "note": "Sec. 3.1.2 unital local PD CPTP channel and exact Eq. (33) Bell-diagonal contraction."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.sec322_random_field_revival_dynamics": {
+              "coverage": "full",
+              "note": "Sec. 3.2.2 unital Eq. (46) random-field channel and exact cyclic revival cos^2(2 g t)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.sec331_sudden_transition_dynamics": {
+              "coverage": "full",
+              "note": "Sec. 3.3.1 Eq. (48) phase-flip evolution and sharp sudden transition at t_s = -log(3/5)/(2 gamma)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Measurement entropy lower bound Lemma 1 (Eqs. 6-9), post-measurement conditional entropy identity Eq. (11), universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12), analytical two-qubit and two-qutrit Werner-state separations (Secs. 2.1.1-2.1.2), and analytical Sec. 3 Bell-diagonal open-system decoherence dynamics under local amplitude damping, phase damping, random external field revivals, and phase-flip sudden transition (Eqs. 22-48)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. 2 Lemma 1 Eqs. (6)-(9) assert H(Lambda_1) + H(Lambda_2) >= 2 S(rho) + log(1/(c_1 c_2)) and H(X) + H(Z) >= 2 S(rho)."
+      },
+      "c002": {
+        "math": "Sec. 2 Theorem 1 Eqs. (10)-(12) assert S(X|B) = H(X) - I(rho_AB | X) and S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB)."
+      },
+      "c003": {
+        "math": "Secs. 2.1.1-2.1.2 assert strict superiority of the universal bound over Berta's bound on two-qubit Werner states and over Pati's bound log_2 3 on two-qutrit Werner states for all f in (0, 1]."
+      },
+      "c004": {
+        "math": "Sec. 3 Eqs. (22)-(48) assert exact Bell-diagonal channel evolutions under local amplitude damping (Eqs. 25-30), local phase damping (Eq. 33), random external field cyclic revivals (Eq. 46), and phase-flip sudden transition at t_s = -log(3/5)/(2 gamma) (Eq. 48)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Lemma 1 Eqs. (6)-(9) against fixed arXiv:1302.1011v1 p. 4; proved unconditionally."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Theorem 1 Eqs. (10)-(12) against fixed arXiv:1302.1011v1 pp. 4-5; proved unconditionally in both general POVM and non-degenerate forms."
+      },
+      "c003": {
+        "errata": [
+          "e004"
+        ],
+        "test": "Verified Secs. 2.1.1-2.1.2 against fixed arXiv:1302.1011v1 pp. 5-7; proved strict Werner separations and certified Sec. 2.1.1 p. 5 missing '2 S(A|B) +' label typo e004."
+      },
+      "c004": {
+        "errata": [
+          "e001",
+          "e002",
+          "e003"
+        ],
+        "test": "Verified Sec. 3 Eqs. (22)-(48) against fixed arXiv:1302.1011v1 pp. 7-13; proved exact AD, PD, random-field revival, and phase-flip sudden-transition evolutions while certifying Kraus/gate printing typos e001 (Eq. 24), e002 (Eq. 32), and e003 (Eq. 47)."
+      }
+    },
+    "contributions": {
+      "Sec. 2 Lemma 1, Eqs. (6)-(9): single- and two-POVM measurement entropy lower bounds": [
+        "c001"
+      ],
+      "Sec. 2 Theorem 1, Eqs. (10)-(12): post-measurement conditional entropy identity and universal memory- and discord-assisted EUR": [
+        "c002"
+      ],
+      "Sec. 3 Eqs. (22)-(48): analytical Bell-diagonal open-system dynamics under amplitude damping, phase damping, random external field revivals, and phase-flip sudden transition": [
+        "c004"
+      ],
+      "Secs. 2.1.1-2.1.2: strict improvement over Berta's bound on two-qubit Werner states and Pati's bound on two-qutrit Werner states": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+  "paper_id": "UnivMemEUR13",
+  "source_sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132"
+}

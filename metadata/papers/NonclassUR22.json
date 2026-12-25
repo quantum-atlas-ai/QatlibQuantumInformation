@@ -1,8 +1,5 @@
 {
-  "doi": "10.1103/physrevlett.129.240401",
-  "id": "NonclassUR22",
-  "cite_key": "NonclassUR22",
-  "title": "What is nonclassical about uncertainty relations?",
+  "arxiv_id": "2207.11779",
   "authors": [
     "Lorenzo Catani",
     "Matthew Leifer",
@@ -10,735 +7,42 @@
     "David Schmid",
     "Robert W. Spekkens"
   ],
-  "year": "2022",
-  "arxiv_id": "2207.11779",
-  "venue": "Phys. Rev. Lett. 129, 240401 (2022)",
-  "summary": "Formalizes the qubit Pauli trade-off relations (Eqs. 1-2, 4), the main preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 (Eq. 12) for arbitrary finite ontic state spaces via fine-graining to four deterministic regions, the saturating family (Eqs. A35-A38), the qubit A_21-orbit (Eqs. 10-11), the maximal sqrt(2) violation, and the resulting no-go theorem; infinite measurable ontic spaces and Appendices B-C extensions remain open.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2207.11779v2",
-    "version": "v2",
-    "sha256": "5b0d53204320c109376506d819426b72b7d7c798bae2dc9e7250b6ccfb832b3c"
-  },
+  "cite_key": "NonclassUR22",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Eqs. (1)-(2), (4), Appendix D",
-      "statement": "For every qubit density matrix, <X>^2 + <Z>^2 <= 1 (Eq. 1), <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2), the variance bounds Var(X)+Var(Z) >= 1 and Var(X)+Var(Y)+Var(Z) >= 2 hold, and depolarizing by eta yields <X>^2 + <Z>^2 <= eta^2 (Eq. 4).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For every qubit density matrix, <X>^2 + <Z>^2 <= 1 (Eq. 1), <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2), the variance bounds Var(X)+Var(Z) >= 1 and Var(X)+Var(Y)+Var(Z) >= 2 hold, and depolarizing by eta yields <X>^2 + <Z>^2 <= eta^2 (Eq. 4)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Eq. (12), Appendix A, Eqs. (A35)-(A38)",
-      "statement": "Any finite-ontic-space preparation-noncontextual ontological model reproducing an A_21-orbit (Eqs. 10-11) obeys |<X>_1| + |<Z>_1| <= 1 (Eq. 12), proved via fine-graining onto four deterministic regions; the one-parameter family Eqs. (A35)-(A38) saturates this bound.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Any finite-ontic-space preparation-noncontextual ontological model reproducing an A_21-orbit (Eqs. 10-11) obeys |<X>_1| + |<Z>_1| <= 1 (Eq. 12), proved via fine-graining onto four deterministic regions; the one-parameter family Eqs. (A35)-(A38) saturates this bound."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Eqs. (10)-(12), Main text",
-      "statement": "Every qubit Bloch vector generates a valid four-state A_21-orbit obeying the operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) (Eq. 11); the state (1/sqrt(2), 0, 1/sqrt(2)) achieves |<X>| + |<Z>| = sqrt(2) > 1, ruling out any finite preparation-noncontextual ontological model.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Every qubit Bloch vector generates a valid four-state A_21-orbit obeying the operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) (Eq. 11); the state (1/sqrt(2), 0, 1/sqrt(2)) achieves |<X>| + |<Z>| = sqrt(2) > 1, ruling out any finite preparation-noncontextual ontological model."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
-      "locator": "General measurable ontic spaces and noise-robust experimental extensions (Main text & Appendices B-C)",
-      "statement": "Extension of Eq. (12) to infinite measurable ontic spaces and noisy/unsharp measurement or three-observable polytopic generalizations.",
-      "aspects": [
-        "math"
-      ]
+      "locator": "Main text & Appendices B-C, Eqs. (B1)-(B2), (C1)-(C7), pp. 8-12",
+      "statement": "Extension of Eq. (12) to arbitrary measurable ontic spaces, exact equivalence with Ref. [41]'s eight linear facets (Appendix B Eqs. B1-B2), and the three-measurement octahedral preparation-noncontextual bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Appendix C Eq. C7) with 8-state qubit A_31-orbit, depolarized qubit threshold eta >= 1 - 1/sqrt(3) (Eq. C2), quantum sqrt(3) violation, and foil theories (Eqs. C1-C7)."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_pauli",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_pauli)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_eq_bloch",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_eq_bloch)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.trace_one_blochScalar",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (trace_one_blochScalar)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_blochVec_le",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_blochVec_le)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.bloch_xyz_le_one",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (bloch_xyz_le_one)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_xyz_eq2",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit XYZ trade-off <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_zx_eq1",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit ZX trade-off <X>^2 + <Z>^2 <= 1 (Eq. 1)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliX_sq",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliX_sq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliY_sq",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliY_sq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliZ_sq",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliZ_sq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_one",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_one)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliX",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliX)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliZ",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliZ)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliY",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliY)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xz_ge_one",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xz_ge_one)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xyz_ge_two",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xyz_ge_two)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitOp_add",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitOp_add)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.smul_qubitOp",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (smul_qubitOp)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_eq_qubitOp",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (one_eq_qubitOp)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarize_qubitOp",
-      "claims": [
-        "c001"
-      ],
-      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (depolarize_qubitOp)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarized_zx_eq4",
-      "claims": [
-        "c001"
-      ],
-      "note": "Depolarized qubit ZX trade-off <X>^2 + <Z>^2 <= eta^2 (Eq. 4)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.onticProb_eq",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (onticProb_eq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.four_ontic_bound",
-      "claims": [
-        "c002"
-      ],
-      "note": "Linear certificate establishing |<X>_1| + |<Z>_1| <= 1 on four deterministic ontic states."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_nonneg",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_sum",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_sum)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respX",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respX)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respZ",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respZ)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sum_two_mul_sub_one",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (sum_two_mul_sub_one)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_exp_gen",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_exp_gen)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nonneg",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_sum",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_sum)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nc",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nc)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12",
-      "claims": [
-        "c002"
-      ],
-      "note": "Main result Eq. (12): |<X>_1| + |<Z>_1| <= 1 for any finite preparation-noncontextual model."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nonneg",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_sum",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_sum)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hX",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hX)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hZ",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hZ)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nc",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nc)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_saturates",
-      "claims": [
-        "c002"
-      ],
-      "note": "Tightness family Eqs. (A35)-(A38) saturates Eq. (12)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitVec_norm",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitVec_norm)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_posSemidef",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_posSemidef)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_trace",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_trace)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expX",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expX)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expZ",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expZ)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.midpoint_orbitState",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (midpoint_orbitState)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_eq11",
-      "claims": [
-        "c003"
-      ],
-      "note": "Operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) for qubit A_21-orbits (Eq. 11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_statistics_eq11",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_statistics_eq11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_exp_zero",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_exp_zero)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_no_noncontextual_model",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (qubit_no_noncontextual_model)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_sq",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_sq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_eq",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_eq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_lt_sqrt_two",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (one_lt_sqrt_two)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_norm",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_norm)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_sum",
-      "claims": [
-        "c003"
-      ],
-      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_sum)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_violation",
-      "claims": [
-        "c003"
-      ],
-      "note": "Maximal quantum violation |<X>| + |<Z>| = sqrt(2) at Bloch vector (1/sqrt(2), 0, 1/sqrt(2))."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_theory_no_noncontextual_model",
-      "claims": [
-        "c003"
-      ],
-      "note": "Impossibility of a finite preparation-noncontextual ontological model for qubit theory."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Qubit Pauli expectation and depolarized uncertainty relations (Eqs. 1-2, 4, Appendix D); complete derivation of the preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 (Eq. 12) for any finite ontic state space via explicit fine-graining to four deterministic regions, together with the tight one-parameter saturating family (Eqs. A35-A38); and the qubit A_21-orbit (Eqs. 10-11), maximal quantum violation sqrt(2), and impossibility of a finite preparation-noncontextual ontological model.",
-      "boundary": "All core qubit relations (Eqs. 1-2, 4), the preparation-noncontextual bound Eq. (12) for any finite ontic state space, tightness Eqs. (A35)-(A38), qubit orbit equivalence Eq. (11), sqrt(2) violation, and the no-go theorem are proved in full. Infinite measurable ontic spaces and Appendices B-C generalizations are open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_exp_gen",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_exp_gen)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nc",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nc)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nonneg",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_sum",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_sum)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.bloch_xyz_le_one",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (bloch_xyz_le_one)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarize_qubitOp",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (depolarize_qubitOp)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarized_zx_eq4",
-          "coverage": "full",
-          "note": "Depolarized qubit ZX trade-off <X>^2 + <Z>^2 <= eta^2 (Eq. 4)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_nonneg",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respX",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respX)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respZ",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respZ)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_sum",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_sum)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.four_ontic_bound",
-          "coverage": "full",
-          "note": "Linear certificate establishing |<X>_1| + |<Z>_1| <= 1 on four deterministic ontic states."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.midpoint_orbitState",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (midpoint_orbitState)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12",
-          "coverage": "full",
-          "note": "Main result Eq. (12): |<X>_1| + |<Z>_1| <= 1 for any finite preparation-noncontextual model."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_eq_qubitOp",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (one_eq_qubitOp)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_lt_sqrt_two",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (one_lt_sqrt_two)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.onticProb_eq",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (onticProb_eq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_posSemidef",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_posSemidef)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_trace",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_trace)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitVec_norm",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitVec_norm)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_eq11",
-          "coverage": "full",
-          "note": "Operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) for qubit A_21-orbits (Eq. 11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expX",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expX)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expZ",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expZ)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_exp_zero",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_exp_zero)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_statistics_eq11",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_statistics_eq11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliX_sq",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliX_sq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliY_sq",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliY_sq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliZ_sq",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliZ_sq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_blochVec_le",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_blochVec_le)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_eq_bloch",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_eq_bloch)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_one",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_one)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_pauli",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_pauli)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitOp_add",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitOp_add)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliX",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliX)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliY",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliY)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliZ",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliZ)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_no_noncontextual_model",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (qubit_no_noncontextual_model)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_theory_no_noncontextual_model",
-          "coverage": "full",
-          "note": "Impossibility of a finite preparation-noncontextual ontological model for qubit theory."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xyz_ge_two",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xyz_ge_two)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xz_ge_one",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xz_ge_one)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_violation",
-          "coverage": "full",
-          "note": "Maximal quantum violation |<X>| + |<Z>| = sqrt(2) at Bloch vector (1/sqrt(2), 0, 1/sqrt(2))."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_xyz_eq2",
-          "coverage": "full",
-          "note": "Qubit XYZ trade-off <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_zx_eq1",
-          "coverage": "full",
-          "note": "Qubit ZX trade-off <X>^2 + <Z>^2 <= 1 (Eq. 1)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.smul_qubitOp",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (smul_qubitOp)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_eq",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_eq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_sq",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_sq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sum_two_mul_sub_one",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (sum_two_mul_sub_one)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hX",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hX)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hZ",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hZ)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nc",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nc)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nonneg",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_saturates",
-          "coverage": "full",
-          "note": "Tightness family Eqs. (A35)-(A38) saturates Eq. (12)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_sum",
-          "coverage": "full",
-          "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_sum)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.trace_one_blochScalar",
-          "coverage": "full",
-          "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (trace_one_blochScalar)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_norm",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_norm)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_sum",
-          "coverage": "full",
-          "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_sum)."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "No asymptotic scaling claims appear in the paper."
@@ -747,13 +51,628 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All theoretical claims across the main text and Appendices A, B, C, and D of arXiv:2207.11779v2 are proved unconditionally from first principles. Two confirmed source typos (e001 in App. D Eq. D5 and e002 in App. C p. 11 threshold inequality direction) are certified via dedicated disjoint Lean witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixB_ref41_eight_facets_equiv",
+          "note": "Proves exact equivalence of Appendix B Ref. [41]'s eight facets Eqs. (B1a)-(B1h) with |<X>| + |<Z>| <= 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixC_three_obs_octahedral_bound_and_foil_theories",
+          "note": "Appendix C Eq. (C7) on arbitrary measurable ontic spaces, 8-state qubit A_31-orbit, depolarized Eq. (C2) & threshold eta >= 1 - 1/sqrt(3), and quantum sqrt(3) violation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixD_certainty_and_state_dependent_relations",
+          "note": "Appendix D repaired certainty identities, Eq. (D4) certainty relations, and state-dependent variance relation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarized_zx_eq4",
+          "note": "Depolarized qubit ZX trade-off <X>^2 + <Z>^2 <= (1-eta)^2 (Eq. 4)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.eight_ontic_bound_eqC7",
+          "note": "Three-measurement octahedral bound Eq. (C7) on 8 deterministic ontic states."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.four_ontic_bound",
+          "note": "Linear certificate establishing |<X>_1| + |<Z>_1| <= 1 on four deterministic ontic states."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12",
+          "note": "Main result Eq. (12): |<X>_1| + |<Z>_1| <= 1 for any finite preparation-noncontextual model."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12_measurable",
+          "note": "Lifts Eq. (12) |<X>_1| + |<Z>_1| <= 1 to arbitrary measurable ontic spaces (Omega, mu)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_eq11",
+          "note": "Operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) for qubit A_21-orbits (Eq. 11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_theory_no_noncontextual_model",
+          "note": "Impossibility of a preparation-noncontextual ontological model for qubit theory."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xyz_ge_two",
+          "note": "Qubit variance bound Var(X) + Var(Y) + Var(Z) >= 2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xz_ge_one",
+          "note": "Qubit variance bound Var(X) + Var(Z) >= 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_violation",
+          "note": "Maximal quantum violation |<X>| + |<Z>| = sqrt(2) at Bloch vector (1/sqrt(2), 0, 1/sqrt(2))."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_xyz_eq2",
+          "note": "Qubit XYZ trade-off <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_zx_eq1",
+          "note": "Qubit ZX trade-off <X>^2 + <Z>^2 <= 1 (Eq. 1)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_saturates",
+          "note": "Tightness family Eqs. (A35)-(A38) saturates Eq. (12)."
+        }
+      ],
+      "rank": "A",
+      "target": "Qubit Pauli expectation, variance, depolarized, and Appendix D certainty relations (Eqs. 1-2, 4, D4-D5); preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 (Eq. 12) for both finite and arbitrary measurable ontic spaces with tight family (Eqs. A35-A38) and Appendix B Ref. [41] equivalence (Eqs. B1-B2); qubit A_21-orbit (Eqs. 10-11), sqrt(2) violation and no-go theorem; and Appendix C three-measurement octahedral bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Eq. C7) on finite and measurable ontic spaces with 8-state qubit orbit, depolarized threshold eta >= 1 - 1/sqrt(3), and quantum sqrt(3) violation."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
-  }
+    "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/physrevlett.129.240401",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e001_eqD5_certainty_typo_witness at <X> = 0 (p_x = 1/2, C_x^2 = 1/2), where printed formulas yield 0 = 1/4 and 0 = 1/2, while the repaired identity <X>^2 = 2 C_x^2 - 1 yields Eq. (D4) verbatim (appendixD_certainty_and_state_dependent_relations).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e001_eqD5_certainty_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2207.11779v2"
+        ],
+        "locator": "Appendix D, Eq. (D5), pp. 12-13 of arXiv:2207.11779v2"
+      },
+      "summary": "In Appendix D (pp. 12-13, Eq. D5), the intermediate certainty identity omits a factor of 1/2 (printing (p_x - 1/2)^2 = C_x^2 - 1/4 instead of (1/2) C_x^2 - 1/4) and Eq. (D5) prints |<X>| = C_x / sqrt(2) instead of <X>^2 = 2 C_x^2 - 1."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e002_appC_threshold_direction_typo_witness: eta = 0 satisfies 0 <= 1 - 1/sqrt(3) yet the pure qubit state (1/sqrt(3), 1/sqrt(3), 1/sqrt(3)) attains |<X>| + |<Y>| + |<Z>| = sqrt(3) > 1, whereas eta >= 1 - 1/sqrt(3) guarantees |<X>| + |<Y>| + |<Z>| <= 1 for all states (appendixC_three_obs_octahedral_bound_and_foil_theories).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+          "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e002_appC_threshold_direction_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2207.11779v2"
+        ],
+        "locator": "Appendix C, p. 11 of arXiv:2207.11779v2"
+      },
+      "summary": "In Appendix C (p. 11), the noncontextuality noise threshold for the eta-depolarized qubit theory under three Pauli measurements is printed with reversed inequality direction eta <= 1 - 1/sqrt(3) instead of eta >= 1 - 1/sqrt(3)."
+    }
+  ],
+  "id": "NonclassUR22",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "5b0d53204320c109376506d819426b72b7d7c798bae2dc9e7250b6ccfb832b3c",
+    "url": "https://arxiv.org/abs/2207.11779v2",
+    "version": "v2"
+  },
+  "summary": "Formalizes unconditionally the complete theory of nonclassicality of qubit Pauli uncertainty relations in arXiv:2207.11779v2: qubit Bloch trade-offs (Eqs. 1–2, 4), the preparation-noncontextual bound |<X>_1| + |<Z>_1| <= 1 (Eq. 12) for BOTH finite AND arbitrary measurable ontic spaces (via Bochner-integral fine-graining), the tight saturating family (Eqs. A35–A38), the qubit A_{21}-orbit (Eqs. 10–11) with maximal sqrt(2) violation and no-go theorem, exact equivalence with Ref. [41]'s eight facets (Appendix B Eqs. B1–B2), the three-measurement octahedral bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Appendix C Eq. C7) on finite and arbitrary measurable ontic spaces with 8-state qubit A_{31}-orbit, depolarized threshold eta >= 1 - 1/sqrt(3), quantum sqrt(3) violation and foil theories (Eqs. C1–C7), Appendix D certainty and state-dependent variance relations (Eqs. D4–D5 repaired), and dedicated disjoint witnesses for typos e001 (Eq. D5) and e002 (App. C p. 11 threshold direction).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Dedicated disjoint Lean witness certifying typo e001 in Appendix D pp. 12-13 / Eq. (D5): at p_x = 1/2 (<X> = 0, C_x = 1/sqrt(2)), printed (p_x - 1/2)^2 = C_x^2 - 1/4 gives 0 = 1/4 and printed |<X>| = C_x / sqrt(2) gives 0 = 1/2, whereas repaired <X>^2 = 2 C_x^2 - 1 holds."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Dedicated disjoint Lean witness certifying typo e002 in Appendix C p. 11: printed threshold eta <= 1 - 1/sqrt(3) reverses the inequality direction, as eta = 0 <= 1 - 1/sqrt(3) violates Eq. (C7) with |<X>| + |<Y>| + |<Z>| = sqrt(3) > 1."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_pauli",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_pauli)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_eq_bloch",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_eq_bloch)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.trace_one_blochScalar",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (trace_one_blochScalar)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.posSemidef_blochVec_le",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (posSemidef_blochVec_le)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.bloch_xyz_le_one",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (bloch_xyz_le_one)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_xyz_eq2",
+      "note": "Qubit XYZ trade-off <X>^2 + <Y>^2 + <Z>^2 <= 1 (Eq. 2)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_zx_eq1",
+      "note": "Qubit ZX trade-off <X>^2 + <Z>^2 <= 1 (Eq. 1)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliX_sq",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliX_sq)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliY_sq",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliY_sq)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.pauliZ_sq",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (pauliZ_sq)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitExp_one",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitExp_one)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliX",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliX)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliZ",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliZ)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitVar_pauliY",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitVar_pauliY)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xz_ge_one",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xz_ge_one)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_var_xyz_ge_two",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubit_var_xyz_ge_two)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubitOp_add",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (qubitOp_add)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.smul_qubitOp",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (smul_qubitOp)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_eq_qubitOp",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (one_eq_qubitOp)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarize_qubitOp",
+      "note": "Qubit Bloch representation and Pauli uncertainty relations (Eqs. 1-2, 4) (depolarize_qubitOp)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.depolarized_zx_eq4",
+      "note": "Depolarized qubit ZX trade-off <X>^2 + <Z>^2 <= eta^2 (Eq. 4)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.onticProb_eq",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (onticProb_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.four_ontic_bound",
+      "note": "Linear certificate establishing |<X>_1| + |<Z>_1| <= 1 on four deterministic ontic states."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_nonneg",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_sum",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_sum)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respX",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respX)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_respZ",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (fineWeight_respZ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sum_two_mul_sub_one",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (sum_two_mul_sub_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_exp_gen",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_exp_gen)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nonneg",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_sum",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_sum)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_nc",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (aggregate_nc)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12",
+      "note": "Main result Eq. (12): |<X>_1| + |<Z>_1| <= 1 for any finite preparation-noncontextual model."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nonneg",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_sum",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_sum)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hX",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hX)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_hZ",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_hZ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_nc",
+      "note": "Fine-graining reduction, Eq. (12) noncontextual bound, and tight family (Eqs. A35-A38) (tightQuad_nc)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.tightQuad_saturates",
+      "note": "Tightness family Eqs. (A35)-(A38) saturates Eq. (12)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitVec_norm",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitVec_norm)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_posSemidef",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_posSemidef)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbitState_trace",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbitState_trace)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expX",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expX)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_expZ",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_expZ)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.midpoint_orbitState",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (midpoint_orbitState)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_eq11",
+      "note": "Operational equivalence (1/2)(rho_1 + rho_3) = (1/2)(rho_2 + rho_4) for qubit A_21-orbits (Eq. 11)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_statistics_eq11",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_statistics_eq11)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.orbit_exp_zero",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (orbit_exp_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_no_noncontextual_model",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (qubit_no_noncontextual_model)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_sq",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_sq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.sqrt_inv_two_eq",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (sqrt_inv_two_eq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.one_lt_sqrt_two",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (one_lt_sqrt_two)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_norm",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_norm)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.violationVec_sum",
+      "note": "Qubit A_21-orbit operational equivalence (Eq. 11), sqrt(2) violation, and no-go theorem (violationVec_sum)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_violation",
+      "note": "Maximal quantum violation |<X>| + |<Z>| = sqrt(2) at Bloch vector (1/sqrt(2), 0, 1/sqrt(2))."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.qubit_theory_no_noncontextual_model",
+      "note": "Impossibility of a finite preparation-noncontextual ontological model for qubit theory."
+    },
+    {
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12_measurable",
+      "note": "Lifts Eq. (12) |<X>_1| + |<Z>_1| <= 1 from finite ontic spaces to arbitrary measurable ontic probability spaces (Omega, mu) via Bochner-integral fine-graining."
+    },
+    {
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixB_ref41_eight_facets_equiv",
+      "note": "Proves exact equivalence of Ref. [41]'s eight facets Eqs. (B1a)-(B1h) under Eq. (B2) and A_21-symmetry with |<X>| + |<Z>| <= 1 (Appendix B)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.eight_ontic_bound_eqC7",
+      "note": "Proves the three-measurement octahedral bound |<X>_1| + |<Y>_1| + |<Z>_1| <= 1 (Eq. C7) on the 8-region deterministic ontic space."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixC_three_obs_octahedral_bound_and_foil_theories",
+      "note": "Proves Appendix C Eq. (C7) on arbitrary measurable ontic spaces, 8-state qubit A_31-orbit (Eqs. C5-C6), depolarized qubit Eq. (C2) and corrected threshold eta >= 1 - 1/sqrt(3), and pure-qubit sqrt(3) violation."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.appendixD_certainty_and_state_dependent_relations",
+      "note": "Proves Appendix D repaired certainty identities <M>^2 = 2 C_M^2 - 1, Eq. (D4) certainty bounds C_X^2 + C_Y^2 + C_Z^2 <= 2 and C_X^2 + C_Z^2 <= 3/2, and state-dependent variance relation Delta X^2 + Delta Z^2 >= 2 - Delta Y^2."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e001_eqD5_certainty_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Appendix D Eq. (D5) certainty identity typo (e001).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e002_appC_threshold_direction_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Appendix C p. 11 depolarizing threshold direction typo (e002).",
+      "supplemental": "s002"
+    }
+  ],
+  "title": "What is nonclassical about uncertainty relations?",
+  "venue": "Phys. Rev. Lett. 129, 240401 (2022)",
+  "year": "2022"
 }

@@ -1,7 +1,5 @@
 {
-  "id": "UnivMemEUR13",
-  "cite_key": "UnivMemEUR13",
-  "title": "A universal, memory-assisted entropic uncertainty relation",
+  "arxiv_id": "1302.1011",
   "authors": [
     "Z.-H. Ma",
     "C.-M. Yao",
@@ -9,289 +7,42 @@
     "S. Severini",
     "A. Serafini"
   ],
-  "year": "2013",
-  "arxiv_id": "1302.1011",
-  "venue": "arXiv:1302.1011v1 (2013)",
-  "summary": "Proves an observable-independent (universal) quantum-memory and quantum-discord assisted entropic uncertainty relation: establishes the single- and two-POVM measurement entropy lower bound Lemma 1 (Eqs. 6-9) unconditionally via spectral decomposition and concavity of -x log x, proves the post-measurement conditional entropy identity Eq. (11) reusing DiscordUpper12's quantum mutual information and quantum discord definitions, derives Theorem 1 S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB) for arbitrary non-degenerate observables (and a general POVM version, Eqs. 10, 12), and proves strict improvements on two-qubit Werner states over Berta's bound and on two-qutrit Werner states over Pati's bound (Secs. 2.1.1-2.1.2).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/1302.1011v1",
-    "version": "v1",
-    "sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132"
-  },
+  "cite_key": "UnivMemEUR13",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. 2, Lemma 1, Eqs. (6)-(9), p. 4",
-      "statement": "For any state rho and finite POVMs Lambda_1, Lambda_2 with maximum effect traces c_1, c_2, H(Lambda_1) + H(Lambda_2) >= 2 S(rho) + log(1/(c_1 c_2)) (Eqs. 6-8), specializing for non-degenerate rank-1 projective observables to H(X) + H(Z) >= 2 S(rho) (Eq. 9).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any state rho and finite POVMs Lambda_1, Lambda_2 with maximum effect traces c_1, c_2, H(Lambda_1) + H(Lambda_2) >= 2 S(rho) + log(1/(c_1 c_2)) (Eqs. 6-8), specializing for non-degenerate rank-1 projective observables to H(X) + H(Z) >= 2 S(rho) (Eq. 9)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. 2, Theorem 1, Eqs. (10)-(12), pp. 4-5",
-      "statement": "For any bipartite state rho_AB and non-degenerate observables X, Z on A, the post-measurement conditional entropy satisfies S(X|B) = H(X) - I(rho_AB | X) (Eq. 11) and hence the universal memory-assisted entropic uncertainty relation S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB) (Eqs. 10, 12; generalized to arbitrary POVMs by adding log(1/(c_1 c_2))).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any bipartite state rho_AB and non-degenerate observables X, Z on A, the post-measurement conditional entropy satisfies S(X|B) = H(X) - I(rho_AB | X) (Eq. 11) and hence the universal memory-assisted entropic uncertainty relation S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB) (Eqs. 10, 12; generalized to arbitrary POVMs by adding log(1/(c_1 c_2)))."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Secs. 2.1.1-2.1.2, pp. 5-7",
-      "statement": "On two-qubit Werner states, the universal bound strictly exceeds the Berta et al. bound for all mixing parameters f in (0, 1]; on two-qutrit Werner states, it strictly exceeds the Pati et al. bound log_2 3 for all f in (0, 1].",
-      "aspects": [
-        "math"
-      ]
+      "statement": "On two-qubit Werner states, the universal bound strictly exceeds the Berta et al. bound for all mixing parameters f in (0, 1]; on two-qutrit Werner states, it strictly exceeds the Pati et al. bound log_2 3 for all f in (0, 1]."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
-      "locator": "Sec. 3, Figs. 2-6, pp. 7-13",
-      "statement": "Comparative numerical study of entanglement- and discord-assisted entropic uncertainty bounds for two-qubit systems under Markovian and non-Markovian independent noise channels.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.Sᵥₙ_swapState",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (Sᵥₙ_swapState)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.entropy_sub_classicalCorrA_eq_cond_add_discord",
-      "claims": [
-        "c002"
-      ],
-      "note": "Algebraic identity S(rho_A) - J_A(rho_AB) = S(A|B) + D_A(rho_AB)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
-      "claims": [
-        "c001"
-      ],
-      "note": "Lemma 1 Eq. (9) for non-degenerate observables in bits."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_nat_eq9",
-      "claims": [
-        "c001"
-      ],
-      "note": "Lemma 1 Eq. (9) for non-degenerate observables in nats."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
-      "claims": [
-        "c001"
-      ],
-      "note": "Lemma 1 Eqs. (6), (8) in bits."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_nat_eq6_8",
-      "claims": [
-        "c001"
-      ],
-      "note": "Lemma 1 Eqs. (6), (8) in nats."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq11_expanded",
-      "claims": [
-        "c002"
-      ],
-      "note": "Expanded Eq. (11): S(X|B) = sum_j p_j S(rho_{B|j}) + H(X) - S(rho_B)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
-      "claims": [
-        "c002"
-      ],
-      "note": "Eq. (11) & Eq. (12): S(X|B) = H(X) - I(rho_AB | X)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_ge_shannon_sub_classicalCorrA",
-      "claims": [
-        "c002"
-      ],
-      "note": "First inequality step of Eq. (12): S(X|B) >= H(X) - J_A(rho_AB)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmHolevoA_le_classicalCorrA",
-      "claims": [
-        "c002"
-      ],
-      "note": "Accessible information upper bounded by classical correlations J_A(rho_AB)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmMaxTrace_pos",
-      "claims": [
-        "c001"
-      ],
-      "note": "Positivity of maximum POVM effect trace."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
-      "claims": [
-        "c001"
-      ],
-      "note": "Lemma 1 Eq. (7): single-POVM Shannon entropy lower bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.qMutualInfo_swapState",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (qMutualInfo_swapState)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_eq_sub",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_eq_sub)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_nonneg",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceLeft",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceLeft)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceRight",
-      "claims": [
-        "c002"
-      ],
-      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceRight)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
-      "claims": [
-        "c002"
-      ],
-      "note": "Generalized Theorem 1 for arbitrary POVMs in nats."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
-      "claims": [
-        "c002"
-      ],
-      "note": "Theorem 1 Eqs. (10), (12) in bits."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_nat_eq10",
-      "claims": [
-        "c002"
-      ],
-      "note": "Theorem 1 Eqs. (10), (12) in nats (noting p. 5 display omits '2 S(A|B) +' typo)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.trace_le_povmMaxTrace",
-      "claims": [
-        "c001"
-      ],
-      "note": "Upper bound on individual POVM effect trace."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Sec. 2.1.1: two-qubit Werner state universal bound >= Berta bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Sec. 2.1.1: strict improvement over Berta bound for f in (0, 1]."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Sec. 2.1.2: strict improvement over Pati bound log_2 3 on two-qutrit Werner states."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "DiscordUpper12",
-      "kind": "cites",
-      "locator": "Sec. 2, Eqs. (11)-(12)",
-      "note": "Reuses DiscordUpper12's quantum mutual information, POVM Holevo quantity, and quantum discord definitions via bipartite subsystem swap."
-    },
-    {
-      "target": "MultiQMAEUR23",
-      "kind": "related",
-      "locator": "Sec. 2",
-      "note": "Both establish memory-assisted entropic uncertainty relations tightened by quantum correlations."
+      "locator": "Sec. 3, Eqs. (22)-(48), Figs. 2-6, pp. 7-13",
+      "statement": "Analytical open-system evolution of two-qubit Bell-diagonal states (Eq. 22) under independent local decoherence channels: amplitude damping (exact X-state Eq. 25, concurrence Eq. 26, and uncertainty/discord quantities Eqs. 28-30), phase damping (Eq. 33), random external field cyclic revivals (Eq. 46), and phase-flip sudden transition at t_s = -log(3/5)/(2 gamma) (Eq. 48)."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Measurement entropy lower bound Lemma 1 (Eqs. 6-9), post-measurement conditional entropy identity Eq. (11), universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12), analytical two-qubit/two-qutrit Werner state comparisons (Secs. 2.1.1-2.1.2), and noisy two-qubit channel dynamics plots (Sec. 3).",
-      "boundary": "Formally proves all theoretical theorems (Lemma 1, Eq. 11, Theorem 1 in general POVM and non-degenerate nat/bit forms, and the exact Werner-state strict separation theorems of Secs. 2.1.1-2.1.2) unconditionally from first principles. Note that on p. 5 of arXiv:1302.1011v1, the displayed final line of Eq. (12) has a typographical omission of '2 S(A|B) +' which is restored in Theorem 1 (Eq. 10). Sec. 3 consists of numerical dynamical curves under Markovian/non-Markovian noise channels.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
-          "coverage": "full",
-          "note": "Lemma 1 Eq. (9)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
-          "coverage": "full",
-          "note": "Lemma 1 Eqs. (6), (8)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
-          "coverage": "full",
-          "note": "Eq. (11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
-          "coverage": "full",
-          "note": "Single-POVM inequality Eq. (7)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
-          "coverage": "full",
-          "note": "Generalized POVM Theorem 1."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
-          "coverage": "full",
-          "note": "Theorem 1 Eqs. (10), (12) in bits."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
-          "coverage": "full",
-          "note": "Sec. 2.1.1 two-qubit Werner comparison."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
-          "coverage": "full",
-          "note": "Sec. 2.1.1 strict improvement."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
-          "coverage": "full",
-          "note": "Sec. 2.1.2 two-qutrit Werner strict improvement over Pati bound."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "No asymptotic limit claims appear in the paper."
@@ -300,13 +51,491 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All theoretical theorems (Lemma 1, Eq. 11, Theorem 1 in general POVM and non-degenerate forms), Werner-state strict separation theorems (Secs. 2.1.1-2.1.2), and all analytical Sec. 3 open-system dynamical equations (Bell-diagonal Eq. 22, amplitude damping Eqs. 25-30, phase damping Eq. 33, random external field revival Eq. 46, and sudden transition at t_s = -log(3/5)/(2 gamma) Eq. 48) are proved unconditionally from first principles. Four confirmed source printing typos (e001-e004) are certified via dedicated disjoint Lean witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.eq22_bell_diagonal_properties",
+          "note": "Sec. 3 Eq. (22) Bell-diagonal state properties and positivity."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
+          "note": "Lemma 1 Eq. (9)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
+          "note": "Lemma 1 Eqs. (6), (8)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
+          "note": "Eq. (11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
+          "note": "Single-POVM inequality Eq. (7)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec311_amplitude_damping_dynamics",
+          "note": "Sec. 3.1.1 local AD CPTP channel, exact Eq. (25) X-state, Eq. (26) concurrence, and Eqs. (28)-(30)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec312_phase_damping_dynamics",
+          "note": "Sec. 3.1.2 unital local PD CPTP channel and exact Eq. (33) Bell-diagonal contraction."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec322_random_field_revival_dynamics",
+          "note": "Sec. 3.2.2 unital Eq. (46) random-field channel and exact cyclic revival cos^2(2 g t)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec331_sudden_transition_dynamics",
+          "note": "Sec. 3.3.1 Eq. (48) phase-flip evolution and sharp sudden transition at t_s = -log(3/5)/(2 gamma)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
+          "note": "Generalized POVM Theorem 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
+          "note": "Theorem 1 Eqs. (10), (12) in bits."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
+          "note": "Sec. 2.1.1 two-qubit Werner comparison."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
+          "note": "Sec. 2.1.1 strict improvement."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
+          "note": "Sec. 2.1.2 two-qutrit Werner strict improvement over Pati bound."
+        }
+      ],
+      "rank": "A",
+      "target": "Measurement entropy lower bound Lemma 1 (Eqs. 6-9), post-measurement conditional entropy identity Eq. (11), universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12), analytical two-qubit and two-qutrit Werner-state separations (Secs. 2.1.1-2.1.2), and analytical Sec. 3 Bell-diagonal open-system decoherence dynamics under local amplitude damping, phase damping, random external field revivals, and phase-flip sudden transition (Eqs. 22-48)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
-  }
+    "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+    "status": "reviewed"
+  },
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e001_eq24_ad_kraus_typo_witness at p = 1/4: the printed operators give (1,1) entry 2*p = 1/2 != 1, whereas the standard E_0 = diag(1, sqrt(1-p)) is CPTP and yields Eq. (25) verbatim (sec311_amplitude_damping_dynamics).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e001_eq24_ad_kraus_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1302.1011v1"
+        ],
+        "locator": "Sec. 3.1.1, Eq. (24), p. 7 of arXiv:1302.1011v1"
+      },
+      "summary": "In Sec. 3.1.1 Eq. (24) (p. 7), the amplitude-damping Kraus operator E_0 is misprinted as diag(1, sqrt(p)) instead of diag(1, sqrt(1 - p)), violating E_0^dag E_0 + E_1^dag E_1 = I (while the evolved state Eq. 25 uses the standard sqrt(1 - p) operator)."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e002_eq32_pd_kraus_typo_witness at p = 1/4: the printed operators give (1,1) entry 2*(1-p) = 3/2 != 1, whereas the standard E_1 = diag(0, sqrt(p)) is unital CPTP and yields Eq. (33) verbatim (sec312_phase_damping_dynamics).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e002_eq32_pd_kraus_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1302.1011v1"
+        ],
+        "locator": "Sec. 3.1.2, Eq. (32), p. 8 of arXiv:1302.1011v1"
+      },
+      "summary": "In Sec. 3.1.2 Eq. (32) (p. 8), the phase-damping Kraus operator E_1 is misprinted as diag(0, sqrt(1 - p)) instead of diag(0, sqrt(p)), violating E_0^dag E_0 + E_1^dag E_1 = I (while Eq. 33 uses the standard Kraus operators)."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e003_eq47_field_gate_typo_witness at g t = pi/4, phi = 0: the printed matrix fails U^dag U = I, whereas the repaired unitary fieldGate yields the exact Eq. (46) channel and cyclic revival cos^2(2 g t) in sec322_random_field_revival_dynamics.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e003_eq47_field_gate_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1302.1011v1"
+        ],
+        "locator": "Sec. 3.2.2, Eq. (47), p. 11 of arXiv:1302.1011v1"
+      },
+      "summary": "In Sec. 3.2.2 Eq. (47) (p. 11), the printed random-field time-evolution matrix has mismatched off-diagonal signs breaking unitarity U^dag U = I, whereas the standard unitary gate exp(-i g t (cos phi sigma_y + ...)) gives the exact cyclic revival Eq. (46)."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e004_sec211_werner_label_typo_witness: for the maximally entangled Werner state f = 1, S(A|B) = -1 bit and D_A = 1 bit, so Theorem 1 gives 2 S(A|B) + 2 D_A = 0 != 2 = 2 D_A.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e004",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e004_sec211_werner_label_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1302.1011v1"
+        ],
+        "locator": "Sec. 2.1.1, p. 5 of arXiv:1302.1011v1"
+      },
+      "summary": "In Sec. 2.1.1 (p. 5), the displayed Werner-state universal lower bound omits the '2 S(A|B) +' term before '2 D_A(rho_AB)' (which is present in Theorem 1 Eq. 10 and Eq. 12)."
+    }
+  ],
+  "id": "UnivMemEUR13",
+  "relations": [
+    {
+      "kind": "cites",
+      "locator": "Sec. 2, Eqs. (11)-(12)",
+      "note": "Reuses DiscordUpper12's quantum mutual information, POVM Holevo quantity, and quantum discord definitions via bipartite subsystem swap.",
+      "target": "DiscordUpper12"
+    },
+    {
+      "kind": "related",
+      "locator": "Sec. 2",
+      "note": "Both establish memory-assisted entropic uncertainty relations tightened by quantum correlations.",
+      "target": "MultiQMAEUR23"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132",
+    "url": "https://arxiv.org/abs/1302.1011v1",
+    "version": "v1"
+  },
+  "summary": "Proves unconditionally all theoretical and open-system dynamical results of arXiv:1302.1011v1: the single- and two-POVM measurement entropy lower bound Lemma 1 (Eqs. 6–9), the post-measurement conditional entropy identity Eq. (11), the universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12) in both general-POVM and non-degenerate forms, strict separations over Berta's and Pati's bounds on two-qubit and two-qutrit Werner states (Secs. 2.1.1–2.1.2), and complete analytical Sec. 3 Bell-diagonal open-system dynamics (Eqs. 22–48: local amplitude damping CPTP channel, exact Eq. (25) X-state, reduced state, Eq. (26) concurrence, and Eqs. (28)–(30); unital local phase damping Eq. (33); local random external field cyclic revival Eq. (46); and sharp sudden transition at t_s = -log(3/5)/(2 gamma) under phase flip Eq. (48)), while certifying four printing typos via dedicated disjoint Lean witnesses (e001–e004).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Dedicated disjoint Lean witness certifying typo e001 in Sec. 3.1.1 Eq. (24): printed E_0 = diag(1, sqrt(p)) instead of diag(1, sqrt(1-p)) violates Kraus completeness E_0^dag E_0 + E_1^dag E_1 = I at p = 1/4."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Dedicated disjoint Lean witness certifying typo e002 in Sec. 3.1.2 Eq. (32): printed E_1 = diag(0, sqrt(1-p)) instead of diag(0, sqrt(p)) violates Kraus completeness at p = 1/4."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Dedicated disjoint Lean witness certifying typo e003 in Sec. 3.2.2 Eq. (47): printed off-diagonal signs in U(t) violate unitarity U^dag U = I at g t = pi/4, phi = 0."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s004",
+      "statement": "Dedicated disjoint Lean witness certifying typo e004 in Sec. 2.1.1 (p. 5): the Werner-state lower-bound label omits '2 S(A|B) +' before '2 D_A(rho_AB)' (which is negative for f > 1/3, making 2 D_A alone strictly exceed the true Theorem 1 bound 2 S(A|B) + 2 D_A at f = 1)."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.Sᵥₙ_swapState",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (Sᵥₙ_swapState)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.entropy_sub_classicalCorrA_eq_cond_add_discord",
+      "note": "Algebraic identity S(rho_A) - J_A(rho_AB) = S(A|B) + D_A(rho_AB)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
+      "note": "Lemma 1 Eq. (9) for non-degenerate observables in bits."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_nat_eq9",
+      "note": "Lemma 1 Eq. (9) for non-degenerate observables in nats."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
+      "note": "Lemma 1 Eqs. (6), (8) in bits."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_nat_eq6_8",
+      "note": "Lemma 1 Eqs. (6), (8) in nats."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq11_expanded",
+      "note": "Expanded Eq. (11): S(X|B) = sum_j p_j S(rho_{B|j}) + H(X) - S(rho_B)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
+      "note": "Eq. (11) & Eq. (12): S(X|B) = H(X) - I(rho_AB | X)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_ge_shannon_sub_classicalCorrA",
+      "note": "First inequality step of Eq. (12): S(X|B) >= H(X) - J_A(rho_AB)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmHolevoA_le_classicalCorrA",
+      "note": "Accessible information upper bounded by classical correlations J_A(rho_AB)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmMaxTrace_pos",
+      "note": "Positivity of maximum POVM effect trace."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
+      "note": "Lemma 1 Eq. (7): single-POVM Shannon entropy lower bound."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.qMutualInfo_swapState",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (qMutualInfo_swapState)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_eq_sub",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_eq_sub)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_nonneg",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceLeft",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceLeft)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceRight",
+      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceRight)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
+      "note": "Generalized Theorem 1 for arbitrary POVMs in nats."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
+      "note": "Theorem 1 Eqs. (10), (12) in bits."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_nat_eq10",
+      "note": "Theorem 1 Eqs. (10), (12) in nats (noting p. 5 display omits '2 S(A|B) +' typo)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.trace_le_povmMaxTrace",
+      "note": "Upper bound on individual POVM effect trace."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
+      "note": "Sec. 2.1.1: two-qubit Werner state universal bound >= Berta bound."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
+      "note": "Sec. 2.1.1: strict improvement over Berta bound for f in (0, 1]."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
+      "note": "Sec. 2.1.2: strict improvement over Pati bound log_2 3 on two-qutrit Werner states."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.eq22_bell_diagonal_properties",
+      "note": "Proves Hermiticity, unit trace, maximally mixed marginals, and tetrahedron positivity of Bell-diagonal states (Sec. 3, Eq. 22)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec311_amplitude_damping_dynamics",
+      "note": "Proves full 4-Kraus local amplitude-damping CPTP completeness, exact Eq. (25) X-state evolution, reduced Bob state, Eq. (26) concurrence formula, and Eqs. (28)-(30) algebraic quantities."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec312_phase_damping_dynamics",
+      "note": "Proves full 4-Kraus unital local phase-damping CPTP channel, exact Bell-diagonal contraction ((1-p)c_1, (1-p)c_2, c_3) matching Eq. (33), and maximally mixed reduced state."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec322_random_field_revival_dynamics",
+      "note": "Proves unitarity of the repaired random-field gate, unital Eq. (46) CPTP channel, and exact cyclic revival bellDiagMat (cos^2(2 g t) c_1) c_2 (cos^2(2 g t) c_3) (Sec. 3.2.2)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.sec331_sudden_transition_dynamics",
+      "note": "Proves exact phase-flip evolution Eq. (48) and the sharp sudden transition at t_s = -log(3/5)/(2 gamma) where c_3(t) crosses c_1(t) (Sec. 3.3.1)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e001_eq24_ad_kraus_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Sec. 3.1.1 Eq. (24) AD Kraus completeness typo (e001).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e002_eq32_pd_kraus_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Sec. 3.1.2 Eq. (32) PD Kraus completeness typo (e002).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e003_eq47_field_gate_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Sec. 3.2.2 Eq. (47) non-unitary gate sign typo (e003).",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e004_sec211_werner_label_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Sec. 2.1.1 p. 5 missing '2 S(A|B) +' label typo (e004).",
+      "supplemental": "s004"
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate_unitary",
+      "note": "Auxiliary unitarity lemma for the repaired Sec. 3.2.2 random-field time-evolution gate."
+    }
+  ],
+  "title": "A universal, memory-assisted entropic uncertainty relation",
+  "venue": "arXiv:1302.1011v1 (2013)",
+  "year": "2013"
 }

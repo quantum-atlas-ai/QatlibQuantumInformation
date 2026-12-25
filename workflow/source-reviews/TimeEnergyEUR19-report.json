@@ -1,0 +1,37 @@
+{
+  "paper_id": "TimeEnergyEUR19",
+  "source_sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+  "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003"
+  ],
+  "passed": true
+}

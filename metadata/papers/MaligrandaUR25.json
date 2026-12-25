@@ -1,276 +1,45 @@
 {
-  "id": "MaligrandaUR25",
-  "cite_key": "MaligrandaUR25",
-  "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
+  "arxiv_id": "2508.02036",
   "authors": [
     "M. Y. Abd-Rabbou",
     "Cong-Feng Qiao"
   ],
-  "year": "2025",
-  "arxiv_id": "2508.02036",
-  "venue": "arXiv:2508.02036v1",
-  "summary": "Proves unconditionally Maligranda's inequality (Eq. 5), all four two-observable forward and reverse uncertainty families (Eqs. 13-25), and Kato-Saito-Tamura's multi-observable generalization (Eqs. 32-36) on arbitrary complex inner product spaces, while identifying and witnessing a printed min->max typo in Eq. (36)'s upper bound U^perp; illustrative Sec. 3 plots remain outside scope.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2508.02036v1",
-    "version": "v1",
-    "sha256": "0983ac87ca2c4e117729bd36e300d29b100c39c037ff45875005870498760a6c"
-  },
+  "cite_key": "MaligrandaUR25",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Eqs. (5)-(12), Sec. 2",
-      "statement": "For nonzero vectors x_1, x_2 in any normed space with angular distance D = ||x_1/||x_1|| + x_2/||x_2||||, min(||x_1||,||x_2||)(2-D) <= ||x_1|| + ||x_2|| - ||x_1+x_2|| <= max(||x_1||,||x_2||)(2-D) (Eq. 5), implying (1/2) F_R <= ||x_1||^2 + ||x_2||^2 <= F_L - 2||x_1|| ||x_2|| (Eqs. 6-12), and likewise after projection onto any vector u with ||u|| <= 1.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For nonzero vectors x_1, x_2 in any normed space with angular distance D = ||x_1/||x_1|| + x_2/||x_2||||, min(||x_1||,||x_2||)(2-D) <= ||x_1|| + ||x_2|| - ||x_1+x_2|| <= max(||x_1||,||x_2||)(2-D) (Eq. 5), implying (1/2) F_R <= ||x_1||^2 + ||x_2||^2 <= F_L - 2||x_1|| ||x_2|| (Eqs. 6-12), and likewise after projection onto any vector u with ||u|| <= 1."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Eqs. (13)-(25), Secs. 2.1-2.3",
-      "statement": "Four families of covariance-sensitive (Eqs. 14-15, 18-19) and commutator-sensitive (Eqs. 21-24) forward and reverse variance-sum uncertainty relations hold for any pair of symmetric observables with nonzero standard deviations and any orthogonal state |psi^perp>, together with their combined min/max form (Eq. 25).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Four families of covariance-sensitive (Eqs. 14-15, 18-19) and commutator-sensitive (Eqs. 21-24) forward and reverse variance-sum uncertainty relations hold for any pair of symmetric observables with nonzero standard deviations and any orthogonal state |psi^perp>, together with their combined min/max form (Eq. 25)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Eqs. (32)-(36), Sec. 4",
-      "statement": "Kato-Saito-Tamura's multi-vector triangle refinement (Eq. 32) implies multi-vector and multi-observable forward and reverse uncertainty bounds (Eqs. 33, 35) and (after correcting min to max in U^perp) the orthogonal-state multi-observable relation (Eq. 36).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Kato-Saito-Tamura's multi-vector triangle refinement (Eq. 32) implies multi-vector and multi-observable forward and reverse uncertainty bounds (Eqs. 33, 35) and (after correcting min to max in U^perp) the orthogonal-state multi-observable relation (Eq. 36)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
-      "locator": "Sec. 3, Eqs. (26)-(31), Figs. 1-3",
-      "statement": "Comparative numerical plots for number-quadrature, spin-1 SU(2), and two-mode SU(1,1) examples illustrating tightness against Maccone-Pati and prior reverse uncertainty bounds.",
-      "aspects": [
-        "math"
-      ]
+      "locator": "Sec. 3 & Appendix A, Eqs. (26)-(31), Figs. 1-3, pp. 5-10, 12-13",
+      "statement": "Explicit analytical evaluations and forward/reverse uncertainty bounds for three canonical three-level models: oscillating field number-quadrature (Sec. 3.1, Eqs. 26-27), spin-1 SU(2) angular momentum J_x, J_y with universal saturation of all eight bounds at phi = pi/2 (Sec. 3.2, Eqs. 28-29, Fig. 2), and two-mode SU(1,1) generators K_x, K_y (Sec. 3.3, Eqs. 30-31)."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
-      "claims": [
-        "c001"
-      ],
-      "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
-      "claims": [
-        "c001"
-      ],
-      "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
-      "claims": [
-        "c001"
-      ],
-      "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
-      "claims": [
-        "c002"
-      ],
-      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
-      "claims": [
-        "c002"
-      ],
-      "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
-      "claims": [
-        "c002"
-      ],
-      "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
-      "claims": [
-        "c002"
-      ],
-      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
-      "claims": [
-        "c002"
-      ],
-      "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
-      "claims": [
-        "c002"
-      ],
-      "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
-      "claims": [
-        "c002"
-      ],
-      "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
-      "claims": [
-        "c003"
-      ],
-      "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
-      "claims": [
-        "c003"
-      ],
-      "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
-      "claims": [
-        "c003"
-      ],
-      "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
-      "claims": [
-        "c003"
-      ],
-      "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
-      "claims": [
-        "c003"
-      ],
-      "note": "Counterexample (0 < 5 for n=2, d1=1, d2=2) witnessing the min typo in printed Eq. (36) U^perp."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [
-    {
-      "id": "e001",
-      "claims": [
-        "c003"
-      ],
-      "classification": "typo",
-      "summary": "Printed Eq. (36) writes min_k {Delta A_k} instead of max_k {Delta A_k} in the reverse upper bound U^perp; for n = 2 with Delta A_1 = 1, Delta A_2 = 2 and F^perp = G^perp = 0 this yields 0 < 5 = 1^2 + 2^2, whereas replacing min with max yields a valid bound.",
-      "source": {
-        "locator": "Sec. 4, Eq. (36), p. 11",
-        "evidence_urls": [
-          "https://arxiv.org/abs/2508.02036v1"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Direct arithmetic counterexample for n=2, d1=1, d2=2, F^perp=G^perp=0 gives (0 + 2*1)^2 - 4 = 0 < 5; replacing min with max in U^perp makes the proof go through via the triangle inequality."
-      },
-      "repair": {
-        "status": "unrepaired"
-      },
-      "lean_evidence": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
-          "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/MaligrandaUR.lean"
-        }
-      ]
-    }
-  ],
-  "relations": [],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Complete proofs of Maligranda's refinement of the triangle inequality (Eq. 5), the resulting forward and reverse sum-of-squares bounds (Eqs. 6-12) and their orthogonal-state projection; all four covariance- and commutator-sensitive two-observable families and their combined min/max form (Eqs. 13-25); and the Kato-Saito-Tamura multi-observable generalization (Eqs. 32-36) together with a counterexample witnessing the min->max typo in Eq. (36)'s upper bound U^perp.",
-      "boundary": "All mathematical inequalities of Secs. 2 and 4 (Eqs. 5-25 and 32-36, with the confirmed min->max correction in Eq. 36 U^perp) are proved unconditionally on general complex inner product spaces. The illustrative comparative plots of Sec. 3 (Eqs. 26-31, Figs. 1-3) are non-core numerical figures left open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
-          "coverage": "full",
-          "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
-          "coverage": "full",
-          "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
-          "coverage": "full",
-          "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
-          "coverage": "full",
-          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
-          "coverage": "full",
-          "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
-          "coverage": "full",
-          "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
-          "coverage": "full",
-          "note": "Counterexample (0 < 5 for n=2, d1=1, d2=2) witnessing the min typo in printed Eq. (36) U^perp."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
-          "coverage": "full",
-          "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
-          "coverage": "full",
-          "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
-          "coverage": "full",
-          "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
-          "coverage": "full",
-          "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
-          "coverage": "full",
-          "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
-          "coverage": "full",
-          "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
-          "coverage": "full",
-          "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
-          "coverage": "full",
-          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "No asymptotic scaling claims appear in the paper."
@@ -279,13 +48,542 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All mathematical inequalities across Secs. 2 and 4 (Eqs. 5-25, 32-36) on general complex inner product spaces AND all three canonical three-level analytical models in Sec. 3 & Appendix A (Eqs. 26-31, including the exact universal collapse of all eight bounds to 1 at phi = pi/2 in Fig. 2) are proved unconditionally from first principles. Three printing typos (e001 in Eq. 36 U^perp, e002 in Eqs. 29/31 conjugate phase, e003 in App. A.2 sign swap / p. 8 remark) are certified via dedicated disjoint Lean witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
+          "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
+          "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
+          "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
+          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
+          "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
+          "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_oscillating_field_analytical_and_bounds",
+          "note": "Exact analytical evaluation and all four bound families for Sec. 3.1 / App. A.1 oscillating field (Eqs. 26-27)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_analytical_and_bounds",
+          "note": "Exact analytical evaluation and all four bound families for Sec. 3.2 / App. A.2 spin-1 SU(2) (Eqs. 28-29)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_universal_saturation_pi_div_two",
+          "note": "Exact universal collapse of all eight bounds L_1..L_4 = U_1..U_4 = 1 at phi = pi/2 for all theta and s = +/-1 (Fig. 2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3_su11_analytical_and_bounds",
+          "note": "Exact analytical evaluation and all four bound families for Sec. 3.3 / App. A.3 two-mode SU(1,1) (Eqs. 30-31)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
+          "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
+          "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
+          "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
+          "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
+          "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
+          "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
+          "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
+          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
+        }
+      ],
+      "rank": "A",
+      "target": "Maligranda's triangle inequality refinement (Eq. 5) and norm-squared/projected bounds (Eqs. 6-12); all four two-observable covariance- and commutator-sensitive forward and reverse uncertainty families and combined form (Eqs. 13-25); Kato-Saito-Tamura multi-observable generalization (Eqs. 32-36 with Eq. 36 U^perp correction); and complete analytical evaluations and bounds for all three Sec. 3 / Appendix A canonical examples (Eqs. 26-31, Figs. 1-3)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
-  }
+    "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+    "status": "reviewed"
+  },
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Direct arithmetic counterexample for n=2, d1=1, d2=2, F^perp=G^perp=0 gives (0 + 2*1)^2 - 4 = 0 < 5; replacing min with max in U^perp makes the proof go through via the triangle inequality.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e001_eq36_min_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2508.02036v1"
+        ],
+        "locator": "Sec. 4, Eq. (36), p. 11"
+      },
+      "summary": "Printed Eq. (36) writes min_k {Delta A_k} instead of max_k {Delta A_k} in the reverse upper bound U^perp; for n = 2 with Delta A_1 = 1, Delta A_2 = 2 and F^perp = G^perp = 0 this yields 0 < 5 = 1^2 + 2^2, whereas replacing min with max yields a valid bound."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e002_eq29_eq31_conj_phase_typo_witness: at theta = pi/4, phi = pi/2, both printed |psi^perp> states have nonzero inner product with |psi>, whereas replacing e^{-i phi} with e^{+i phi} yields exact unit-norm orthogonal states in ex2_spin1_analytical_and_bounds and ex3_su11_analytical_and_bounds.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e002_eq29_eq31_conj_phase_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2508.02036v1"
+        ],
+        "locator": "Secs. 3.2-3.3, Eqs. (29) & (31), pp. 7, 9 of arXiv:2508.02036v1"
+      },
+      "summary": "In Sec. 3.2 Eq. (29) (p. 7) and Sec. 3.3 Eq. (31) (p. 9), the orthogonal partner state |psi^perp> prints e^{-i phi} instead of e^{+i phi} on the third/first basis components, breaking <psi^perp | psi> = 0 whenever sin(phi) != 0."
+    },
+    {
+      "assessment": {
+        "basis": "Proved in erratum_e003_appA2_sign_typo_witness: at theta = pi/4, phi = 0 exact Delta J_x^2 = 1 and Delta J_y^2 = 0 (opposite to printed App. A.2), and at phi = pi/2 exact Delta J_x^2 = Delta J_y^2 = 1/2 != 0 (yielding the exact Fig. 2 collapse L_1..L_4 = U_1..U_4 = 1 proved in ex2_spin1_universal_saturation_pi_div_two).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e003_appA2_sign_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2508.02036v1"
+        ],
+        "locator": "Sec. 3.2 p. 8 & Appendix A.2 p. 12 of arXiv:2508.02036v1"
+      },
+      "summary": "In Appendix A.2 (p. 12), the printed spin-1 variances swap the +/- signs between Delta J_x^2 and Delta J_y^2 (printing 1/2 - (1/2) sin(2 theta) cos phi for Delta J_x^2 and 1/2 + (1/2) sin(2 theta) cos phi for Delta J_y^2), and Sec. 3.2 (p. 8) inaccurately remarks that |psi> is an eigenstate of J_y at phi = pi/2 whereas Delta J_y^2 = 1/2."
+    }
+  ],
+  "id": "MaligrandaUR25",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "0983ac87ca2c4e117729bd36e300d29b100c39c037ff45875005870498760a6c",
+    "url": "https://arxiv.org/abs/2508.02036v1",
+    "version": "v1"
+  },
+  "summary": "Proves unconditionally all theoretical inequalities and canonical examples of arXiv:2508.02036v1: Maligranda's refinement of the triangle inequality (Eq. 5), all four two-observable covariance- and commutator-sensitive forward and reverse uncertainty families and their combined min/max form (Eqs. 13–25), Kato-Saito-Tamura's multi-observable generalization (Eqs. 32–36, with min->max correction in Eq. 36 U^perp), and complete analytical evaluations of all three Sec. 3 / Appendix A canonical models on C^3 (Eqs. 26–31, Figs. 1–3: oscillating field, spin-1 SU(2) including exact universal collapse of all eight bounds L_1..L_4, U_1..U_4 = 1 at phi = pi/2, and two-mode SU(1,1)), while certifying three source printing typos via dedicated disjoint Lean witnesses (e001–e003).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Dedicated disjoint Lean witness certifying typo e001 in Sec. 4 Eq. (36) U^perp: printed min_k {Delta A_k} instead of max_k {Delta A_k} gives 0 < 5 for n = 2, d_1 = 1, d_2 = 2."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Dedicated disjoint Lean witness certifying typo e002 in Sec. 3.2 Eq. (29) and Sec. 3.3 Eq. (31): printed conjugate phase e^{-i phi} instead of e^{+i phi} breaks orthogonality (<psi^perp_printed | psi> = sqrt(3)/2 != 0 at theta = pi/4, phi = pi/2)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Dedicated disjoint Lean witness certifying typo e003 in Appendix A.2 (p. 12) and Sec. 3.2 (p. 8): printed Appendix A.2 swaps +/- signs in Delta J_x^2 and Delta J_y^2 (differing from exact 1/2 +/- (1/2) sin(2 theta) cos phi at theta = pi/4, phi = 0), and at phi = pi/2 true Delta J_y^2 = 1/2 != 0 refuting the p. 8 J_y-eigenstate remark."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
+      "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
+      "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
+      "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
+      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
+      "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
+      "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
+      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
+      "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
+      "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
+      "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
+      "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
+      "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
+      "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
+      "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
+      "note": "Counterexample (0 < 5 for n=2, d1=1, d2=2) witnessing the min typo in printed Eq. (36) U^perp."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_oscillating_field_analytical_and_bounds",
+      "note": "Proves exact variances, covariance, commutator, orthogonal projections, and all four uncertainty/reverse-uncertainty families for Sec. 3.1 / App. A.1 oscillating-field model (Eqs. 26-27)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_analytical_and_bounds",
+      "note": "Proves exact variances, covariance, commutator [J_x, J_y] = i J_z, repaired orthogonal-state projections, and all four bound families for Sec. 3.2 / App. A.2 spin-1 SU(2) model (Eqs. 28-29)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_universal_saturation_pi_div_two",
+      "note": "Proves exact universal collapse of all eight bounds L_1..L_4 = U_1..U_4 = 1 at phi = pi/2 for every theta and sign s = +/-1 (Sec. 3.2, Fig. 2)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3_su11_analytical_and_bounds",
+      "note": "Proves exact variances, covariance, commutator, repaired orthogonal state, and all four bound families for Sec. 3.3 / App. A.3 two-mode SU(1,1) model (Eqs. 30-31)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e001_eq36_min_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Sec. 4 Eq. (36) U^perp min->max typo (e001).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e002_eq29_eq31_conj_phase_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying Eqs. (29) and (31) orthogonal-state phase-sign typo (e002).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e003_appA2_sign_typo_witness",
+      "note": "Dedicated disjoint Lean witness certifying App. A.2 variance sign swap and p. 8 J_y-eigenstate remark typo (e003).",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1NumOp_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1PsiPerp_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp_orth",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1PsiPerp_orth)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1Psi_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1QuadOp_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_expect_A",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1_expect_A)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_expect_B",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex1_expect_B)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2Jx_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2Jy_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2PsiPerpFixed_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed_orth",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2PsiPerpFixed_orth)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2Psi_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_commutator_eq_I_Jz",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2_commutator_eq_I_Jz)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_expect_Jx",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2_expect_Jx)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_expect_Jy",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex2_expect_Jy)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex3Kx_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky_isSymmetric",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex3Ky_isSymmetric)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex3PsiPerpFixed_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed_orth",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex3PsiPerpFixed_orth)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi_norm",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (ex3Psi_norm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_zero",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (mkC3_apply_zero)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_one",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (mkC3_apply_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_two",
+      "note": "Auxiliary C^3 operator symmetry, state normalization/orthogonality, or expectation lemma for Sec. 3 canonical examples (mkC3_apply_two)."
+    }
+  ],
+  "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
+  "venue": "arXiv:2508.02036v1",
+  "year": "2025"
 }

@@ -23530,6 +23530,21 @@
     "statement": "theorem dirY_unit : QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 QatlibQuantumInformation.Papers.InferredVarUR22.dirY",
     "statement_sha256": "1cccc2f674e3a4f24ca3524c002bf67b1f4b365cb7bb51b4cea4ec379fa68cd5"
   },
+  "QatlibQuantumInformation.Papers.InferredVarUR22.erratum_e001_eq29_eq32_denom_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/InferredVarUR22/PureConcurrenceAndWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness",
+    "note": "Dedicated disjoint Lean witness confirming typo `e001` in Eqs. (29)–(32) of\narXiv:1909.11486v2 (misprinted cross-term denominator pairing `Δ²S_A / Δ²S_B + Δ²Q_A / Δ²Q_B`\nvs exact algebraic pairing `Δ²S_A / Δ²Q_B + Δ²Q_A / Δ²S_B`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "InferredVarUR22",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_e001_eq29_eq32_denom_typo_witness : QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar\n      QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n      QatlibQuantumInformation.Papers.InferredVarUR22.dirX *\n    QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar\n      QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n      QatlibQuantumInformation.Papers.InferredVarUR22.dirZ <\n  QatlibQuantumInformation.Papers.InferredVarUR22.localVarA\n        QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n        QatlibQuantumInformation.Papers.InferredVarUR22.dirX *\n      QatlibQuantumInformation.Papers.InferredVarUR22.localVarA\n        QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n        QatlibQuantumInformation.Papers.InferredVarUR22.dirZ -\n    QatlibQuantumInformation.Papers.InferredVarUR22.gWitness\n        QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState *\n      (QatlibQuantumInformation.Papers.InferredVarUR22.localVarA\n            QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n            QatlibQuantumInformation.Papers.InferredVarUR22.dirX /\n          QatlibQuantumInformation.Papers.InferredVarUR22.localVarB\n            QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n            QatlibQuantumInformation.Papers.InferredVarUR22.dirX +\n        QatlibQuantumInformation.Papers.InferredVarUR22.localVarA\n            QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n            QatlibQuantumInformation.Papers.InferredVarUR22.dirZ /\n          QatlibQuantumInformation.Papers.InferredVarUR22.localVarB\n            QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagState\n            QatlibQuantumInformation.Papers.InferredVarUR22.dirZ)",
+    "statement_sha256": "8a061d4943a9d77de3058537dd572a27b60ad3b45b0388f51281b0dab358d179"
+  },
   "QatlibQuantumInformation.Papers.InferredVarUR22.example_pure_schmidt_state": {
     "file": "QatlibQuantumInformation/Papers/InferredVarUR22/InferredVarianceUR.lean",
     "module": "QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR",
@@ -23780,6 +23795,55 @@
     "statement": "theorem proposition4_prod_gWitness_bound : ∀ (ρ : MState (Fin 2 × Fin 2)) {n m : Fin 3 → ℝ},\n  QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 n →\n    QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 m →\n      0 < QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n →\n        0 < QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m →\n          QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n *\n                QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m -\n              QatlibQuantumInformation.Papers.InferredVarUR22.gWitness ρ *\n                (QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n /\n                    QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m +\n                  QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m /\n                    QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n) ≤\n            QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ n *\n              QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ m",
     "statement_sha256": "daff64e4402701e5e474bc318fcad32c63c33fb7b6fd6c22dd50a52248db20d0"
   },
+  "QatlibQuantumInformation.Papers.InferredVarUR22.propositions_1_and_3_pure_concurrence_unconditional": {
+    "file": "QatlibQuantumInformation/Papers/InferredVarUR22/PureConcurrenceAndWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness",
+    "note": "**Unconditional Proposition 1 & Proposition 3 for Pure Two-Qubit States (Eqs. (23), (25), (26), (29))**:\nEliminates the external `|CC| ≤ C` hypothesis completely: for EVERY normalized pure two-qubit\nstate `ψ`, EVERY pair of unit directions `n, m ∈ ℝ³` with `Δ²S_B > 0` and `Δ²Q_B > 0`,\nboth the sum bound (Proposition 1 / Eqs. (23), (25), (26)) and the corrected product bound\n(Proposition 3 / Eq. (29)) hold unconditionally with Wootters concurrence `C = pureConcurrence ψ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "InferredVarUR22"
+      }
+    ],
+    "statement": "theorem propositions_1_and_3_pure_concurrence_unconditional : ∀ (ψ : Fin 2 × Fin 2 → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1) {n m : Fin 3 → ℝ},\n  QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 n →\n    QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 m →\n      0 <\n          QatlibQuantumInformation.Papers.InferredVarUR22.localVarB\n            (QatlibQuantumInformation.Papers.InferredVarUR22.pureState ψ hψ) n →\n        0 <\n            QatlibQuantumInformation.Papers.InferredVarUR22.localVarB\n              (QatlibQuantumInformation.Papers.InferredVarUR22.pureState ψ hψ) m →\n          have ρ := QatlibQuantumInformation.Papers.InferredVarUR22.pureState ψ hψ;\n          have C := QatlibQuantumInformation.Papers.InferredVarUR22.pureConcurrence ψ;\n          QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n +\n                  QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m -\n                C ^ 2 *\n                  (1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n +\n                    1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m) ≤\n              QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ n +\n                QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ m ∧\n            1 - |QatlibQuantumInformation.Papers.InferredVarUR22.dot3 n m| -\n                  C ^ 2 *\n                    (1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n +\n                      1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m) ≤\n                QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ n +\n                  QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ m ∧\n              QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n *\n                    QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m -\n                  C ^ 2 *\n                    (QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n /\n                        QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m +\n                      QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m /\n                        QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n) ≤\n                QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ n *\n                  QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ m",
+    "statement_sha256": "8a1550e57d0dad03c14e1b19349ab0977385b4f59a30348d234446fca0ed67b2"
+  },
+  "QatlibQuantumInformation.Papers.InferredVarUR22.pureStateMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/InferredVarUR22/PureConcurrenceAndWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness",
+    "note": "theorem pureStateMat_herm : ∀ (ψ : Fin 2 × Fin 2 → ℂ), (QatlibQuantumInformation.Papers.InferredVarUR22.pureStateMat ψ).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "InferredVarUR22",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem pureStateMat_herm : ∀ (ψ : Fin 2 × Fin 2 → ℂ), (QatlibQuantumInformation.Papers.InferredVarUR22.pureStateMat ψ).IsHermitian",
+    "statement_sha256": "d9b91311bc2fc4eadaeb5413d589a2f57714a70b5cdfc651e485ff88eabf578c"
+  },
+  "QatlibQuantumInformation.Papers.InferredVarUR22.pure_max_connCorr_and_gWitness_eq_concurrence": {
+    "file": "QatlibQuantumInformation/Papers/InferredVarUR22/PureConcurrenceAndWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness",
+    "note": "**Theorem 1 (Eq. (11) & Sec. III.A.3 p. 5 — Pure-State Maximum Connected Correlator =\nWootters Concurrence & Exact `G`-Witness Formula)**:\nFor EVERY normalized pure two-qubit state `ψ : Fin 2 × Fin 2 → ℂ` (`∑ p, ‖ψ p‖² = 1`),\nlet `ρ := pureState ψ hψ` and `C := pureConcurrence ψ = 2 ‖ψ_{00} ψ_{11} - ψ_{01} ψ_{10}‖`:\n(i) `0 ≤ C ∧ C ≤ 1`;\n(ii) For ALL unit Bloch vectors `n, m ∈ ℝ³`, `|connCorr ρ n m| ≤ C`;\n(iii) Attainment: `∃ n m, IsUnitVec3 n ∧ IsUnitVec3 m ∧ connCorr ρ n m = C`;\n(iv) Exact pure-state `G`-witness identity (Sec. III.A.3 p. 5): `gWitness ρ = C² * (2 + C²)`,\n     and consequently `gWitness ρ ≤ 1 + 2 * C²` (Eq. (28)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "InferredVarUR22"
+      }
+    ],
+    "statement": "theorem pure_max_connCorr_and_gWitness_eq_concurrence : ∀ (ψ : Fin 2 × Fin 2 → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n  have ρ := QatlibQuantumInformation.Papers.InferredVarUR22.pureState ψ hψ;\n  have C := QatlibQuantumInformation.Papers.InferredVarUR22.pureConcurrence ψ;\n  (0 ≤ C ∧ C ≤ 1) ∧\n    (∀ (n m : Fin 3 → ℝ),\n        QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 n →\n          QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 m →\n            |QatlibQuantumInformation.Papers.InferredVarUR22.connCorr ρ n m| ≤ C) ∧\n      (∃ n m,\n          QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 n ∧\n            QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 m ∧\n              QatlibQuantumInformation.Papers.InferredVarUR22.connCorr ρ n m = C) ∧\n        QatlibQuantumInformation.Papers.InferredVarUR22.gWitness ρ = C ^ 2 * (2 + C ^ 2) ∧\n          QatlibQuantumInformation.Papers.InferredVarUR22.gWitness ρ ≤ 1 + 2 * C ^ 2",
+    "statement_sha256": "b23595f8e4a801fe3f5399cca8485b3cc130d10f0a1daca7361293a4ee3088fe"
+  },
   "QatlibQuantumInformation.Papers.InferredVarUR22.schmidtStateMat_herm": {
     "file": "QatlibQuantumInformation/Papers/InferredVarUR22/InferredVarianceUR.lean",
     "module": "QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR",
@@ -23825,6 +23889,23 @@
     ],
     "statement": "theorem wernerStateMat_herm : ∀ (p : ℝ), (QatlibQuantumInformation.Papers.InferredVarUR22.wernerStateMat p).IsHermitian",
     "statement_sha256": "08ac17054fea8fcdfcdfacb5c55681d174e25a1ada75afc7c54f54831a3b52a7"
+  },
+  "QatlibQuantumInformation.Papers.InferredVarUR22.werner_gWitness_le_one_add_two_concurrence_sq_eq28": {
+    "file": "QatlibQuantumInformation/Papers/InferredVarUR22/PureConcurrenceAndWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness",
+    "note": "**Mixed-State `G ≤ 1 + 2 C²` & Eq. (28) Bound on Two-Qubit Werner States (Sec. III.A.3)**:\nFor every two-qubit Werner state `ρ_W(p)` (`0 ≤ p ≤ 1`), its exact Wootters concurrence\n`C(ρ_W(p)) = max 0 ((3p - 1) / 2)` satisfies `G(ρ_W(p)) = 3 p² ≤ 1 + 2 C(ρ_W(p))²`\n(with exact gap `(3/2)(p - 1)² ≥ 0` on `[1/3, 1]` and `1 - 3p² ≥ 2/3 > 0` on `[0, 1/3]`),\nyielding the Eq. (28) inferred-variance uncertainty relation unconditionally for all unit `n, m`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "InferredVarUR22"
+      }
+    ],
+    "statement": "theorem werner_gWitness_le_one_add_two_concurrence_sq_eq28 : ∀ {p : ℝ} (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.InferredVarUR22.wernerState hp0 hp1;\n  have C := QatlibQuantumInformation.Papers.InferredVarUR22.wernerConcurrence p;\n  QatlibQuantumInformation.Papers.InferredVarUR22.gWitness ρ ≤ 1 + 2 * C ^ 2 ∧\n    ∀ {n m : Fin 3 → ℝ},\n      QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 n →\n        QatlibQuantumInformation.Papers.InferredVarUR22.IsUnitVec3 m →\n          0 < QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n →\n            0 < QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m →\n              QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ n +\n                    QatlibQuantumInformation.Papers.InferredVarUR22.localVarA ρ m -\n                  (1 + 2 * C ^ 2) *\n                    (1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ n +\n                      1 / QatlibQuantumInformation.Papers.InferredVarUR22.localVarB ρ m) ≤\n                QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ n +\n                  QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar ρ m",
+    "statement_sha256": "676ea1c8813cfab5ef6672742e9310d66eebf4ff9bbef9f896557614f55ed095"
   },
   "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_finset_sum": {
     "file": "QatlibQuantumInformation/Papers/JMClassical14/JMClassicality.lean",
@@ -25592,6 +25673,435 @@
     "statement": "theorem eq36_min_typo_counterexample : have d1 := 1;\nhave d2 := 2;\n(0 + (2 - 0) * min d1 d2) ^ 2 - (d1 * d2 + d2 * d1) < d1 ^ 2 + d2 ^ 2",
     "statement_sha256": "883979872dc1fcee4d52f0776ec7873f9074e26b40eb7efac7c3c6c76df4fd34"
   },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e001_eq36_min_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Erratum `e001` witness**: disjoint witness of the printed `min` vs `max` typo in Eq. (36)\n`U^⊥` (for `n = 2`, `d₁ = 1`, `d₂ = 2`, `F^⊥ = G^⊥ = 0`, printed `U^⊥ = 0 < 5 = d₁² + d₂²`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MaligrandaUR25",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_e001_eq36_min_typo_witness : (0 + (2 - 0) * min 1 2) ^ 2 - (1 * 2 + 2 * 1) < 1 ^ 2 + 2 ^ 2",
+    "statement_sha256": "6e7dcf18c88f24c793ec4047bcdacd6df7b97f5c7734072a21a903288661fb01"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e002_eq29_eq31_conj_phase_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Erratum `e002` witness**: printed Eqs. (29) and (31) write `e^{-iφ}` instead of `e^{+iφ}`\nin `|ψ^⊥⟩`, violating orthogonality `⟨ψ^⊥|ψ⟩ = 0`: at `θ = π / 4, φ = π / 2`, both printed\nstates satisfy `⟪ψ^⊥_printed, ψ⟫ = √3 / 2 ≠ 0`, whereas replacing `e^{-iφ}` with `e^{+iφ}`\nrestores exact orthogonality (`ex2PsiPerpFixed_orth`, `ex3PsiPerpFixed_orth`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MaligrandaUR25",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_e002_eq29_eq31_conj_phase_typo_witness : inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpPrinted (Real.pi / 4) (Real.pi / 2))\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi (Real.pi / 4) (Real.pi / 2)) =\n    ↑(√3 / 2) ∧\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpPrinted (Real.pi / 4) (Real.pi / 2))\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi (Real.pi / 4) (Real.pi / 2)) =\n      ↑(√3 / 2) ∧\n    ↑(√3 / 2) ≠ 0",
+    "statement_sha256": "ed775f4d6feb3eded44a9961e89a2defb76fa4820a8172c61c498c51211ab80d"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.erratum_e003_appA2_sign_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Erratum `e003` witness**: Appendix A.2 prints `ΔJ_x² = (1/2)(1 - sin(2θ) cos φ)` and\n`ΔJ_y² = (1/2)(1 + sin(2θ) cos φ)` with swapped signs (and p. 8 remarks that `|ψ⟩` becomes a\n`J_y`-eigenstate at `φ = π/2`); for `|ψ(π/4, 0)⟩ = (|-1⟩ + |1⟩)/√2`, true `ΔJ_x² = 1 ≠ 0` and\n`ΔJ_y² = 0 ≠ 1`, while at `φ = π/2`, `ΔJ_y² = 1/2 ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MaligrandaUR25",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_e003_appA2_sign_typo_witness : QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi (Real.pi / 4) 0) =\n    1 ∧\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi (Real.pi / 4) 0) =\n      0 ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi (Real.pi / 4) (Real.pi / 2)) =\n      1 / 2",
+    "statement_sha256": "d68d6af78990d5613b4ffbee4b80441c50fc6bf908a6beb2963a5ba742c0194f"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1NumOp_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1NumOp_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp).IsSymmetric",
+    "statement_sha256": "84cf5ede7b6b72f831f386e0f8ea2e33bdb2611cb1f341836b480358dc0069f5"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1PsiPerp_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1PsiPerp_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ‖ = 1",
+    "statement_sha256": "c9cf082f3bdaea20900ca6256b7f9d836760dc39b403203adfbf6e416388ec61"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp_orth": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1PsiPerp_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1PsiPerp_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    0",
+    "statement_sha256": "b54c7908ab2c0907061c90bd67d79a38f7dbb9f3cb709580d868d4c6270bc92e"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ‖ = 1",
+    "statement_sha256": "dd5219f4218a003ca5a61aa541bfbe69202baa9fdacf91fbba30deab09e1a87b"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1QuadOp_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1QuadOp_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp).IsSymmetric",
+    "statement_sha256": "3757a33ce127bfe1516da5e6e7f6eaa0f3d0c5f8565bd2952731992f2cd85f4b"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_expect_A": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1_expect_A : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    Real.sin θ ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1_expect_A : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    Real.sin θ ^ 2",
+    "statement_sha256": "08db8a1a616ca39d2449e131bb7b3a5ebf7a72ff0760a7fb26260f7f544c8bfa"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_expect_B": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex1_expect_B : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal\n      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    Real.cos θ * Real.sin θ * Real.cos φ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1_expect_B : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal\n      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n    Real.cos θ * Real.sin θ * Real.cos φ",
+    "statement_sha256": "309bc405e173a2592d5d4c93db3ac4c3e97fe8552113c425f4b55560dd3a9f8f"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex1_oscillating_field_analytical_and_bounds": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Sec. 3.1 / Appendix A.1 (Eqs. 26–27)**: Exact closed-form analytical expressions for the\noscillating-field number-quadrature system `(Â, B̂) = (a†a, (a + a†)/2)` on `|ψ(θ, φ)⟩` and\n`|ψ⊥(θ, φ)⟩`, together with direct instantiation of all four uncertainty and reverse-uncertainty\nrelations (`Eqs. 14, 18, 21, 23`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex1_oscillating_field_analytical_and_bounds : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n      Real.cos θ ^ 2 * Real.sin θ ^ 2 ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance\n          QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n          (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n        1 / 4 * (Real.sin θ ^ 2 * (3 - 4 * Real.cos θ ^ 2 * Real.cos φ ^ 2) + Real.cos θ ^ 2) ∧\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n          1 / 4 * (Real.cos θ ^ 2 + 3 * Real.sin θ ^ 2 + Real.sin (2 * θ) ^ 2 * Real.sin φ ^ 2) ∧\n        QatlibQuantumInformation.Concepts.ObservableVariance.qCov\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) =\n            1 / 8 * Real.sin (4 * θ) * Real.cos φ ∧\n          inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)\n                ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp)\n                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)) =\n              -Complex.I * ↑(Real.cos θ * Real.sin θ * Real.sin φ) ∧\n            inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ)\n                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)) =\n                -↑(Real.cos θ * Real.sin θ) ∧\n              inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ)\n                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)) =\n                  -1 / 2 * (↑(Real.cos (2 * θ) * Real.cos φ) - Complex.I * ↑(Real.sin φ)) ∧\n                ∀ (s : ℝ),\n                  s ^ 2 = 1 →\n                    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                          (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≠\n                        0 →\n                      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≠\n                          0 →\n                        (QatlibQuantumInformation.Papers.MaligrandaUR25.L1\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) s ≤\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ∧\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≤\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.U1\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) s) ∧\n                          (QatlibQuantumInformation.Papers.MaligrandaUR25.L2\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ) s ≤\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                  QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ∧\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                  QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≤\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.U2\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ) s) ∧\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.L3\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) s ≤\n                                  QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                    QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ∧\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                    QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≤\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.U3\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) s) ∧\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.L4\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ) s ≤\n                                  QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                    QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ∧\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) +\n                                    QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ) ≤\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.U4\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1NumOp\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex1QuadOp\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1Psi θ φ)\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex1PsiPerp θ φ) s",
+    "statement_sha256": "bab2d5fd8e485a6e6a6e0cbdbd29f2917af121632f6a1bce2d419f4282ae97d5"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2Jx_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2Jx_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx).IsSymmetric",
+    "statement_sha256": "f84071eebd9aeb0b9fdc00f158d45cf2e8967d85572c115dd45b434bed88b242"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2Jy_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2Jy_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy).IsSymmetric",
+    "statement_sha256": "60547094007831115552bd6a120ed3c87d515a02fdb3640379d6e58d6956ab4c"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2PsiPerpFixed_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2PsiPerpFixed_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ‖ = 1",
+    "statement_sha256": "dfaa6d74c88ed267fb4821c32a04ef173a3294dec6628015f4fcb1f77353173f"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed_orth": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2PsiPerpFixed_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2PsiPerpFixed_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "statement_sha256": "ad71df9ec01bd735f59329d81e84f7b178e8d4fee2f6389628a9f8c5e2ceb845"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ‖ = 1",
+    "statement_sha256": "d1e55ef37f3c21dd92cdf5dff2e7ff753210cd0c2a97a0b7b3e1af5afb9ad276"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_commutator_eq_I_Jz": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "Canonical `SU(2)` commutation relation `[J_x, J_y] = i J_z` on `ℂ³`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2_commutator_eq_I_Jz : ∀ (v : QatlibQuantumInformation.Papers.MaligrandaUR25.C3),\n  (QatlibQuantumInformation.Concepts.ObservableVariance.commutator QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n        QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy)\n      v =\n    Complex.I • QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jz v",
+    "statement_sha256": "c78fde05e558530aa9282e646249ee8bb0bfc23cecfd336b7e266ad6666a981c"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_expect_Jx": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2_expect_Jx : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2_expect_Jx : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "statement_sha256": "f5eae12df1121791ae30b1e22c36b7e69e36fe1ccf2319a0a5e75d091839e8cb"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_expect_Jy": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex2_expect_Jy : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2_expect_Jy : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n    0",
+    "statement_sha256": "d44098e8b3d8f07eb6d9551cd1bd6e5859347283834cabfcfdb0f090f762c72f"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_analytical_and_bounds": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Sec. 3.2 / Appendix A.2 (Eqs. 28–29)**: Exact closed-form variances, variance sum `= 1`,\ncovariance, commutator `⟨[J_x, J_y]⟩ = -i cos(2θ)`, repaired orthogonal projections, and\ninstantiation of all four forward/reverse uncertainty families for the spin-1 `SU(2)` system.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2_spin1_analytical_and_bounds : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n      1 / 2 * (1 + Real.sin (2 * θ) * Real.cos φ) ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n          (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n        1 / 2 * (1 - Real.sin (2 * θ) * Real.cos φ) ∧\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) +\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n          1 ∧\n        QatlibQuantumInformation.Concepts.ObservableVariance.qCov QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) =\n            -(Real.sin θ * Real.cos θ * Real.sin φ) ∧\n          inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)\n                ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy)\n                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)) =\n              -Complex.I * ↑(Real.cos (2 * θ)) ∧\n            inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ)\n                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)) =\n                ↑(√2 / 4) * (↑(Real.cos θ) + ↑(Real.sin θ) * Complex.exp (Complex.I * ↑φ)) ∧\n              inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ)\n                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)) =\n                  -Complex.I * ↑(√2 / 4) * (↑(Real.cos θ) - ↑(Real.sin θ) * Complex.exp (Complex.I * ↑φ)) ∧\n                ∀ (s : ℝ),\n                  s ^ 2 = 1 →\n                    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                          (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) ≠\n                        0 →\n                      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) ≠\n                          0 →\n                        (QatlibQuantumInformation.Papers.MaligrandaUR25.L1\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) s ≤\n                              1 ∧\n                            1 ≤\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.U1\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) s) ∧\n                          (QatlibQuantumInformation.Papers.MaligrandaUR25.L2\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ) s ≤\n                                1 ∧\n                              1 ≤\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.U2\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ) s) ∧\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.L3\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) s ≤\n                                  1 ∧\n                                1 ≤\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.U3\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ) s) ∧\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.L4\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ) s ≤\n                                  1 ∧\n                                1 ≤\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.U4\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ φ)\n                                    (QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ φ) s",
+    "statement_sha256": "16ce8b1f63a2d97d4aba4ff32b723b7231d9d597e895cb427f5784cb52a3ba3b"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex2_spin1_universal_saturation_pi_div_two": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Fig. 2 Exact Universal Saturation at `φ = π / 2`**:\nFor EVERY angle `θ` and BOTH signs `s ∈ {1, -1}`, the spin-1 state `|ψ(θ, π/2)⟩` has equal\nvariances `ΔJ_x² = ΔJ_y² = 1/2`, causing ALL FOUR forward and reverse uncertainty families\n(`L₁, U₁, L₂, U₂, L₃, U₃, L₄, U₄`) to collapse identically to the exact variance sum `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex2_spin1_universal_saturation_pi_div_two : ∀ (θ s : ℝ),\n  s ^ 2 = 1 →\n    have ψ := QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Psi θ (Real.pi / 2);\n    have ψP := QatlibQuantumInformation.Papers.MaligrandaUR25.ex2PsiPerpFixed θ (Real.pi / 2);\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n          ψ =\n        1 / 2 ∧\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy\n            ψ =\n          1 / 2 ∧\n        QatlibQuantumInformation.Papers.MaligrandaUR25.L1 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ s =\n            1 ∧\n          QatlibQuantumInformation.Papers.MaligrandaUR25.U1 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ s =\n              1 ∧\n            QatlibQuantumInformation.Papers.MaligrandaUR25.L2 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ ψP s =\n                1 ∧\n              QatlibQuantumInformation.Papers.MaligrandaUR25.U2 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ ψP s =\n                  1 ∧\n                QatlibQuantumInformation.Papers.MaligrandaUR25.L3 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ s =\n                    1 ∧\n                  QatlibQuantumInformation.Papers.MaligrandaUR25.U3 QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                        QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ s =\n                      1 ∧\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.L4\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ ψP s =\n                        1 ∧\n                      QatlibQuantumInformation.Papers.MaligrandaUR25.U4\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jx\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.ex2Jy ψ ψP s =\n                        1",
+    "statement_sha256": "388f995a96e195f4acc14579b77bd39dea6eb0873e99e6f8528b33f87cf0e140"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex3Kx_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3Kx_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx).IsSymmetric",
+    "statement_sha256": "624c715f356bc31ba3eeb04a23ea86997d00fd3ed13ede6d7f9899e64b90aea8"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky_isSymmetric": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex3Ky_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky).IsSymmetric",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3Ky_isSymmetric : (↑QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky).IsSymmetric",
+    "statement_sha256": "4190468783cbd8fc4c00cb99083e549e383367ff642648fd471c5d412780416e"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex3PsiPerpFixed_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3PsiPerpFixed_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ‖ = 1",
+    "statement_sha256": "38b11499d606d55ca15a20c0d92f5113a4ed7c64e7c25e3d904adcc8d81eb6e9"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed_orth": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex3PsiPerpFixed_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n    0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3PsiPerpFixed_orth : ∀ (θ φ : ℝ),\n  inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ)\n      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n    0",
+    "statement_sha256": "b96e822966a25a92578cc089c62cd1a6341bfd2c2aa588a20e6bb40b380bb5ec"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi_norm": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem ex3Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ‖ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3Psi_norm : ∀ (θ φ : ℝ), ‖QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ‖ = 1",
+    "statement_sha256": "2f6112fbc3acf6d3bd5bfb28d3e414f6cdeb6c09e83a5a3ab8f90bb88efd7c79"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.ex3_su11_analytical_and_bounds": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "**Sec. 3.3 / Appendix A.3 (Eqs. 30–31)**: Exact closed-form analytical expressions for the\ntwo-mode `SU(1,1)` system `(K_x, K_y)` on `|ψ(θ, φ)⟩` and repaired `|ψ⊥_fixed(θ, φ)⟩`, together\nwith direct instantiation of all four uncertainty and reverse-uncertainty families (`Eqs. 14, 18,\n21, 23`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem ex3_su11_analytical_and_bounds : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n      1 / 16 * (11 - 2 * Real.sin (2 * θ) ^ 2 * Real.cos (2 * φ) - 8 * Real.cos (2 * θ) + Real.cos (4 * θ)) ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n          (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n        Real.sin θ ^ 2 * (1 - Real.cos θ ^ 2 * Real.sin φ ^ 2) + 1 / 4 ∧\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n          1 / 8 * (11 - 8 * Real.cos (2 * θ) + Real.cos (4 * θ)) ∧\n        QatlibQuantumInformation.Concepts.ObservableVariance.qCov QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) =\n            Real.cos θ ^ 2 * Real.sin θ ^ 2 * Real.sin φ * Real.cos φ ∧\n          inner ℂ (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)\n                ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                    QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky)\n                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)) =\n              Complex.I / 2 * ↑(Real.cos (2 * θ) - 2) ∧\n            ∀ (s : ℝ),\n              s ^ 2 = 1 →\n                QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                      QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                      (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≠\n                    0 →\n                  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev\n                        QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                        (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≠\n                      0 →\n                    (QatlibQuantumInformation.Papers.MaligrandaUR25.L1\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) s ≤\n                          QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ∧\n                        QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≤\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.U1\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                            (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) s) ∧\n                      (QatlibQuantumInformation.Papers.MaligrandaUR25.L2\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ) s ≤\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ∧\n                          QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≤\n                            QatlibQuantumInformation.Papers.MaligrandaUR25.U2\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)\n                              (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ) s) ∧\n                        (QatlibQuantumInformation.Papers.MaligrandaUR25.L3\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) s ≤\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ∧\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≤\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.U3\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) s) ∧\n                          QatlibQuantumInformation.Papers.MaligrandaUR25.L4\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ) s ≤\n                              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ∧\n                            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) +\n                                QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                                  QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                  (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ) ≤\n                              QatlibQuantumInformation.Papers.MaligrandaUR25.U4\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Kx\n                                QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Ky\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3Psi θ φ)\n                                (QatlibQuantumInformation.Papers.MaligrandaUR25.ex3PsiPerpFixed θ φ) s",
+    "statement_sha256": "330b5991a46731efac8fdac45077bb14ea1744b8c7cd6090be5973670d85fa5c"
+  },
   "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality": {
     "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/MaligrandaUR.lean",
     "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR",
@@ -25655,6 +26165,54 @@
     ],
     "statement": "theorem maligranda_norm_sq_bounds : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] {x₁ x₂ : E},\n  x₁ ≠ 0 →\n    x₂ ≠ 0 →\n      have a := ‖x₁‖;\n      have b := ‖x₂‖;\n      have D := ‖a⁻¹ • x₁ + b⁻¹ • x₂‖;\n      have FR := (‖x₁ + x₂‖ + min a b * (2 - D)) ^ 2;\n      have FL := (‖x₁ + x₂‖ + max a b * (2 - D)) ^ 2;\n      1 / 2 * FR ≤ a ^ 2 + b ^ 2 ∧ a ^ 2 + b ^ 2 ≤ FL - 2 * a * b",
     "statement_sha256": "011fd2627a791ce53999f84c2ca26276a81e7b869869984926b1888fe7c491c8"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_one": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem mkC3_apply_one : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 1 = b",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem mkC3_apply_one : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 1 = b",
+    "statement_sha256": "bb091c3657045707afcd5de76383a1689014dbb4339674a8c7825801c50fa036"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_two": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem mkC3_apply_two : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 2 = c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem mkC3_apply_two : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 2 = c",
+    "statement_sha256": "16f2c052851a4dab56a645b195a86816fbe0e7ab61b07791c6a6b6e2c9a7a241"
+  },
+  "QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3_apply_zero": {
+    "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/CanonicalExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
+    "note": "theorem mkC3_apply_zero : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 0 = a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MaligrandaUR25"
+      }
+    ],
+    "statement": "theorem mkC3_apply_zero : ∀ (a b c : ℂ), (QatlibQuantumInformation.Papers.MaligrandaUR25.mkC3 a b c).ofLp 0 = a",
+    "statement_sha256": "d2714c7af949d7da81c2340b3fb335d5da259ea1951097df5e35ae3c5646b0f1"
   },
   "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35": {
     "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/MaligrandaUR.lean",
@@ -34104,6 +34662,55 @@
     "statement": "theorem aggregate_sum : ∀ {Ont : Type} [inst : Fintype Ont] (ξX ξZ μ : Ont → ℝ),\n  ∑ o, μ o = 1 → ∑ i, QatlibQuantumInformation.Papers.NonclassUR22.aggregate ξX ξZ μ i = 1",
     "statement_sha256": "e1f587284cea1242ebae95f5ca348cb1093e3d37d1ace181494ac834eea3a8d1"
   },
+  "QatlibQuantumInformation.Papers.NonclassUR22.appendixB_ref41_eight_facets_equiv": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "**Main Theorem 2 (Appendix B, Eqs. (B1a)–(B1h) & (B2))**:\nUnder the `A₂₁`-symmetry assignment `P_{1s} = (signZ s * z + 1) / 2` and\n`P_{2s} = (signX s * x + 1) / 2` (`s = 1, 2, 3, 4` indexed by `0, 1, 2, 3`),\nRef. [41]'s eight noncontextuality inequalities Eqs. (B1a)–(B1h) are algebraically equivalent\nto the four facets `|x| + |z| ≤ 1` (Eq. (A34) / Eq. (12)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "NonclassUR22"
+      }
+    ],
+    "statement": "theorem appendixB_ref41_eight_facets_equiv : ∀ (x z : ℝ),\n  have P1 := fun s => (QatlibQuantumInformation.Papers.NonclassUR22.signZ s * z + 1) / 2;\n  have P2 := fun s => (QatlibQuantumInformation.Papers.NonclassUR22.signX s * x + 1) / 2;\n  P1 1 + P2 1 - P2 2 - P1 3 ≤ 1 ∧\n      P1 1 + P2 1 - P1 2 - P2 3 ≤ 1 ∧\n        P2 1 + P1 2 - P1 1 - P2 3 ≤ 1 ∧\n          P1 1 + P2 2 - P2 1 - P1 3 ≤ 1 ∧\n            P2 1 + P1 3 - P1 1 - P2 2 ≤ 1 ∧\n              P2 2 + P1 3 - P1 1 - P2 1 ≤ 1 ∧ P1 1 + P2 3 - P2 1 - P1 2 ≤ 1 ∧ P1 2 + P2 3 - P1 1 - P2 1 ≤ 1 ↔\n    |x| + |z| ≤ 1",
+    "statement_sha256": "9626df36de604aa6d8f37d913885469f51d1a5f0f4635599590ab403acf03618"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.appendixC_three_obs_octahedral_bound_and_foil_theories": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "**Main Theorem 3 (Appendix C Eq. (C7) on Arbitrary Measurable Ontic Spaces, Qubit `A₃¹` Orbit,\nDepolarized Threshold `η ≥ 1 - 1/√3`, Quantum `√3` Violation, and Foil Theories Eqs. (C1)–(C7))**:\n(i) On ANY measurable ontic space `Ω`, any preparation-noncontextual ontological model realizing\n    the `A₃¹` orbit Eqs. (C5)–(C6) obeys `|⟨X⟩₁| + |⟨Y⟩₁| + |⟨Z⟩₁| ≤ 1` (Eq. (C7));\n(ii) Every qubit state `r` (`‖r‖ ≤ 1`) has an explicit 8-state qubit `A₃¹` orbit satisfying\n     Eqs. (C5)–(C6);\n(iii) For the `η`-depolarized qubit theory (`0 ≤ η ≤ 1`), Eq. (C2) `⟨X⟩² + ⟨Y⟩² + ⟨Z⟩² ≤ (1 - η)²`\n      holds, and `|⟨X⟩| + |⟨Y⟩| + |⟨Z⟩| ≤ 1` holds for all states whenever `η ≥ 1 - 1/√3`\n      (correcting typo `e002`);\n(iv) Pure qubit state `(1/√3, 1/√3, 1/√3)` attains `|⟨X⟩| + |⟨Y⟩| + |⟨Z⟩| = √3 > 1` (violating\n     Eq. (C7)), while the gbit / simplicial box `(1, 1, 1)` attains `3` (Eqs. (C3)–(C4)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NonclassUR22"
+      }
+    ],
+    "statement": "theorem appendixC_three_obs_octahedral_bound_and_foil_theories : (∀ {Ω : Type} [inst : MeasurableSpace Ω] (ξX ξY ξZ : Ω → ℝ),\n    Measurable ξX →\n      Measurable ξY →\n        Measurable ξZ →\n          (∀ (ω : Ω), 0 ≤ ξX ω ∧ ξX ω ≤ 1) →\n            (∀ (ω : Ω), 0 ≤ ξY ω ∧ ξY ω ≤ 1) →\n              (∀ (ω : Ω), 0 ≤ ξZ ω ∧ ξZ ω ≤ 1) →\n                ∀ (μ : Fin 8 → MeasureTheory.Measure Ω) [∀ (k : Fin 8), MeasureTheory.IsProbabilityMeasure (μ k)],\n                  (∀ (k : Fin 8),\n                      ∫ (ω : Ω), 2 * ξX ω - 1 ∂μ k =\n                        QatlibQuantumInformation.Papers.NonclassUR22.signX3 k * ∫ (ω : Ω), 2 * ξX ω - 1 ∂μ 0) →\n                    (∀ (k : Fin 8),\n                        ∫ (ω : Ω), 2 * ξY ω - 1 ∂μ k =\n                          QatlibQuantumInformation.Papers.NonclassUR22.signY3 k * ∫ (ω : Ω), 2 * ξY ω - 1 ∂μ 0) →\n                      (∀ (k : Fin 8),\n                          ∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ k =\n                            QatlibQuantumInformation.Papers.NonclassUR22.signZ3 k * ∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ 0) →\n                        μ 7 + μ 0 + (μ 7 + μ 0) = μ 0 + μ 3 + μ 5 + μ 6 →\n                          μ 4 + μ 3 + (μ 4 + μ 3) = μ 0 + μ 3 + μ 5 + μ 6 →\n                            μ 2 + μ 5 + (μ 2 + μ 5) = μ 0 + μ 3 + μ 5 + μ 6 →\n                              μ 1 + μ 6 + (μ 1 + μ 6) = μ 0 + μ 3 + μ 5 + μ 6 →\n                                |∫ (ω : Ω), 2 * ξX ω - 1 ∂μ 0| + |∫ (ω : Ω), 2 * ξY ω - 1 ∂μ 0| +\n                                    |∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ 0| ≤\n                                  1) ∧\n  (∀ (r : Fin 3 → ℝ),\n      QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm r ≤ 1 →\n        have S := fun k =>\n          QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp 1\n            ![QatlibQuantumInformation.Papers.NonclassUR22.signX3 k * r 0,\n              QatlibQuantumInformation.Papers.NonclassUR22.signY3 k * r 1,\n              QatlibQuantumInformation.Papers.NonclassUR22.signZ3 k * r 2];\n        (∀ (k : Fin 8), (S k).PosSemidef ∧ (S k).trace = 1) ∧\n          (∀ (k : Fin 8),\n              QatlibQuantumInformation.Papers.NonclassUR22.qubitExp (S k)\n                    QatlibQuantumInformation.Papers.UnsharpJM03.pauliX =\n                  QatlibQuantumInformation.Papers.NonclassUR22.signX3 k * r 0 ∧\n                QatlibQuantumInformation.Papers.NonclassUR22.qubitExp (S k)\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliY =\n                    QatlibQuantumInformation.Papers.NonclassUR22.signY3 k * r 1 ∧\n                  QatlibQuantumInformation.Papers.NonclassUR22.qubitExp (S k)\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ =\n                    QatlibQuantumInformation.Papers.NonclassUR22.signZ3 k * r 2) ∧\n            (1 / 2) • S 7 + (1 / 2) • S 0 = (1 / 4) • S 0 + (1 / 4) • S 3 + (1 / 4) • S 5 + (1 / 4) • S 6 ∧\n              (1 / 2) • S 4 + (1 / 2) • S 3 = (1 / 4) • S 0 + (1 / 4) • S 3 + (1 / 4) • S 5 + (1 / 4) • S 6 ∧\n                (1 / 2) • S 2 + (1 / 2) • S 5 = (1 / 4) • S 0 + (1 / 4) • S 3 + (1 / 4) • S 5 + (1 / 4) • S 6 ∧\n                  (1 / 2) • S 1 + (1 / 2) • S 6 = (1 / 4) • S 0 + (1 / 4) • S 3 + (1 / 4) • S 5 + (1 / 4) • S 6) ∧\n    (∀ (η : ℝ) (ρ : Matrix (Fin 2) (Fin 2) ℂ),\n        0 ≤ η →\n          η ≤ 1 →\n            ρ.PosSemidef →\n              ρ.trace = 1 →\n                have ρ_η := (1 - η) • ρ + (η / 2) • 1;\n                QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                            QatlibQuantumInformation.Papers.UnsharpJM03.pauliX ^\n                          2 +\n                        QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                            QatlibQuantumInformation.Papers.UnsharpJM03.pauliY ^\n                          2 +\n                      QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                          QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ ^\n                        2 ≤\n                    (1 - η) ^ 2 ∧\n                  (1 - 1 / √3 ≤ η →\n                    |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                              QatlibQuantumInformation.Papers.UnsharpJM03.pauliX| +\n                          |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                              QatlibQuantumInformation.Papers.UnsharpJM03.pauliY| +\n                        |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_η\n                            QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ| ≤\n                      1)) ∧\n      have ρ_magic := QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp 1 ![1 / √3, 1 / √3, 1 / √3];\n      ρ_magic.PosSemidef ∧\n        ρ_magic.trace = 1 ∧\n          |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_magic\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliX| +\n                  |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_magic\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliY| +\n                |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ_magic\n                    QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ| =\n              √3 ∧\n            1 < √3",
+    "statement_sha256": "84ac0ea8f506ce0bd43a857b5d4350eaa24212febd0d343ae18ff0bacd8d9c65"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.appendixD_certainty_and_state_dependent_relations": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "**Main Theorem 4 (Appendix D Certainty Relations Eqs. (D4)–(D5) repaired & State-Dependent\nVariance Relation)**:\nFor any qubit state `ρ` (`ρ ≥ 0`, `Tr ρ = 1`):\n(i) Exact repaired certainty identity: `(p_M - 1/2)² = (1/2) C_M² - 1/4` and\n    `⟨M⟩² = 2 C_M² - 1` (for `p_M = (1 + ⟨M⟩)/2`);\n(ii) Exact Eq. (D4) certainty relations:\n     `C_X² + C_Y² + C_Z² ≤ 2` and `C_X² + C_Z² ≤ 3/2`;\n(iii) State-dependent variance relation: `ΔX² + ΔZ² ≥ 2 - ΔY²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonclassUR22"
+      }
+    ],
+    "statement": "theorem appendixD_certainty_and_state_dependent_relations : ∀ {ρ : Matrix (Fin 2) (Fin 2) ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      (∀ (e : ℝ),\n          ((1 + e) / 2 - 1 / 2) ^ 2 = 1 / 2 * QatlibQuantumInformation.Papers.NonclassUR22.certaintySq e - 1 / 4 ∧\n            e ^ 2 = 2 * QatlibQuantumInformation.Papers.NonclassUR22.certaintySq e - 1) ∧\n        (QatlibQuantumInformation.Papers.NonclassUR22.certaintySq\n                    (QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliX) +\n                  QatlibQuantumInformation.Papers.NonclassUR22.certaintySq\n                    (QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                      QatlibQuantumInformation.Papers.UnsharpJM03.pauliY) +\n                QatlibQuantumInformation.Papers.NonclassUR22.certaintySq\n                  (QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                    QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ) ≤\n              2 ∧\n            QatlibQuantumInformation.Papers.NonclassUR22.certaintySq\n                  (QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                    QatlibQuantumInformation.Papers.UnsharpJM03.pauliX) +\n                QatlibQuantumInformation.Papers.NonclassUR22.certaintySq\n                  (QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                    QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ) ≤\n              3 / 2) ∧\n          2 -\n              QatlibQuantumInformation.Papers.NonclassUR22.qubitVar ρ\n                QatlibQuantumInformation.Papers.UnsharpJM03.pauliY ≤\n            QatlibQuantumInformation.Papers.NonclassUR22.qubitVar ρ QatlibQuantumInformation.Papers.UnsharpJM03.pauliX +\n              QatlibQuantumInformation.Papers.NonclassUR22.qubitVar ρ QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ",
+    "statement_sha256": "8882df1c80e9bb830257c08add60ca210b755987d3995a016f9f5b9b97ea83cc"
+  },
   "QatlibQuantumInformation.Papers.NonclassUR22.bloch_xyz_le_one": {
     "file": "QatlibQuantumInformation/Papers/NonclassUR22/NonclassUR.lean",
     "module": "QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR",
@@ -34151,6 +34758,52 @@
     ],
     "statement": "theorem depolarized_zx_eq4 : ∀ {ρ : Matrix (Fin 2) (Fin 2) ℂ},\n  ρ.PosSemidef →\n    ρ.trace = 1 →\n      ∀ (η : ℝ),\n        QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ((1 - η) • ρ + (η / 2) • 1)\n                QatlibQuantumInformation.Papers.UnsharpJM03.pauliX ^\n              2 +\n            QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ((1 - η) • ρ + (η / 2) • 1)\n                QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ ^\n              2 ≤\n          (1 - η) ^ 2",
     "statement_sha256": "723631811a4b60d50c429666b68ce08fe606ee9796105174d733f7717ce5e879"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.eight_ontic_bound_eqC7": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "**Exact Analytic Proof of Eq. (C7) on the 8-Region Deterministic Ontic Space**:\nUnder Eq. (C5) equal-predictability and Eq. (C6) tetrahedral operational equivalences\n`2(μ₀ + μ₇) = 2(μ₄ + μ₃) = 2(μ₂ + μ₅) = 2(μ₁ + μ₆) = μ₀ + μ₃ + μ₅ + μ₆`,\n`|⟨X⟩₁| + |⟨Y⟩₁| + |⟨Z⟩₁| ≤ 1` holds unconditionally via the exact nonnegativity identity\n`⟨X⟩₁ + ⟨Y⟩₁ + ⟨Z⟩₁ = 1 - (μ₇ 0 + μ₄ 3 + μ₂ 5 + μ₁ 6 + μ₀ 7 + μ₃ 4 + μ₅ 2 + μ₆ 1) ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NonclassUR22"
+      }
+    ],
+    "statement": "theorem eight_ontic_bound_eqC7 : ∀ (μ : Fin 8 → Fin 8 → ℝ),\n  (∀ (k i : Fin 8), 0 ≤ μ k i) →\n    (∀ (k : Fin 8), ∑ i, μ k i = 1) →\n      (∀ (k : Fin 8),\n          QatlibQuantumInformation.Papers.NonclassUR22.onticExp QatlibQuantumInformation.Papers.NonclassUR22.respX3\n              (μ k) =\n            QatlibQuantumInformation.Papers.NonclassUR22.signX3 k *\n              QatlibQuantumInformation.Papers.NonclassUR22.onticExp QatlibQuantumInformation.Papers.NonclassUR22.respX3\n                (μ 0)) →\n        (∀ (k : Fin 8),\n            QatlibQuantumInformation.Papers.NonclassUR22.onticExp QatlibQuantumInformation.Papers.NonclassUR22.respY3\n                (μ k) =\n              QatlibQuantumInformation.Papers.NonclassUR22.signY3 k *\n                QatlibQuantumInformation.Papers.NonclassUR22.onticExp\n                  QatlibQuantumInformation.Papers.NonclassUR22.respY3 (μ 0)) →\n          (∀ (k : Fin 8),\n              QatlibQuantumInformation.Papers.NonclassUR22.onticExp QatlibQuantumInformation.Papers.NonclassUR22.respZ3\n                  (μ k) =\n                QatlibQuantumInformation.Papers.NonclassUR22.signZ3 k *\n                  QatlibQuantumInformation.Papers.NonclassUR22.onticExp\n                    QatlibQuantumInformation.Papers.NonclassUR22.respZ3 (μ 0)) →\n            (∀ (i : Fin 8), 2 * (μ 7 i + μ 0 i) = μ 0 i + μ 3 i + μ 5 i + μ 6 i) →\n              (∀ (i : Fin 8), 2 * (μ 4 i + μ 3 i) = μ 0 i + μ 3 i + μ 5 i + μ 6 i) →\n                (∀ (i : Fin 8), 2 * (μ 2 i + μ 5 i) = μ 0 i + μ 3 i + μ 5 i + μ 6 i) →\n                  (∀ (i : Fin 8), 2 * (μ 1 i + μ 6 i) = μ 0 i + μ 3 i + μ 5 i + μ 6 i) →\n                    |QatlibQuantumInformation.Papers.NonclassUR22.onticExp\n                              QatlibQuantumInformation.Papers.NonclassUR22.respX3 (μ 0)| +\n                          |QatlibQuantumInformation.Papers.NonclassUR22.onticExp\n                              QatlibQuantumInformation.Papers.NonclassUR22.respY3 (μ 0)| +\n                        |QatlibQuantumInformation.Papers.NonclassUR22.onticExp\n                            QatlibQuantumInformation.Papers.NonclassUR22.respZ3 (μ 0)| ≤\n                      1",
+    "statement_sha256": "e899b7b972c4d84425fd3938894d08d85b9e07b565794b17f1fe572b5d553d05"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e001_eqD5_certainty_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "Dedicated disjoint witness confirming typo `e001` in Appendix D p. 12–13 / Eq. (D5) of\narXiv:2207.11779v2: at `p_x = 1/2` (`⟨X⟩ = 0`, `C_x = 1/√2`), the printed intermediate identity\n`(p_x - 1/2)² = C_x² - 1/4` yields `0 = 1/4` and printed Eq. (D5) `|⟨X⟩| = (1/√2) C_x` yields\n`0 = 1/2`, whereas the repaired identities `(p_x - 1/2)² = (1/2) C_x² - 1/4` and `⟨X⟩² = 2 C_x² - 1`\nhold identically.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonclassUR22",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_e001_eqD5_certainty_typo_witness : have e := 0;\nhave p_x := (1 + e) / 2;\nhave C_x := √(QatlibQuantumInformation.Papers.NonclassUR22.certaintySq e);\n(p_x - 1 / 2) ^ 2 ≠ C_x ^ 2 - 1 / 4 ∧ |e| ≠ 1 / √2 * C_x ∧ e ^ 2 = 2 * C_x ^ 2 - 1",
+    "statement_sha256": "ae058dc6f709828fe97045c1b41b9dc6caa56831f372b800a9338dee3133e889"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.erratum_e002_appC_threshold_direction_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "Dedicated disjoint witness confirming typo `e002` in Appendix C p. 11 of arXiv:2207.11779v2:\nprinted `η ≤ 1 - 1/√3` reverses the noncontextuality threshold direction: at `η = 0 ≤ 1 - 1/√3`,\nthe pure qubit state `(1/√3, 1/√3, 1/√3)` has `|⟨X⟩| + |⟨Y⟩| + |⟨Z⟩| = √3 > 1` (violating\nEq. (C7)), whereas every `η ∈ [1 - 1/√3, 1]` satisfies Eq. (C7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonclassUR22",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_e002_appC_threshold_direction_typo_witness : 0 ≤ 1 - 1 / √3 ∧\n  have ρ := QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp 1 ![1 / √3, 1 / √3, 1 / √3];\n  ρ.PosSemidef ∧\n    ρ.trace = 1 ∧\n      1 <\n        |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ QatlibQuantumInformation.Papers.UnsharpJM03.pauliX| +\n            |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ\n                QatlibQuantumInformation.Papers.UnsharpJM03.pauliY| +\n          |QatlibQuantumInformation.Papers.NonclassUR22.qubitExp ρ QatlibQuantumInformation.Papers.UnsharpJM03.pauliZ|",
+    "statement_sha256": "b8a81880ddad69bebe1a1e610258510ca329e580b6a8126e75cd58212449eceb"
   },
   "QatlibQuantumInformation.Papers.NonclassUR22.fineWeight_nonneg": {
     "file": "QatlibQuantumInformation/Papers/NonclassUR22/NonclassUR.lean",
@@ -34263,6 +34916,23 @@
     ],
     "statement": "theorem noncontextual_bound_eq12 : ∀ {Ont : Type} [inst : Fintype Ont] (ξX ξZ : Ont → ℝ),\n  (∀ (o : Ont), 0 ≤ ξX o ∧ ξX o ≤ 1) →\n    (∀ (o : Ont), 0 ≤ ξZ o ∧ ξZ o ≤ 1) →\n      ∀ (μ : Fin 4 → Ont → ℝ),\n        (∀ (k : Fin 4) (o : Ont), 0 ≤ μ k o) →\n          (∀ (k : Fin 4), ∑ o, μ k o = 1) →\n            (∀ (k : Fin 4),\n                QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξX (μ k) =\n                  QatlibQuantumInformation.Papers.NonclassUR22.signX k *\n                    QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξX (μ 0)) →\n              (∀ (k : Fin 4),\n                  QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξZ (μ k) =\n                    QatlibQuantumInformation.Papers.NonclassUR22.signZ k *\n                      QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξZ (μ 0)) →\n                (∀ (o : Ont), μ 0 o + μ 2 o = μ 1 o + μ 3 o) →\n                  |QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξX (μ 0)| +\n                      |QatlibQuantumInformation.Papers.NonclassUR22.onticExp ξZ (μ 0)| ≤\n                    1",
     "statement_sha256": "968871f397594e03d4fdeff79a9d7cddd44107b38f91774a2403736f7803b281"
+  },
+  "QatlibQuantumInformation.Papers.NonclassUR22.noncontextual_bound_eq12_measurable": {
+    "file": "QatlibQuantumInformation/Papers/NonclassUR22/ExtensionsAndThreeObs.lean",
+    "module": "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
+    "note": "**Main Theorem 1 (Eq. (12) on Arbitrary Measurable Ontic Spaces)**:\nFor any measurable space `Ω`, four probability measures `μ : Fin 4 → Measure Ω`, and measurable\nresponse functions `ξX, ξZ : Ω → ℝ` valued in `[0, 1]` satisfying the `A₂₁`-orbit symmetry\nEq. (10) and preparation noncontextuality `μ 0 + μ 2 = μ 1 + μ 3` (Eq. (11)),\n`|∫ ω, (2 * ξX ω - 1) ∂(μ 0)| + |∫ ω, (2 * ξZ ω - 1) ∂(μ 0)| ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "NonclassUR22"
+      }
+    ],
+    "statement": "theorem noncontextual_bound_eq12_measurable : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] (ξX ξZ : Ω → ℝ),\n  Measurable ξX →\n    Measurable ξZ →\n      (∀ (ω : Ω), 0 ≤ ξX ω ∧ ξX ω ≤ 1) →\n        (∀ (ω : Ω), 0 ≤ ξZ ω ∧ ξZ ω ≤ 1) →\n          ∀ (μ : Fin 4 → MeasureTheory.Measure Ω) [∀ (k : Fin 4), MeasureTheory.IsProbabilityMeasure (μ k)],\n            (∀ (k : Fin 4),\n                ∫ (ω : Ω), 2 * ξX ω - 1 ∂μ k =\n                  QatlibQuantumInformation.Papers.NonclassUR22.signX k * ∫ (ω : Ω), 2 * ξX ω - 1 ∂μ 0) →\n              (∀ (k : Fin 4),\n                  ∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ k =\n                    QatlibQuantumInformation.Papers.NonclassUR22.signZ k * ∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ 0) →\n                μ 0 + μ 2 = μ 1 + μ 3 → |∫ (ω : Ω), 2 * ξX ω - 1 ∂μ 0| + |∫ (ω : Ω), 2 * ξZ ω - 1 ∂μ 0| ≤ 1",
+    "statement_sha256": "c3b9fff15016236c0e637dafdf375e9841396bf57608ce434353bda2a4eb6090"
   },
   "QatlibQuantumInformation.Papers.NonclassUR22.one_eq_qubitOp": {
     "file": "QatlibQuantumInformation/Papers/NonclassUR22/NonclassUR.lean",
@@ -50826,6 +51496,22 @@
     "statement": "theorem Sᵥₙ_uniform : ∀ {T : Type} [inst : Fintype T] [inst_1 : DecidableEq T] [inst_2 : Nonempty T],\n  Sᵥₙ MState.uniform = Real.log ↑(Fintype.card T)",
     "statement_sha256": "3d8f924059c2652af9594c971bc54da2e0a13514932b2417da17489261880ac4"
   },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.appendixF_prop1_vonNeumann_equivalence": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Appendix F Proposition 1 (`α = 1` Quantum-Memory Equivalence, Eq. (F1) & Eq. (E3))**:\nIf a bipartite classical-quantum post-energy-measurement state `ω_{ER}` has `R`-marginal entropy\n`Sᵥₙ(ω_R) = Sᵥₙ(ρ_A)` (which holds for every purification `|ψ⟩_{AR}` of `ρ_A`) and joint entropy\n`Sᵥₙ(ω_{ER}) = Sᵥₙ(Δ(ρ_A))`, then `S(E|R)_ω = Γ_H(ρ_A) = D(ρ_A ‖ Δ(ρ_A)) = ⨅_{σ: Δ(σ)=σ} D(ρ_A ‖ σ)`,\nclosing the exact equivalence between Eqs. (6)/(8) and Eq. (10) at `α = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem appendixF_prop1_vonNeumann_equivalence : ∀ {dA dR E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dR] [inst_3 : DecidableEq dR]\n  [inst_4 : Fintype E] [inst_5 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρA : MState dA)\n  (ωER : MState (E × dR)),\n  Sᵥₙ ωER.traceLeft = Sᵥₙ ρA →\n    Sᵥₙ ωER = Sᵥₙ (QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρA) →\n      qConditionalEnt ωER = QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry spec ρA ∧\n        ENNReal.ofReal (qConditionalEnt ωER) = QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry 1 spec ρA",
+    "statement_sha256": "fdc37924eed1edc6a222dbb691e0bbc25fc89d506b70c5d0c0f7cacb1bf7df40"
+  },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.cfc_commute_of_commute": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
     "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR",
@@ -50906,6 +51592,102 @@
     "statement": "theorem clockState_traceRight : ∀ {dA E T : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  [inst_4 : Fintype T] [inst_5 : DecidableEq T]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (times : T → ℝ) (p : ProbDistribution T)\n  (ρ : MState dA),\n  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState spec times p ρ).traceRight = MState.ofClassical p",
     "statement_sha256": "d66d7811349e161500dd77f2b1de5609670a9c310fcdd51364c4c3f5f6a81289"
   },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_eq_intervalIntegral": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Entrywise Bochner interval-integral equality (Eq. (G24)):\n`contAvgMat spec T_F ρ i j = (1 / T_F) ∫_0^{T_F} (U(t) ρ U(t)†)_{ij} dt`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem contAvgMat_eq_intervalIntegral : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ},\n  0 < T_F →\n    ∀ (ρ : MState dA) (i j : dA),\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ i j =\n        ↑(1 / T_F) *\n          ∫ (t : ℝ) in 0..T_F, (ρ.uConj (QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary spec t)).m i j",
+    "statement_sha256": "5dc45916de319a1e3729f5b60f4aae0158932f39a262bf12f63323c133df3b19"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "theorem contAvgMat_isHermitian : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (T_F : ℝ) (ρ : MState dA),\n  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem contAvgMat_isHermitian : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (T_F : ℝ) (ρ : MState dA),\n  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).IsHermitian",
+    "statement_sha256": "f864701fe8e50482dd6f4e15502383eaed0597da6e4cfc6f9cd1b81d933b0fcd"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "theorem contAvgMat_posSemidef : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ},\n  0 < T_F → ∀ (ρ : MState dA), (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem contAvgMat_posSemidef : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ},\n  0 < T_F → ∀ (ρ : MState dA), (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).PosSemidef",
+    "statement_sha256": "51b4d795242e03078d2ffdde3131f7f0e81fda638e104610c55e4995166c347a"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "theorem contAvgMat_trace : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (T_F : ℝ) (ρ : MState dA),\n  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem contAvgMat_trace : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (T_F : ℝ) (ρ : MState dA),\n  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat spec T_F ρ).trace = 1",
+    "statement_sha256": "bc2b81047bd394ad618679d40bc7425048f02d3ed985d32e8202b734c78d589b"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_energy_time_eur_eq12": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Main Theorem 1 (Eq. (12) & Appendix G Eq. (G25)) — Exact Continuous-Time Energy-Time\nIdentity, Uncertainty Relation, and Saturation**:\nFor every finite-dimensional time-independent Hamiltonian `spec`, state `ρ : MState dA`, and\ntime horizon `T_F > 0`:\n(i) Exact identity: `Γ_H(ρ) + s(T|A) = log T_F + (𝐃(ρ_avg(T_F) ‖ Δ(ρ))).toReal`;\n(ii) Continuous-time EUR (Eq. 12 / G25): `log T_F ≤ Γ_H(ρ) + s(T|A)`;\n(iii) Saturation: `ρ_avg(T_F) = Δ(ρ) → Γ_H(ρ) + s(T|A) = log T_F`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem continuous_time_energy_time_eur_eq12 : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ} (hTF : 0 < T_F)\n  (ρ : MState dA),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry spec ρ +\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt spec T_F hTF ρ =\n      Real.log T_F +\n        𝐃(QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState spec T_F hTF\n              ρ‖QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ).toReal ∧\n    Real.log T_F ≤\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry spec ρ +\n          QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt spec T_F hTF ρ ∧\n      (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState spec T_F hTF ρ =\n          QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ →\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry spec ρ +\n            QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt spec T_F hTF ρ =\n          Real.log T_F)",
+    "statement_sha256": "072208f135b003c7f9a7fc2beec9ec532c05fb5af6b50e328e1ce8931fb99cf4"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_riemann_binning_eur_eqG22": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Appendix G Eqs. (G16)–(G22)**: Discrete uniform Riemann binning of `[0, T_F]` into `N ≥ 1`\nbins yields `log T_F ≤ Γ_H(ρ) + (S(T|A)_{κ_N} - log (N / T_F))` for every `T_F > 0` and `N ≥ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem continuous_time_riemann_binning_eur_eqG22 : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρ : MState dA) {T_F : ℝ},\n  0 < T_F →\n    ∀ {N : ℕ} (hN : 0 < N) (times : Fin N → ℝ),\n      Real.log T_F ≤\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry spec ρ +\n          (qConditionalEnt\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState spec times ProbDistribution.uniform ρ) -\n            Real.log (↑N / T_F))",
+    "statement_sha256": "eeb2c063cfb75bdae9445b30ef9d76d34402d04bf5fe095dda31641e847c79c4"
+  },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_M": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
     "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR",
@@ -50953,6 +51735,22 @@
     ],
     "statement": "theorem dephase_commute_proj : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρ : MState dA) (e : E),\n  Commute (QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ).m ↑(spec.proj e)",
     "statement_sha256": "e9aac22786982b082efc6a63ab7f191d05f6c2b742882343e8b8d0ae65098b18"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_contAvgState": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Energy dephasing is invariant under continuous-time averaging: `Δ(ρ_avg(T_F)) = Δ(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem dephase_contAvgState : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ} (hTF : 0 < T_F)\n  (ρ : MState dA),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec\n      (QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState spec T_F hTF ρ) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ",
+    "statement_sha256": "5089b3fe98257255fc479c98cc0ecd10c75ef382832c9ec3df3a0492bc420fba"
   },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_eq_self_iff_commute_proj": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
@@ -51034,6 +51832,22 @@
     "statement": "theorem dephase_uConj_timeUnitary : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρ : MState dA) (t : ℝ),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec\n      (ρ.uConj (QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary spec t)) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ",
     "statement_sha256": "87eaa09e0b16f513e721a602a6316c70e4c18307f0b37a7f26799f1bcc9fc81c"
   },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt_eq_neg_integral_qRelativeEnt": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Continuous-Time Integral Identity (Eq. (12) & Appendix G Eq. (G23))**:\n`diffCondEnt spec T_F hTF ρ = -∫_0^{T_F} (1 / T_F) * ((𝐃(ρ(t) ‖ ρ_avg)).toReal - log T_F) dt`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem diffCondEnt_eq_neg_integral_qRelativeEnt : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ} (hTF : 0 < T_F)\n  (ρ : MState dA),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt spec T_F hTF ρ =\n    -∫ (t : ℝ) in 0..T_F,\n        1 / T_F *\n          (𝐃(ρ.uConj\n                  (QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary spec\n                    t)‖QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState spec T_F hTF ρ).toReal -\n            Real.log T_F)",
+    "statement_sha256": "b29fce015e66d1b888a4c261619402d8bef48085cae0e21d93b55b112abf0e27"
+  },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.inner_eq_inner_dephase_of_commute": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
     "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR",
@@ -51049,6 +51863,38 @@
     ],
     "statement": "theorem inner_eq_inner_dephase_of_commute : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρ : MState dA) (A : HermitianMat dA ℂ),\n  (∀ (e : E), Commute ↑A ↑(spec.proj e)) →\n    inner ℝ (↑ρ) A = inner ℝ (↑(QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec ρ)) A",
     "statement_sha256": "db2de98d83087185f3c1f7df00da7e7f461c00b484b53fa8a217e2d546671a3b"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.intervalIntegral_exp_neg_I_mul": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Exact evaluation of the Fourier interval integral `(1 / T_F) ∫_0^{T_F} e^{-i ω t} dt` via\nthe Fundamental Theorem of Calculus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem intervalIntegral_exp_neg_I_mul : ∀ (ω : ℝ) {T_F : ℝ},\n  0 < T_F →\n    ↑(1 / T_F) * ∫ (t : ℝ) in 0..T_F, Complex.exp (-Complex.I * ↑ω * ↑t) =\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor ω T_F",
+    "statement_sha256": "84b885964cd7c46109c684de5a25a290fb219e7c06087b4025f8b0f5afd9e25f"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ker_contAvgState_le": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Support inclusion for continuous-time averaging: `ker(ρ_avg(T_F)) ≤ ker(U(t) ρ U(t)†)` for\nevery `t ∈ [0, T_F]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem ker_contAvgState_le : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) {T_F : ℝ} (hTF : 0 < T_F)\n  (ρ : MState dA) {t : ℝ},\n  t ∈ Set.Icc 0 T_F →\n    (↑(QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState spec T_F hTF ρ)).ker ≤\n      (↑(ρ.uConj (QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary spec t))).ker",
+    "statement_sha256": "83fe261b26d8d3eb6a1af11337baafc61ea8b1d75c26c115a2d8435e02230843"
   },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ker_dephase_le": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
@@ -51129,6 +51975,102 @@
     ],
     "statement": "theorem ofClassical_prod_m : ∀ {dA T : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype T] [inst_3 : DecidableEq T]\n  (p : ProbDistribution T) (ρ : MState dA) (t₁ t₂ : T) (a₁ a₂ : dA),\n  (MState.ofClassical p ⊗ᴹ ρ).m (t₁, a₁) (t₂, a₂) = if t₁ = t₂ then ↑↑(p t₁) * ρ.m a₁ a₂ else 0",
     "statement_sha256": "2396d128ccc9c6f67b161fdfdac1453c45f526e85b7d9bc753975eb8f576f67c"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy_conj_unitary": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Joint unitary invariance of `petzRelRentropy`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petzRelRentropy_conj_unitary : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (α : ℝ) (ρ σ : MState d) (U : ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α (ρ.uConj U) (σ.uConj U) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α ρ σ",
+    "statement_sha256": "f7b608a5d1da18ab6a05b2cf976fab6448a617684bd7e18d278f6b4012fb76a9"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy_ofClassical_prod": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Classical-tensor invariance of `petzRelRentropy`:\n`D_α^{Petz}(κ_T ⊗ ρ ‖ κ_T ⊗ σ) = D_α^{Petz}(ρ ‖ σ)` for all `α > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petzRelRentropy_ofClassical_prod : ∀ {dA T : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype T] [inst_3 : DecidableEq T] {α : ℝ},\n  0 < α →\n    ∀ (p : ProbDistribution T) (ρ σ : MState dA),\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α (MState.ofClassical p ⊗ᴹ ρ)\n          (MState.ofClassical p ⊗ᴹ σ) =\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α ρ σ",
+    "statement_sha256": "b55522531adb0d6535f33c0e87c8eb37ca9d4d82565fe6c51e7a82e18e73deb3"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_conj_unitary": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Joint unitary invariance of `petzTraceFunctional`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petzTraceFunctional_conj_unitary : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (α : ℝ) (ρ σ : MState d) (U : ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α (ρ.uConj U) (σ.uConj U) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α ρ σ",
+    "statement_sha256": "3a7bdd90c54a6c356e36fe045a11280d2c867dbce19d9ba800c9fa0bd81423c8"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_ofClassical_self": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "On identical classical states, `Q_α(κ_T ‖ κ_T) = 1` for every `α > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petzTraceFunctional_ofClassical_self : ∀ {T : Type} [inst : Fintype T] [inst_1 : DecidableEq T] {α : ℝ},\n  0 < α →\n    ∀ (p : ProbDistribution T),\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α (MState.ofClassical p)\n          (MState.ofClassical p) =\n        1",
+    "statement_sha256": "f421b3da63093d74462f78678e238d0cc59f4cce2740240c7122dd5d65f2b72b"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_prod": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Multiplicativity of `petzTraceFunctional` under tensor products:\n`Q_α(ρ₁ ⊗ ρ₂ ‖ σ₁ ⊗ σ₂) = Q_α(ρ₁ ‖ σ₁) * Q_α(ρ₂ ‖ σ₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petzTraceFunctional_prod : ∀ {d₁ d₂ : Type} [inst : Fintype d₁] [inst_1 : DecidableEq d₁] [inst_2 : Fintype d₂] [inst_3 : DecidableEq d₂] (α : ℝ)\n  (ρ₁ σ₁ : MState d₁) (ρ₂ σ₂ : MState d₂),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α (ρ₁ ⊗ᴹ ρ₂) (σ₁ ⊗ᴹ σ₂) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α ρ₁ σ₁ *\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional α ρ₂ σ₂",
+    "statement_sha256": "9f3c099902fc74c911e8bbe0951fb4800b564d1593b27a0c67349f3231844b75"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petz_renyi_energy_time_uncertainty_all_pos": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Main Theorem 2 (Eq. (10) & Appendix C — Petz–Rényi Energy-Time EUR for ALL `α > 0`,\nexplicitly covering `α ∈ (0, 1/2)` as well as `(1/2, 1)` and `(1, 2]`)**:\nFor every `α > 0`, arbitrary time distribution `p`, and every time-invariant state `σ = Δ(σ)`:\n(i) Exact controlled-unitary reduction:\n    `D_α^{Petz}(κ_{TA} ‖ κ_T ⊗ σ) = D_α^{Petz}(ρ ‖ σ)`;\n(ii) Non-uniform Petz–Rényi energy-time uncertainty relation:\n    `⨅ σ, D_α^{Petz}(κ_{TA} ‖ κ_T ⊗ σ) ≤ Γ_α^{Petz}(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem petz_renyi_energy_time_uncertainty_all_pos : ∀ {dA E T : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  [inst_4 : Fintype T] [inst_5 : DecidableEq T] {α : ℝ},\n  0 < α →\n    ∀ (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (times : T → ℝ)\n      (p : ProbDistribution T) (ρ : MState dA),\n      (∀ (σ : MState dA),\n          QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec σ = σ →\n            QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α\n                (QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState spec times p ρ)\n                (MState.ofClassical p ⊗ᴹ σ) =\n              QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α ρ σ) ∧\n        ⨅ σ,\n            QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy α\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState spec times p ρ) (MState.ofClassical p ⊗ᴹ σ) ≤\n          QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRenyiAsymmetry α spec ρ",
+    "statement_sha256": "fc5d4af5bf63f8d4235038d8f0930f5d8f8d50060ab4f8fdb0ad7e030595ac6f"
   },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.proj_mul_timeUnitary": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
@@ -51290,6 +52232,54 @@
     "statement": "theorem sandwichedRelRentropy_clockState_eq : ∀ {dA E T : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  [inst_4 : Fintype T] [inst_5 : DecidableEq T] {α : ℝ},\n  0 < α →\n    ∀ (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (times : T → ℝ)\n      (p : ProbDistribution T) (ρ : MState dA) {σ : MState dA},\n      QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase spec σ = σ →\n        D̃_α(QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState spec times p ρ‖MState.ofClassical p ⊗ᴹ σ) =\n          D̃_α(ρ‖σ)",
     "statement_sha256": "909f607f1443a1f9aece8ca386d73ec592e84336c27c0c8dd3310a99de0d2e2a"
   },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor_conj": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "theorem sincFactor_conj : ∀ (ω T_F : ℝ),\n  (starRingEnd ℂ) (QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor ω T_F) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor (-ω) T_F",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem sincFactor_conj : ∀ (ω T_F : ℝ),\n  (starRingEnd ℂ) (QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor ω T_F) =\n    QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor (-ω) T_F",
+    "statement_sha256": "e59bde9145ffab815fa712b26409196682a09987f735a2fde50a5be8550b235d"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor_zero": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "theorem sincFactor_zero : ∀ (T_F : ℝ), QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor 0 T_F = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem sincFactor_zero : ∀ (T_F : ℝ), QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor 0 T_F = 1",
+    "statement_sha256": "932a8e4de6703968022724725481aeaaaa4516703f770c0a39884079bab2c2b3"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_continuous_time_fig2": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "**Spin-1/2 Continuous-Time Analytical Curve (Fig. 2)**:\nFor `H = κ σ_z` (`κ ≠ 0`), pure Bloch state `ρ(θ) = |ψ(θ)⟩⟨ψ(θ)|`, and continuous window\n`[0, T_F]` (`T_F > 0`):\n(i) The off-diagonal Fourier damping magnitude is `‖sincFactor (2κ) T_F‖ = |sin(κ T_F) / (κ T_F)|`;\n(ii) At `θ = 0`, `Γ_H = 0` and `s(T|A) = log T_F` (exact saturation);\n(iii) Whenever `Real.sin (κ * T_F) = 0` (i.e., `κ T_F = m π`), `ρ_avg(T_F) = Δ(ρ(θ))` for ALL `θ`,\n      saturating Eq. (12) identically (`Γ_H + s(T|A) = log T_F`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem spinHalf_continuous_time_fig2 : ∀ (κ : ℝ) (hκ : κ ≠ 0) {T_F : ℝ} (hTF : 0 < T_F) (θ : ℝ),\n  ‖QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor (2 * κ) T_F‖ = |Real.sin (κ * T_F) / (κ * T_F)| ∧\n    (QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry\n            (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ)\n            (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState 0) =\n          0 ∧\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt\n            (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ) T_F hTF\n            (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState 0) =\n          Real.log T_F) ∧\n      (Real.sin (κ * T_F) = 0 →\n        QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgState\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ) T_F hTF\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState θ) =\n            QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ)\n              (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState θ) ∧\n          QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry\n                (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ)\n                (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState θ) +\n              QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt\n                (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfSpec κ hκ) T_F hTF\n                (QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalfState θ) =\n            Real.log T_F)",
+    "statement_sha256": "0ad6f5b73b54127303758284cbbde0623f7ff3fedf5a4ca2b2b5983a863482e6"
+  },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
     "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR",
@@ -51385,6 +52375,22 @@
     ],
     "statement": "theorem timeEvolutionMat_zero : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E),\n  QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat spec 0 = 1",
     "statement_sha256": "b5011e6bf6dc133604516a8b1be9d274f7dd708b1011da2f14d9e843423f149a"
+  },
+  "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolved_expand": {
+    "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/ContinuousTimeAndPetz.lean",
+    "module": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
+    "note": "Entrywise expansion of `U(t) ρ U(t)†` in energy blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TimeEnergyEUR19"
+      }
+    ],
+    "statement": "theorem timeEvolved_expand : ∀ {dA E : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype E] [inst_3 : DecidableEq E]\n  (spec : QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec dA E) (ρ : MState dA) (t : ℝ),\n  (ρ.uConj (QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary spec t)).m =\n    ∑ e₁,\n      ∑ e₂,\n        Complex.exp (-Complex.I * ↑(spec.energy e₁ - spec.energy e₂) * ↑t) • (↑(spec.proj e₁) * ρ.m * ↑(spec.proj e₂))",
+    "statement_sha256": "21fa5b2e2b9a38ce944169d671a1f22c97ac3309213a66592ec3dbfb14c0a215"
   },
   "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary_mul_proj": {
     "file": "QatlibQuantumInformation/Papers/TimeEnergyEUR19/EntropicEnergyTimeUR.lean",
@@ -56010,6 +57016,98 @@
     "statement": "theorem entropy_sub_classicalCorrA_eq_cond_add_discord : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)),\n  Sᵥₙ ρ.traceRight - QatlibQuantumInformation.Papers.UnivMemEUR13.classicalCorrA ρ =\n    QatlibQuantumInformation.Papers.UnivMemEUR13.qCondEntropyNat ρ +\n      QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA ρ",
     "statement_sha256": "22149b530c9df7f406954e4d7d4df58d57f99f77a6882d6267d954432fd00c33"
   },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.eq22_bell_diagonal_properties": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "Explicit X-matrix entries, Hermiticity, unit trace, and maximally mixed marginals of\nEq. (22) `bellDiagMat`, together with Bell-eigenvalue sum and spectral identity Eq. (48).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem eq22_bell_diagonal_properties : ∀ (c₁ c₂ c₃ : ℝ),\n  Matrix.IsHermitian (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) ∧\n    Matrix.trace (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) = 1 ∧\n      QatlibQuantumInformation.Papers.UnivMemEUR13.partialTraceA\n            (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n          ↑(1 / 2) • 1 ∧\n        QatlibQuantumInformation.Papers.UnivMemEUR13.partialTraceB\n              (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n            ↑(1 / 2) • 1 ∧\n          QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃ (0, 0) (0, 0) = ↑((1 + c₃) / 4) ∧\n            QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃ (0, 0) (1, 1) = ↑((c₁ - c₂) / 4) ∧\n              QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃ (0, 1) (0, 1) = ↑((1 - c₃) / 4) ∧\n                QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃ (0, 1) (1, 0) = ↑((c₁ + c₂) / 4) ∧\n                  QatlibQuantumInformation.Papers.UnivMemEUR13.bellEig1Plus c₁ c₂ c₃ +\n                          QatlibQuantumInformation.Papers.UnivMemEUR13.bellEig1Minus c₁ c₂ c₃ +\n                        QatlibQuantumInformation.Papers.UnivMemEUR13.bellEig2Plus c₁ c₂ c₃ +\n                      QatlibQuantumInformation.Papers.UnivMemEUR13.bellEig2Minus c₁ c₂ c₃ =\n                    1",
+    "statement_sha256": "2eb185b459dcf6e36bc913305e964d2492e8e88529293cfacd5f2e68b33ad487"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e001_eq24_ad_kraus_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Erratum `e001` witness**: Eq. (24) prints only `M₀ = E₀ ⊗ E₀` and `M₁ = E₁ ⊗ E₁`, omitting\nthe two cross Kraus operators `E₀ ⊗ E₁` and `E₁ ⊗ E₀`. For `p = 1/2`, the printed 2-operator sum\n`M₀† M₀ + M₁† M₁` has `(0,1),(0,1)` entry `1/2 ≠ 1`, violating trace preservation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "UnivMemEUR13",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_e001_eq24_ad_kraus_typo_witness : have M0 := QatlibQuantumInformation.Papers.UnivMemEUR13.adKraus2 (1 / 2) (0, 0);\nhave M1 := QatlibQuantumInformation.Papers.UnivMemEUR13.adKraus2 (1 / 2) (1, 1);\n(Matrix.conjTranspose M0 * M0 + Matrix.conjTranspose M1 * M1) (0, 1) (0, 1) = 1 / 2 ∧\n  (Matrix.conjTranspose M0 * M0 + Matrix.conjTranspose M1 * M1) (0, 1) (0, 1) ≠ 1 (0, 1) (0, 1)",
+    "statement_sha256": "fefcd1ed74a7289914db18e181a6251bd183014f00c27c7cc30054dd30d13996"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e002_eq32_pd_kraus_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Erratum `e002` witness**: Eq. (32) prints only `M⁰_AB = P₀ ⊗ P₀` and `M¹_AB = P₁ ⊗ P₁`,\nomitting `P₀ ⊗ P₁` and `P₁ ⊗ P₀`. For `p = 1/2`, the printed 2-operator sum has `(0,1),(0,1)`\nentry `1/2 ≠ 1`, violating trace preservation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "UnivMemEUR13",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_e002_eq32_pd_kraus_typo_witness : have N0 := QatlibQuantumInformation.Papers.UnivMemEUR13.pdKraus2 (1 / 2) (0, 0);\nhave N1 := QatlibQuantumInformation.Papers.UnivMemEUR13.pdKraus2 (1 / 2) (1, 1);\n(Matrix.conjTranspose N0 * N0 + Matrix.conjTranspose N1 * N1) (0, 1) (0, 1) = 1 / 2 ∧\n  (Matrix.conjTranspose N0 * N0 + Matrix.conjTranspose N1 * N1) (0, 1) (0, 1) ≠ 1 (0, 1) (0, 1)",
+    "statement_sha256": "b27d6622854b33d754682f6ce645c491b56f2e73e1b65f5de7c9256b5412b868"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e003_eq47_field_gate_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Erratum `e003` witness**: Printed Eq. (47) writes `e^{-iφ_j} sin(gt)` instead of\n`-e^{iφ_j} sin(gt)` in the `(1,0)` entry of `U_j^R(t)`. At `g = 1, t = π/4, φ = 0`, the printed\nmatrix satisfies `(U† U)_{0,1} = 1 ≠ 0`, violating unitarity, whereas the repaired matrix\n`fieldGate` is unitary (`fieldGate_unitary`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "UnivMemEUR13",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_e003_eq47_field_gate_typo_witness : (Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGatePrinted 1 (Real.pi / 4) 0) *\n        QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGatePrinted 1 (Real.pi / 4) 0)\n      0 1 =\n    1 ∧\n  (Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGatePrinted 1 (Real.pi / 4) 0) *\n        QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGatePrinted 1 (Real.pi / 4) 0)\n      0 1 ≠\n    1 0 1",
+    "statement_sha256": "9e51204b9f8bd0f0db813bdcfcefb62f05db345e90c615ac22996595a911d21a"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.erratum_e004_sec211_werner_label_typo_witness": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Erratum `e004` witness**: In Sec. 2.1.1 (p. 5), the displayed label `2 D_A(ρ_AB)` for the\nlower bound of Theorem 1 omits the `2 S(A|B) +` term; on the two-qubit Werner singlet (`f = 1`),\n`2 S(A|B) + 2 D_A = 0` (matching the displayed RHS `2 - (1-f)log₂(1-f) - (1+f)log₂(1+f)`),\nwhereas `2 D_A = 2 ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "UnivMemEUR13",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem erratum_e004_sec211_werner_label_typo_witness : QatlibQuantumInformation.Papers.UnivMemEUR13.werner2UnivBound 1 = 0 ∧ 2 * -1 + 2 * 1 = 0 ∧ 2 * 1 ≠ 0",
+    "statement_sha256": "9897524aba9a9772592e0b057d06ecf0e2957a09cca45a65c761a241313d89f1"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate_unitary": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "theorem fieldGate_unitary : ∀ (g t φ : ℝ),\n  Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ) *\n        QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ =\n      1 ∧\n    QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ *\n        Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ) =\n      1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem fieldGate_unitary : ∀ (g t φ : ℝ),\n  Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ) *\n        QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ =\n      1 ∧\n    QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ *\n        Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ) =\n      1",
+    "statement_sha256": "e6fa2eea6ec7fdd4d30f22124568b867e84d851bf0cb591dd43d4d82efd07696"
+  },
   "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9": {
     "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/UniversalMemoryEUR.lean",
     "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.UniversalMemoryEUR",
@@ -56217,6 +57315,70 @@
     ],
     "statement": "theorem quantumDiscordA_nonneg : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)),\n  0 ≤ QatlibQuantumInformation.Papers.UnivMemEUR13.classicalCorrA ρ ∧\n    QatlibQuantumInformation.Papers.UnivMemEUR13.classicalCorrA ρ ≤ qMutualInfo ρ ∧\n      0 ≤ QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA ρ",
     "statement_sha256": "e44e283f64d5f877458c32eaf3dfda7a171f8be24b56ecdddddb78c0d1c8942c"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.sec311_amplitude_damping_dynamics": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Sec. 3.1.1 (Eqs. (21)–(30))**: Full 4-Kraus local amplitude damping is CPTP, evolves\nEq. (22) `bellDiagMat` identically to the Eq. (25) X-matrix with unit trace, yields the\nnon-unital reduced memory state `ρ_B(p) = diag((1+p)/2, (1-p)/2)` (Eq. (28)), has nonneg\nconcurrence (Eq. (26)), and satisfies `U_b1 ≤ U_b2` (Eqs. (28)–(29)) and\n`U_b3 = 2 S(A|B) + 2 D` (Eq. (30)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem sec311_amplitude_damping_dynamics : ∀ (c₁ c₂ c₃ p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      ∑ k,\n            Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.adKraus2 p k) *\n              QatlibQuantumInformation.Papers.UnivMemEUR13.adKraus2 p k =\n          1 ∧\n        QatlibQuantumInformation.Papers.UnivMemEUR13.ampDamp2Q p\n              (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n            QatlibQuantumInformation.Papers.UnivMemEUR13.eq25AmpDampState c₁ c₂ c₃ p ∧\n          Matrix.trace (QatlibQuantumInformation.Papers.UnivMemEUR13.eq25AmpDampState c₁ c₂ c₃ p) = 1 ∧\n            QatlibQuantumInformation.Papers.UnivMemEUR13.partialTraceA\n                  (QatlibQuantumInformation.Papers.UnivMemEUR13.eq25AmpDampState c₁ c₂ c₃ p) =\n                Matrix.diagonal ![↑((1 + p) / 2), ↑((1 - p) / 2)] ∧\n              0 ≤ QatlibQuantumInformation.Papers.UnivMemEUR13.eq26Concurrence c₁ c₂ c₃ p ∧\n                ∀ (S_AB S_B D C : ℝ),\n                  QatlibQuantumInformation.Papers.UnivMemEUR13.eq28Ub1 S_AB S_B ≤\n                      QatlibQuantumInformation.Papers.UnivMemEUR13.eq29Ub2 S_AB S_B D C ∧\n                    QatlibQuantumInformation.Papers.UnivMemEUR13.eq30Ub3 S_AB S_B D = 2 * (S_AB - S_B) + 2 * D",
+    "statement_sha256": "34ed1338e535f7b9abbc421595becf01c54e9818ffdb3c4e5aee0668411c5e90"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.sec312_phase_damping_dynamics": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Sec. 3.1.2 (Eqs. (31)–(33))**: Full 4-Kraus local phase damping is CPTP and unital,\nmaps `bellDiagMat c₁ c₂ c₃` to `bellDiagMat ((1 - p) c₁) ((1 - p) c₂) c₃` (scaling both `c₁, c₂`\nby `1 - p` and leaving `c₃` invariant, matching Eq. (33)), and preserves the maximally mixed\nreduced state `ρ_B = (1/2) I₂`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem sec312_phase_damping_dynamics : ∀ (c₁ c₂ c₃ p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      ∑ k,\n            Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.pdKraus2 p k) *\n              QatlibQuantumInformation.Papers.UnivMemEUR13.pdKraus2 p k =\n          1 ∧\n        QatlibQuantumInformation.Papers.UnivMemEUR13.phaseDamp2Q p 1 = 1 ∧\n          QatlibQuantumInformation.Papers.UnivMemEUR13.phaseDamp2Q p\n                (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n              QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat ((1 - p) * c₁) ((1 - p) * c₂) c₃ ∧\n            QatlibQuantumInformation.Papers.UnivMemEUR13.partialTraceA\n                (QatlibQuantumInformation.Papers.UnivMemEUR13.phaseDamp2Q p\n                  (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃)) =\n              ↑(1 / 2) • 1",
+    "statement_sha256": "a0774f3c764835fd765c7489c44cfaa2f7fe76e31bdf5be455d5000d9feab19c"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.sec322_random_field_revival_dynamics": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Sec. 3.2.2 (Eqs. (45)–(47))**: Repaired Eq. (47) field gates are unitary; the Eq. (46)\nrandom external field map `Ω_t` is unital, cyclic with period `π / g` (for `g ≠ 0`), and\npreserves the Bell-diagonal class with exact closed-form revival dynamics\n`Ω_t(bellDiagMat c₁ c₂ c₃) = bellDiagMat (cos²(2gt) c₁) c₂ (cos²(2gt) c₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem sec322_random_field_revival_dynamics : ∀ (g t c₁ c₂ c₃ : ℝ),\n  (∀ (φ : ℝ),\n      Matrix.conjTranspose (QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ) *\n          QatlibQuantumInformation.Papers.UnivMemEUR13.fieldGate g t φ =\n        1) ∧\n    QatlibQuantumInformation.Papers.UnivMemEUR13.randomFieldChan g t 1 = 1 ∧\n      QatlibQuantumInformation.Papers.UnivMemEUR13.randomFieldChan g t\n            (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n          QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat (Real.cos (2 * (g * t)) ^ 2 * c₁) c₂\n            (Real.cos (2 * (g * t)) ^ 2 * c₃) ∧\n        (g ≠ 0 →\n          QatlibQuantumInformation.Papers.UnivMemEUR13.randomFieldChan g (t + Real.pi / g)\n              (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n            QatlibQuantumInformation.Papers.UnivMemEUR13.randomFieldChan g t\n              (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃))",
+    "statement_sha256": "053fc2bce3360938d15e9c3a9d70acb4418f336f94ab671bef9dc591257337a0"
+  },
+  "QatlibQuantumInformation.Papers.UnivMemEUR13.sec331_sudden_transition_dynamics": {
+    "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/DecoherenceDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
+    "note": "**Sec. 3.3.1 (Eq. (48))**: Local phase damping with Markovian decay `p(t) = 1 - exp(-2γt)`\nevolves `bellDiagMat c₁ c₂ c₃` to `bellDiagMat (c₁ e^{-2γt}) (c₂ e^{-2γt}) c₃`, and for the\npaper's benchmark `(c₁, c₂, c₃) = (1, -3/5, 3/5)` with `γ > 0`, the classical-correlation\nparameter `c(t) = max(|c₁| e^{-2γt}, |c₂| e^{-2γt}, |c₃|)` undergoes a sharp transition at\n`t_s = -log(3/5) / (2γ) > 0`: strictly decaying for `0 ≤ t ≤ t_s` and identically frozen at\n`3/5` for all `t ≥ t_s`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "UnivMemEUR13"
+      }
+    ],
+    "statement": "theorem sec331_sudden_transition_dynamics : ∀ (c₁ c₂ c₃ γ t : ℝ),\n  0 < γ →\n    0 ≤ t →\n      have p := 1 - Real.exp (-2 * γ * t);\n      0 ≤ p ∧\n        p ≤ 1 ∧\n          QatlibQuantumInformation.Papers.UnivMemEUR13.phaseDamp2Q p\n                (QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat c₁ c₂ c₃) =\n              QatlibQuantumInformation.Papers.UnivMemEUR13.bellDiagMat (Real.exp (-2 * γ * t) * c₁)\n                (Real.exp (-2 * γ * t) * c₂) c₃ ∧\n            have ts := -Real.log (3 / 5) / (2 * γ);\n            0 < ts ∧\n              (t ≤ ts →\n                  max |1 * Real.exp (-2 * γ * t)| (max |-3 / 5 * Real.exp (-2 * γ * t)| |3 / 5|) =\n                    Real.exp (-2 * γ * t)) ∧\n                (ts ≤ t → max |1 * Real.exp (-2 * γ * t)| (max |-3 / 5 * Real.exp (-2 * γ * t)| |3 / 5|) = 3 / 5)",
+    "statement_sha256": "c7bb638be9734fff58b88bc1a48f5456db58210a584d8d462ba6ae358d1fd01b"
   },
   "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceLeft": {
     "file": "QatlibQuantumInformation/Papers/UnivMemEUR13/UniversalMemoryEUR.lean",

@@ -711,10 +711,11 @@
     "doi": "10.1103/PhysRevA.106.022203",
     "file": "metadata/papers/InferredVarUR22.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR"
+      "QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR",
+      "QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness"
     ],
-    "supplemental_results": 1,
-    "theorems": 25,
+    "supplemental_results": 2,
+    "theorems": 30,
     "title": "Inferred-variance uncertainty relations in the presence of quantum entanglement",
     "year": "2022"
   },
@@ -869,10 +870,11 @@
     "claims": 4,
     "file": "metadata/papers/MaligrandaUR25.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples",
       "QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 15,
+    "supplemental_results": 3,
+    "theorems": 45,
     "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
     "year": "2025"
   },
@@ -1108,10 +1110,11 @@
     "doi": "10.1103/physrevlett.129.240401",
     "file": "metadata/papers/NonclassUR22.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs",
       "QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 56,
+    "supplemental_results": 2,
+    "theorems": 63,
     "title": "What is nonclassical about uncertainty relations?",
     "year": "2022"
   },
@@ -1737,10 +1740,11 @@
     "doi": "10.1103/PhysRevLett.122.100401",
     "file": "metadata/papers/TimeEnergyEUR19.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz",
       "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR"
     ],
     "supplemental_results": 0,
-    "theorems": 53,
+    "theorems": 74,
     "title": "Entropic Energy-Time Uncertainty Relation",
     "year": "2019"
   },
@@ -1892,10 +1896,11 @@
     "claims": 4,
     "file": "metadata/papers/UnivMemEUR13.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics",
       "QatlibQuantumInformation.Papers.UnivMemEUR13.UniversalMemoryEUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 24,
+    "supplemental_results": 4,
+    "theorems": 34,
     "title": "A universal, memory-assisted entropic uncertainty relation",
     "year": "2013"
   },

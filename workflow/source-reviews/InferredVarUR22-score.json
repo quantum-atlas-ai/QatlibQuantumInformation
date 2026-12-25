@@ -1,0 +1,168 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact two-qubit variance identities and bounds with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not specify quantum circuits or gate implementations."
+    },
+    "math": {
+      "boundary": "All analytical theorems, propositions, identities, pure-state concurrence bounds (Propositions 1 & 3 proved unconditionally via 2x2 Schmidt SVD + SO(3) Bloch rotation without external assumptions), mixed-state G-witness bounds (Propositions 2 & 4 with corrected cross-term denominator pairing), Eq. (28) Werner-state bound, and Eqs. (33)-(35) evaluations are proved unconditionally from first principles. Confirmed printing typo e001 in Eqs. (29)-(32) is certified via a dedicated disjoint witness.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar_eq_localVar_sub_cc_sq": {
+              "coverage": "full",
+              "note": "Exact Eq. (20) identity."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.theorem_sum_inferred_var_eq": {
+              "coverage": "full",
+              "note": "Exact Theorem Eqs. (13) and (22)."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.connCorr_sq_le_gWitness": {
+              "coverage": "full",
+              "note": "Unconditional CC^2 <= G(rho_AB)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.localVarA_sum_ge_one_sub_abs_dot": {
+              "coverage": "full",
+              "note": "Unconditional Eq. (26) local variance bound."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition1_sum_ccmax_bound": {
+              "coverage": "full",
+              "note": "Proves Eq. (24) for any upper bound C >= |CC|."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition2_sum_gWitness_bound": {
+              "coverage": "full",
+              "note": "Unconditional Proposition 2 Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.propositions_1_and_3_pure_concurrence_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Propositions 1 and 3 for arbitrary pure two-qubit states in terms of Wootters concurrence C(|psi>)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.pure_max_connCorr_and_gWitness_eq_concurrence": {
+              "coverage": "full",
+              "note": "Unconditional 2x2 Schmidt SVD + SO(3) Bloch proof of |CC(sigma_n, sigma_m)| <= C(|psi>) with attainment (Eq. 11) and exact G(|psi>) = C^2(2 + C^2) <= 1 + 2 C^2."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.werner_gWitness_le_one_add_two_concurrence_sq_eq28": {
+              "coverage": "full",
+              "note": "Exact Werner-state Eq. (28) witness bound G(rho_W(p)) <= 1 + 2 C(rho_W(p))^2 for all p in [0, 1]."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.prod_inferred_var_eq": {
+              "coverage": "full",
+              "note": "Exact corrected product expansion Eq. (30)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition3_prod_ccmax_bound": {
+              "coverage": "full",
+              "note": "Proves corrected Proposition 3 for any C >= |CC|."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition4_prod_gWitness_bound": {
+              "coverage": "full",
+              "note": "Unconditional corrected Proposition 4."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.propositions_1_and_3_pure_concurrence_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Propositions 1 and 3 for arbitrary pure two-qubit states in terms of Wootters concurrence C(|psi>)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.pure_max_connCorr_and_gWitness_eq_concurrence": {
+              "coverage": "full",
+              "note": "Unconditional 2x2 Schmidt SVD + SO(3) Bloch proof of |CC(sigma_n, sigma_m)| <= C(|psi>) with attainment (Eq. 11) and exact G(|psi>) = C^2(2 + C^2) <= 1 + 2 C^2."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.example_pure_schmidt_state": {
+              "coverage": "full",
+              "note": "Exact pure Schmidt-state evaluation Eqs. (33)-(34)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.example_werner_state": {
+              "coverage": "full",
+              "note": "Exact Werner-state evaluation Eq. (35)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.werner_gWitness_le_one_add_two_concurrence_sq_eq28": {
+              "coverage": "full",
+              "note": "Exact Werner-state Eq. (28) witness bound G(rho_W(p)) <= 1 + 2 C(rho_W(p))^2 for all p in [0, 1]."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Exact two-qubit Pauli inferred-variance identity (Theorem Eqs. 13, 20, 22), unconditional sum and product entanglement-witness lower bounds (Propositions 1-4, Eqs. 11, 23-32), Werner-state Eq. (28) witness bound, and pure Schmidt and Werner state evaluations (Eqs. 33-35)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. III.A.1 Eqs. (13), (20), (22) assert Delta^2 S_inf = Delta^2 S_A - CC(S,S)^2 / Delta^2 S_B and the corresponding two-observable sum identity."
+      },
+      "c002": {
+        "math": "Sec. III.A.2-3 Propositions 1-2 & Eqs. (11), (23)-(28) assert CC_max(|psi>) = C(|psi>), G <= 1 + 2 C^2, Delta^2 S_A + Delta^2 Q_A >= 1 - |n.m|, and sum inferred-variance lower bounds."
+      },
+      "c003": {
+        "math": "Sec. III.B Propositions 3-4 & Eqs. (29)-(32) assert product inferred-variance lower bounds via CC_max^2 and G(rho_AB) from multiplying Eqs. (20) and (21)."
+      },
+      "c004": {
+        "math": "Sec. III.C Eqs. (33)-(35) assert exact inferred-variance sums 2 - 2 sin^2(2 theta) on pure Schmidt states and 2 - 2 p^2 with G = 3 p^2 on Werner states."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eqs. (13), (20), (22) against fixed arXiv:1909.11486v2 pp. 3-4; proved unconditionally on arbitrary two-qubit states."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Propositions 1-2 and Eqs. (11), (23)-(28) against fixed arXiv:1909.11486v2 pp. 4-5; proved CC_max(|psi>) = C(|psi>) and G(|psi>) = C^2(2 + C^2) <= 1 + 2 C^2 unconditionally via 2x2 Schmidt SVD + SO(3) Bloch rotation and Werner Eq. (28)."
+      },
+      "c003": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Propositions 3-4 and Eqs. (29)-(32) against fixed arXiv:1909.11486v2 pp. 5-6; certified printed cross-term denominator pairing typo e001 via disjoint witness and proved corrected Propositions 3-4 unconditionally."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Eqs. (33)-(35) against fixed arXiv:1909.11486v2 pp. 6-7; proved exact pure Schmidt and Werner evaluations."
+      }
+    },
+    "contributions": {
+      "Sec. III.A.1, Theorem & Eqs. (13)-(22): exact single- and two-observable inferred-variance identities": [
+        "c001"
+      ],
+      "Sec. III.A.2-3, Propositions 1-2 & Eqs. (11), (23)-(28): concurrence and G-witness sum inferred-variance bounds and local bound Eq. (26)": [
+        "c002"
+      ],
+      "Sec. III.B, Propositions 3-4 & Eqs. (29)-(32): product inferred-variance bounds in terms of concurrence and G(rho_AB)": [
+        "c003"
+      ],
+      "Sec. III.C, Eqs. (33)-(35): exact pure Schmidt-state and two-qubit Werner-state evaluations": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+  "paper_id": "InferredVarUR22",
+  "source_sha256": "6cc72504cf32338ee8c2f3873770f575063e09d7af7bb9747d07f48a8c02fbb5"
+}

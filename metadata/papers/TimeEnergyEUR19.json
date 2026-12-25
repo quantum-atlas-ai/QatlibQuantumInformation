@@ -1,7 +1,5 @@
 {
-  "id": "TimeEnergyEUR19",
-  "cite_key": "TimeEnergyEUR19",
-  "title": "Entropic Energy-Time Uncertainty Relation",
+  "arxiv_id": "1805.07772",
   "authors": [
     "Patrick J. Coles",
     "Vishal Katariya",
@@ -9,534 +7,34 @@
     "Iman Marvian",
     "Mark M. Wilde"
   ],
-  "year": "2019",
-  "arxiv_id": "1805.07772",
-  "doi": "10.1103/PhysRevLett.122.100401",
-  "venue": "Physical Review Letters 122, 100401 (2019)",
-  "summary": "Derives an entropic energy-time uncertainty relation for arbitrary time-independent Hamiltonians directly via Qatlib's MState, CPTPMap, SandwichedRelRentropy, qRelativeEnt, Sᵥₙ, and qConditionalEnt. Formalizes the Hamiltonian spectral decomposition, energy dephasing map, controlled time-evolution clock state, the full α > 0 family of sandwiched Rényi energy-time asymmetry uncertainty relations (Eq. 10 & App. C Eqs. C1-C7), the energy-dephasing Pythagorean identity and Eq. (11) relEnt asymmetry equality A_H^(1)(ρ) = D(ρ||Δ(ρ)) = S(Δ(ρ)) - S(ρ), the exact von Neumann identity S(T|A)_κ + Γ_H(ρ) = S(T)_κ + D(κ_A||Δ(ρ)) (App. E Eq. E10) with nonuniform/uniform EURs (Eqs. 8, E11, E13), saturation criteria (Eqs. 9, E12 including [ρ, H] = 0 and Fourier phase orthogonality), memory-splitting and quantum-memory extensions (Eq. 7 & App. D), multi-time quantum speed limits and the < log 2 orthogonalization prohibition (App. A Eqs. A1-A2), and the exact spin-1/2 H = κ σ_z analytical example.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/1805.07772v2",
-    "version": "v2",
-    "sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee"
-  },
+  "cite_key": "TimeEnergyEUR19",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Eqs. (5)-(6), (10)-(11) & App. C Eqs. (C1)-(C7), pp. 2-4, 7-8",
-      "statement": "For any finite-dimensional time-independent Hamiltonian H, state ρ, and time ensemble {(p_t, t)}, the sandwiched Rényi α-asymmetry A_H^(α)(ρ) upper-bounds the time-system correlation D̃_α(κ_{TA} || π_T ⊗ κ_A) for all α > 0 (both nonuniform and uniform time distributions), and at α = 1 the relative-entropy asymmetry satisfies A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any finite-dimensional time-independent Hamiltonian H, state ρ, and time ensemble {(p_t, t)}, both the sandwiched Rényi and Petz-Rényi α-asymmetries upper-bound the time-system correlation for all α > 0 (including α ∈ (0, 1/2), nonuniform and uniform time distributions), and at α = 1 the relative-entropy asymmetry satisfies A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
-      "locator": "Eqs. (8)-(9) & App. E Eqs. (E10)-(E13), pp. 2-3, 9-10",
-      "statement": "The clock state κ_{TA} satisfies the exact von Neumann identity S(T|A)_κ + Γ_H(ρ) = S(T)_κ + D(κ_A || Δ(ρ)), yielding the nonuniform and uniform entropic energy-time uncertainty relations S(T|A)_κ + Γ_H(ρ) >= S(T)_κ (and >= log |T| for uniform times), with saturation iff κ_A = Δ(ρ) (in particular whenever [ρ, H] = 0 or the Fourier time averages vanish on off-diagonal energy blocks).",
-      "aspects": [
-        "math"
-      ]
+      "locator": "Eqs. (8)-(9), App. E Eqs. (E10)-(E13) & App. F Prop. 1, pp. 2-3, 9-11",
+      "statement": "The clock state κ_{TA} satisfies the exact von Neumann identity S(T|A)_κ + Γ_H(ρ) = S(T)_κ + D(κ_A || Δ(ρ)), yielding the nonuniform and uniform entropic energy-time uncertainty relations S(T|A)_κ + Γ_H(ρ) >= S(T)_κ (and >= log |T| for uniform times), saturation iff κ_A = Δ(ρ), and Appendix F Proposition 1 von Neumann equivalence."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
-      "locator": "Eq. (7), App. A Eqs. (A1)-(A2), App. D, & Spin-1/2 example, pp. 2-4, 6-9",
-      "statement": "Extends the entropic energy-time EUR to memory splitting and quantum memory (Eq. 7 & App. D), deduces multi-time quantum speed limits (perfect time distinguishability S(T|A) = 0 implies Γ_H(ρ) >= log |T|, so Γ_H(ρ) < log 2 forbids orthogonalization at any two times, App. A), and evaluates the spin-1/2 H = κ σ_z model exactly (θ = 0 saturates, θ = π/2 achieves Γ_H = log 2).",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sandwichedRelRentropy_clockState_eq",
-      "claims": [
-        "c001"
-      ],
-      "note": "Exact sandwiched Rényi divergence reduction on the controlled time-evolution clock state (App. C)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_nonuniform",
-      "claims": [
-        "c001"
-      ],
-      "note": "Full α > 0 nonuniform sandwiched Rényi energy-time asymmetry EUR (Eq. 10 & App. C)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_uniform",
-      "claims": [
-        "c001"
-      ],
-      "note": "Uniform-time α > 0 sandwiched Rényi energy-time EUR (Eq. 10)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_real",
-      "claims": [
-        "c001"
-      ],
-      "note": "Real-valued formulation of the α > 0 sandwiched Rényi energy-time EUR."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_dephase_eq_sub_Sᵥₙ",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_pythagorean_dephase",
-      "claims": [
-        "c001"
-      ],
-      "note": "Pythagorean theorem for quantum relative entropy under energy dephasing."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry_one_eq_qRelativeEnt_dephase",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_exact_identity",
-      "claims": [
-        "c002"
-      ],
-      "note": "Exact identity S(T|A)_κ + Γ_H(ρ) = S(T)_κ + D(κ_A || Δ(ρ)) (App. E Eq. E10)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_nonuniform",
-      "claims": [
-        "c002"
-      ],
-      "note": "Nonuniform von Neumann energy-time EUR (App. E Eq. E11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_uniform",
-      "claims": [
-        "c002"
-      ],
-      "note": "Uniform von Neumann energy-time EUR S(T|A)_κ + Γ_H(ρ) >= log |T| (Eq. 8 & Eq. E13)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_eq",
-      "claims": [
-        "c002"
-      ],
-      "note": "Saturation criterion κ_A = Δ(ρ) (Eq. 9 & Eq. E12)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_incoherent",
-      "claims": [
-        "c002"
-      ],
-      "note": "Saturation for energy-incoherent states [ρ, H] = 0."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_fourier_ortho",
-      "claims": [
-        "c002"
-      ],
-      "note": "Saturation via Fourier phase orthogonality across distinct energy levels."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.memory_splitting_energy_time_EUR",
-      "claims": [
-        "c003"
-      ],
-      "note": "Memory-splitting energy-time EUR (Eq. 7 & App. D)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.quantum_memory_energy_time_EUR",
-      "claims": [
-        "c003"
-      ],
-      "note": "Quantum-memory-assisted energy-time EUR (Eq. 7 & App. D)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.multi_time_speed_limit_of_zero_time_uncertainty",
-      "claims": [
-        "c003"
-      ],
-      "note": "Multi-time quantum speed limit from zero time uncertainty (App. A Eq. A1)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.no_orthogonalization_below_one_bit",
-      "claims": [
-        "c003"
-      ],
-      "note": "Prohibition of state orthogonalization when Γ_H(ρ) < log 2 (App. A Eq. A2)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry",
-      "claims": [
-        "c003"
-      ],
-      "note": "Exact relative-entropy asymmetry of spin-1/2 state under H = κ σ_z."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_zero_saturates",
-      "claims": [
-        "c003"
-      ],
-      "note": "Spin-1/2 θ = 0 saturation witness."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_pi_div_two_asymmetry",
-      "claims": [
-        "c003"
-      ],
-      "note": "Spin-1/2 θ = π/2 maximal asymmetry Γ_H = log 2 witness."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.energy_inj",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_mul",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sq",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sum",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sum_mat",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_clockState",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_prod",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_uConj",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_uniform",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.cfc_commute_of_commute",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_entry",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_of_dephase_eq",
-      "claims": [
-        "c002"
-      ],
-      "note": "Auxiliary energy-incoherent saturation lemma (Eq. 9 & App. E)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_traceLeft_m",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_traceRight",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_M",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_clockState_traceLeft",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_commute_proj",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_eq_self_iff_commute_proj",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_idem",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_m",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_spinHalfState",
-      "claims": [
-        "c003"
-      ],
-      "note": "Auxiliary energy-dephasing lemma for the spin-1/2 analytical example."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_uConj_timeUnitary",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.inner_eq_inner_dephase_of_commute",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ker_dephase_le",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ofClassical_prod_m",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.proj_mul_timeUnitary",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry_nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_conjTranspose",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_mul",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_zero",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary_mul_proj",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary_val",
-      "claims": [
-        "c001"
-      ],
-      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.uConj_timeUnitary_of_dephase_eq",
-      "claims": [
-        "c002"
-      ],
-      "note": "Auxiliary energy-incoherent saturation lemma (Eq. 9 & App. E)."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "DissTimeUR06",
-      "kind": "related",
-      "locator": "Eqs. (5)-(11)",
-      "note": "Both establish quantum energy-time uncertainty relations, respectively via relative-entropy asymmetry and dissipative intrinsic times."
+      "locator": "Eqs. (7), (12), App. A, App. D, App. G Eqs. (G16)-(G24), & Spin-1/2 Fig. 2, pp. 2-4, 6-12",
+      "statement": "Extends the entropic energy-time EUR to memory splitting and quantum memory (Eq. 7 & App. D), multi-time quantum speed limits (App. A Eqs. A1-A2), continuous-time differential conditional entropy EUR Γ_H(ρ) + s(T|A) = log T_F + D(ρ_avg || Δ(ρ)) >= log T_F via Riemann binning and exact integral time-averaging (Eq. 12 & App. G Eqs. G16-G24), and exact discrete and continuous-time spin-1/2 H = κ σ_z analytical evaluations (Fig. 2)."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Entropic energy-time uncertainty relations for general time-independent Hamiltonians: full α > 0 sandwiched Rényi asymmetry EURs (Eq. 10 & App. C), relative-entropy asymmetry Eq. (11), exact von Neumann identity and EURs with saturation criteria (Eqs. 8-9 & App. E), memory-splitting/quantum-memory extensions (Eq. 7 & App. D), multi-time quantum speed limits (App. A), and spin-1/2 H = κ σ_z analytical evaluation.",
-      "boundary": "Formally proves all discrete-time finite-dimensional theorems in the main text and Appendices A, C, D, E directly on Qatlib MState, CPTPMap, SandwichedRelRentropy, qRelativeEnt, Sᵥₙ, and qConditionalEnt. Continuous-time differential-entropy limits (Appendix F) and the Petz-Rényi α ∈ (0, 1/2) variant are not separately formalized.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.memory_splitting_energy_time_EUR",
-          "coverage": "full",
-          "note": "Memory-splitting EUR (Eq. 7 & App. D)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.multi_time_speed_limit_of_zero_time_uncertainty",
-          "coverage": "full",
-          "note": "Multi-time quantum speed limit (App. A Eq. A1)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.no_orthogonalization_below_one_bit",
-          "coverage": "full",
-          "note": "Prohibition of orthogonalization below log 2 (App. A Eq. A2)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_dephase_eq_sub_Sᵥₙ",
-          "coverage": "full",
-          "note": "Proves D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_pythagorean_dephase",
-          "coverage": "full",
-          "note": "Energy-dephasing Pythagorean identity for quantum relative entropy."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.quantum_memory_energy_time_EUR",
-          "coverage": "full",
-          "note": "Quantum-memory-assisted EUR (Eq. 7 & App. D)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry_one_eq_qRelativeEnt_dephase",
-          "coverage": "full",
-          "note": "Proves A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_nonuniform",
-          "coverage": "full",
-          "note": "Nonuniform α > 0 sandwiched Rényi energy-time asymmetry EUR (Eq. 10 & App. C)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_real",
-          "coverage": "full",
-          "note": "Real-valued sandwiched Rényi energy-time EUR."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_uniform",
-          "coverage": "full",
-          "note": "Uniform α > 0 sandwiched Rényi energy-time EUR (Eq. 10)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sandwichedRelRentropy_clockState_eq",
-          "coverage": "full",
-          "note": "Exact sandwiched Rényi divergence reduction on the clock state (App. C)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry",
-          "coverage": "full",
-          "note": "Exact spin-1/2 H = κ σ_z asymmetry evaluation."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_pi_div_two_asymmetry",
-          "coverage": "full",
-          "note": "Spin-1/2 θ = π/2 maximal asymmetry log 2."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_zero_saturates",
-          "coverage": "full",
-          "note": "Spin-1/2 θ = 0 saturation."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_nonuniform",
-          "coverage": "full",
-          "note": "Nonuniform von Neumann EUR Eq. (E11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_uniform",
-          "coverage": "full",
-          "note": "Uniform von Neumann EUR Eq. (8) & Eq. (E13)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_exact_identity",
-          "coverage": "full",
-          "note": "Exact von Neumann identity Eq. (E10)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_eq",
-          "coverage": "full",
-          "note": "Saturation criterion κ_A = Δ(ρ) (Eqs. 9, E12)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_fourier_ortho",
-          "coverage": "full",
-          "note": "Saturation via Fourier phase orthogonality."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_incoherent",
-          "coverage": "full",
-          "note": "Saturation for energy-incoherent states."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "The paper derives exact single-shot and von Neumann entropic energy-time inequalities without asymptotic rate-scaling theorems."
@@ -545,13 +43,697 @@
       "rank": "not_applicable",
       "reason": "The paper does not contain quantum gate-level circuits."
     },
+    "math": {
+      "boundary": "All discrete- and continuous-time finite-dimensional theorems across the main text and Appendices A, C, D, E, F, and G of arXiv:1805.07772v2 are proved unconditionally from first principles directly on Qatlib's MState, CPTPMap, SandwichedRelRentropy, qRelativeEnt, Sᵥₙ, qConditionalEnt, and Mathlib interval integrals.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.appendixF_prop1_vonNeumann_equivalence",
+          "note": "Appendix F Proposition 1 von Neumann equivalence at α = 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_eq_intervalIntegral",
+          "note": "Appendix G Eq. (G24) exact interval integral representation of ρ_avg."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_energy_time_eur_eq12",
+          "note": "Exact continuous-time EUR Eq. (12) Γ_H(ρ) + s(T|A) = log T_F + D(ρ_avg || Δ(ρ)) >= log T_F and saturation criterion."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_riemann_binning_eur_eqG22",
+          "note": "Appendix G Eqs. (G16)-(G22) discrete Riemann-binning energy-time EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt_eq_neg_integral_qRelativeEnt",
+          "note": "Eq. (12) / App. G Eq. (G23) exact integral identity for differential conditional entropy s(T|A)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.memory_splitting_energy_time_EUR",
+          "note": "Memory-splitting EUR (Eq. 7 & App. D)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.multi_time_speed_limit_of_zero_time_uncertainty",
+          "note": "Multi-time quantum speed limit (App. A Eq. A1)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.no_orthogonalization_below_one_bit",
+          "note": "Prohibition of orthogonalization below log 2 (App. A Eq. A2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petz_renyi_energy_time_uncertainty_all_pos",
+          "note": "Full α > 0 Petz-Rényi energy-time asymmetry EUR (covering α ∈ (0, 1/2) as well as α >= 1/2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_dephase_eq_sub_Sᵥₙ",
+          "note": "Proves D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_pythagorean_dephase",
+          "note": "Energy-dephasing Pythagorean identity for quantum relative entropy."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.quantum_memory_energy_time_EUR",
+          "note": "Quantum-memory-assisted EUR (Eq. 7 & App. D)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry_one_eq_qRelativeEnt_dephase",
+          "note": "Proves A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_nonuniform",
+          "note": "Nonuniform α > 0 sandwiched Rényi energy-time asymmetry EUR (Eq. 10 & App. C)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_real",
+          "note": "Real-valued sandwiched Rényi energy-time EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_uniform",
+          "note": "Uniform α > 0 sandwiched Rényi energy-time EUR (Eq. 10)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sandwichedRelRentropy_clockState_eq",
+          "note": "Exact sandwiched Rényi divergence reduction on the clock state (App. C)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_continuous_time_fig2",
+          "note": "Exact continuous-time spin-1/2 H = κ σ_z evaluation (Fig. 2) with sinc suppression and saturation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry",
+          "note": "Exact spin-1/2 H = κ σ_z asymmetry evaluation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_pi_div_two_asymmetry",
+          "note": "Spin-1/2 θ = π/2 maximal asymmetry log 2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_zero_saturates",
+          "note": "Spin-1/2 θ = 0 saturation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_nonuniform",
+          "note": "Nonuniform von Neumann EUR Eq. (E11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_uniform",
+          "note": "Uniform von Neumann EUR Eq. (8) & Eq. (E13)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_exact_identity",
+          "note": "Exact von Neumann identity Eq. (E10)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_eq",
+          "note": "Saturation criterion κ_A = Δ(ρ) (Eqs. 9, E12)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_fourier_ortho",
+          "note": "Saturation via Fourier phase orthogonality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_incoherent",
+          "note": "Saturation for energy-incoherent states."
+        }
+      ],
+      "rank": "A",
+      "target": "Complete discrete- and continuous-time entropic energy-time uncertainty relations for general time-independent Hamiltonians: full α > 0 sandwiched Rényi and Petz-Rényi (including α ∈ (0, 1/2)) asymmetry EURs (Eq. 10 & App. C), relative-entropy asymmetry Eq. (11), exact von Neumann identity and EURs with saturation criteria (Eqs. 8-9, App. E, App. F Prop. 1), memory-splitting/quantum-memory extensions (Eq. 7 & App. D), multi-time quantum speed limits (App. A), continuous-time differential conditional entropy EUR via Riemann binning and exact FTC interval integration (Eq. 12 & App. G Eqs. G16-G24), and discrete/continuous spin-1/2 H = κ σ_z analytical evaluations (Fig. 2)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
-  }
+    "library_commit": "17e7689b0f63a13650fd70dc6b01bc7044ac5f50",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/PhysRevLett.122.100401",
+  "errata": [],
+  "id": "TimeEnergyEUR19",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Eqs. (5)-(11)",
+      "note": "Both establish quantum energy-time uncertainty relations, respectively via relative-entropy asymmetry and dissipative intrinsic times.",
+      "target": "DissTimeUR06"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+    "url": "https://arxiv.org/abs/1805.07772v2",
+    "version": "v2"
+  },
+  "summary": "Derives and proves unconditionally ALL discrete- and continuous-time entropic energy-time uncertainty relations of arXiv:1805.07772v2 directly via Qatlib's MState, CPTPMap, SandwichedRelRentropy, qRelativeEnt, Sᵥₙ, and qConditionalEnt: Hamiltonian spectral decomposition, energy dephasing, controlled time-evolution clock state, the full α > 0 sandwiched Rényi AND Petz-Rényi (including α ∈ (0, 1/2)) energy-time asymmetry EURs (Eq. 10 & App. C), relative-entropy asymmetry Eq. (11) and Pythagorean identity, exact von Neumann identity and EURs with saturation criteria (Eqs. 8–9 & App. E), Appendix F Prop. 1 von Neumann equivalence, memory-splitting and quantum-memory extensions (Eq. 7 & App. D), multi-time quantum speed limits (App. A), exact discrete and continuous-time spin-1/2 H = κ σ_z analytical examples (Fig. 2), and the continuous-time differential conditional entropy EUR Γ_H(ρ) + s(T|A) = log T_F + D(ρ_avg || Δ(ρ)) >= log T_F via Riemann binning and exact Bochner / FTC interval integration (Eq. 12 & App. G Eqs. G16–G24).",
+  "supplemental_results": [],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sandwichedRelRentropy_clockState_eq",
+      "note": "Exact sandwiched Rényi divergence reduction on the controlled time-evolution clock state (App. C)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_nonuniform",
+      "note": "Full α > 0 nonuniform sandwiched Rényi energy-time asymmetry EUR (Eq. 10 & App. C)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_uniform",
+      "note": "Uniform-time α > 0 sandwiched Rényi energy-time EUR (Eq. 10)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_real",
+      "note": "Real-valued formulation of the α > 0 sandwiched Rényi energy-time EUR."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_dephase_eq_sub_Sᵥₙ",
+      "note": "Proves D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_pythagorean_dephase",
+      "note": "Pythagorean theorem for quantum relative entropy under energy dephasing."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry_one_eq_qRelativeEnt_dephase",
+      "note": "Proves A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_exact_identity",
+      "note": "Exact identity S(T|A)_κ + Γ_H(ρ) = S(T)_κ + D(κ_A || Δ(ρ)) (App. E Eq. E10)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_nonuniform",
+      "note": "Nonuniform von Neumann energy-time EUR (App. E Eq. E11)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_uniform",
+      "note": "Uniform von Neumann energy-time EUR S(T|A)_κ + Γ_H(ρ) >= log |T| (Eq. 8 & Eq. E13)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_eq",
+      "note": "Saturation criterion κ_A = Δ(ρ) (Eq. 9 & Eq. E12)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_incoherent",
+      "note": "Saturation for energy-incoherent states [ρ, H] = 0."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_fourier_ortho",
+      "note": "Saturation via Fourier phase orthogonality across distinct energy levels."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.memory_splitting_energy_time_EUR",
+      "note": "Memory-splitting energy-time EUR (Eq. 7 & App. D)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.quantum_memory_energy_time_EUR",
+      "note": "Quantum-memory-assisted energy-time EUR (Eq. 7 & App. D)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.multi_time_speed_limit_of_zero_time_uncertainty",
+      "note": "Multi-time quantum speed limit from zero time uncertainty (App. A Eq. A1)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.no_orthogonalization_below_one_bit",
+      "note": "Prohibition of state orthogonalization when Γ_H(ρ) < log 2 (App. A Eq. A2)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry",
+      "note": "Exact relative-entropy asymmetry of spin-1/2 state under H = κ σ_z."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_zero_saturates",
+      "note": "Spin-1/2 θ = 0 saturation witness."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_pi_div_two_asymmetry",
+      "note": "Spin-1/2 θ = π/2 maximal asymmetry Γ_H = log 2 witness."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.energy_inj",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_mul",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sq",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sum",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.HamiltonianSpec.proj_sum_mat",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_clockState",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_prod",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_uConj",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.Sᵥₙ_uniform",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.cfc_commute_of_commute",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_entry",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_of_dephase_eq",
+      "note": "Auxiliary energy-incoherent saturation lemma (Eq. 9 & App. E)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_traceLeft_m",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.clockState_traceRight",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_M",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_clockState_traceLeft",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_commute_proj",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_eq_self_iff_commute_proj",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_idem",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_m",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_spinHalfState",
+      "note": "Auxiliary energy-dephasing lemma for the spin-1/2 analytical example."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_uConj_timeUnitary",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.inner_eq_inner_dephase_of_commute",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ker_dephase_le",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ofClassical_prod_m",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.proj_mul_timeUnitary",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.relEntAsymmetry_nonneg",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_conjTranspose",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_mul",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolutionMat_zero",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary_mul_proj",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeUnitary_val",
+      "note": "Auxiliary Hamiltonian spectral decomposition, energy-dephasing, or clock-state lemma."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.uConj_timeUnitary_of_dephase_eq",
+      "note": "Auxiliary energy-incoherent saturation lemma (Eq. 9 & App. E)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy_conj_unitary",
+      "note": "Unitary invariance of Petz-Rényi relative entropy for all α."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzRelRentropy_ofClassical_prod",
+      "note": "Classical-quantum product factorization of Petz-Rényi relative entropy for all α > 0."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petz_renyi_energy_time_uncertainty_all_pos",
+      "note": "Full α > 0 Petz-Rényi energy-time asymmetry uncertainty relation (covering α ∈ (0, 1/2) as well as α >= 1/2)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.appendixF_prop1_vonNeumann_equivalence",
+      "note": "Appendix F Proposition 1: equivalence of the α = 1 von Neumann energy-time asymmetry formulations."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_riemann_binning_eur_eqG22",
+      "note": "Appendix G Eqs. (G16)-(G22): discrete Riemann-binning energy-time EUR with step δ = T_F / N."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.intervalIntegral_exp_neg_I_mul",
+      "note": "Exact FTC interval integral (1/T_F) ∫_0^{T_F} e^{-i ω t} dt = sincFactor ω T_F."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_eq_intervalIntegral",
+      "note": "Appendix G Eq. (G24): exact entrywise equivalence of time-averaged matrix ρ_avg with (1/T_F) ∫_0^{T_F} U(t) ρ U(t)^dag dt."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.dephase_contAvgState",
+      "note": "Energy dephasing invariance Δ(ρ_avg) = Δ(ρ) for the continuous-time averaged state."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.diffCondEnt_eq_neg_integral_qRelativeEnt",
+      "note": "Eq. (12) / App. G Eq. (G23): exact integral identity s(T|A) = log T_F + S(ρ) - S(ρ_avg) = - (1/T_F) ∫_0^{T_F} D(U(t) ρ U(t)^dag || ρ_avg) dt + log T_F."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.continuous_time_energy_time_eur_eq12",
+      "note": "Main continuous-time EUR Eq. (12): exact identity Γ_H(ρ) + s(T|A) = log T_F + D(ρ_avg || Δ(ρ)) >= log T_F and saturation criterion ρ_avg = Δ(ρ)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_continuous_time_fig2",
+      "note": "Exact continuous-time spin-1/2 H = κ σ_z evaluation (Fig. 2) with off-diagonal suppression |sin(κ T_F)/(κ T_F)| and exact saturation at θ = 0 or sin(κ T_F) = 0."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_conj_unitary",
+      "note": "Auxiliary Petz-Rényi trace functional lemma (petzTraceFunctional_conj_unitary)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_ofClassical_self",
+      "note": "Auxiliary Petz-Rényi trace functional lemma (petzTraceFunctional_ofClassical_self)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.petzTraceFunctional_prod",
+      "note": "Auxiliary Petz-Rényi trace functional lemma (petzTraceFunctional_prod)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_isHermitian",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (contAvgMat_isHermitian)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_posSemidef",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (contAvgMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.contAvgMat_trace",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (contAvgMat_trace)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.ker_contAvgState_le",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (ker_contAvgState_le)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor_conj",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (sincFactor_conj)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sincFactor_zero",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (sincFactor_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.TimeEnergyEUR19.timeEvolved_expand",
+      "note": "Auxiliary continuous-time averaging / sinc-factor lemma (timeEvolved_expand)."
+    }
+  ],
+  "title": "Entropic Energy-Time Uncertainty Relation",
+  "venue": "Physical Review Letters 122, 100401 (2019)",
+  "year": "2019"
 }
