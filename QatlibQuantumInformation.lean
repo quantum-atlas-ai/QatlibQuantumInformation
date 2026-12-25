@@ -4,6 +4,7 @@ public import QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVari
 public import QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits
 public import QatlibQuantumInformation.Concepts.POVM.JointMeasurability
 public import QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy
+public import QatlibQuantumInformation.Concepts.SpinAlgebra.SpinJ
 public import QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR
 public import QatlibQuantumInformation.Papers.AllButOneEUR11.AllButOneEUR
 public import QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR
@@ -44,6 +45,7 @@ public import QatlibQuantumInformation.Papers.DiscordRobust09.DephasingDiscordAn
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
+public import QatlibQuantumInformation.Papers.DissTimeUR06.FiniteTimeIntegral
 public import QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR
 public import QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR
 public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
@@ -163,6 +165,7 @@ public import QatlibQuantumInformation.Papers.StateIndepUR18.StateIndependentUR
 public import QatlibQuantumInformation.Papers.StatePolyUR24.StatePolynomialUR
 public import QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR
 public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
+public import QatlibQuantumInformation.Papers.SumURMUS26.AngularMomentumMUS
 public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
 public import QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples
