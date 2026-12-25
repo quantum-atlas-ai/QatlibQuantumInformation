@@ -1,335 +1,44 @@
 {
-  "id": "CuriositiesUR20",
-  "cite_key": "CuriositiesUR20",
-  "title": "Uncertainty relations: curiosities and inconsistencies",
+  "arxiv_id": "2010.08339",
   "authors": [
     "Krzysztof Urbanowski"
   ],
-  "year": "2020",
-  "arxiv_id": "2010.08339",
-  "doi": "10.3390/sym12101640",
-  "venue": "Symmetry 12(10), 1640 (2020)",
-  "summary": "Investigates mathematical curiosities and inconsistencies in standard uncertainty relations across finite-dimensional spin/SU(3) systems, a quantum particle in a box, and PT-symmetric quantum mechanics. Reuses Concepts.ObservableVariance.PureStateVariance to prove unconditionally the Pauli and Gell-Mann Robertson relations and exact vanishing-commutator loci (Eqs. 9-18) with non-eigenstate witnesses and the Pauli variance-sum lower bound, self-adjoint momentum extension domain escape and pi phase-shift for the standard and symmetric box (Eqs. 23-31), modified position-operator boundary terms (Eqs. 37-39), and an explicit 2x2 PT-symmetric counterexample showing that CPT observables depend on the Hamiltonian. Also formally documents two source errata: the omitted a = 0 or c = 0 boundary in Eq. (18) (e001) and the misprinted RHS of Eq. (40) (e002).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2010.08339v1",
-    "version": "v1",
-    "sha256": "0ca2765aefef78097a552f083b5f272b543bf196b842d71fd0bfa9b43a09d99d"
-  },
+  "cite_key": "CuriositiesUR20",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. 2, Eqs. (7)-(18), pp. 3-5",
-      "statement": "For non-commuting Pauli matrices (sigma_x, sigma_y) on C^2 and Gell-Mann matrices (lambda_3, lambda_4) on C^3, the Robertson lower bound (1/2)|<[A, B]>| vanishes on explicit non-eigenstate manifolds (|a| = |b| for Pauli Eq. 11; real/imaginary/zero boundary for Gell-Mann Eq. 18), yielding trivial 0 <= Delta A * Delta B while the variance sum Delta^2(sigma_x) + Delta^2(sigma_y) remains bounded below by 1.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For non-commuting Pauli matrices (sigma_x, sigma_y) on C^2 and Gell-Mann matrices (lambda_3, lambda_4) on C^3, the Robertson lower bound (1/2)|<[A, B]>| vanishes on explicit non-eigenstate manifolds (|a| = |b| for Pauli Eq. 11; real/imaginary/zero boundary for Gell-Mann Eq. 18), yielding trivial 0 <= Delta A * Delta B while the variance sum Delta^2(sigma_x) + Delta^2(sigma_y) remains bounded below by 1."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. 3, Eqs. (23)-(31), pp. 5-8",
-      "statement": "For a quantum particle in a 1D box, multiplying a momentum eigenfunction in a self-adjoint extension domain D(p_alpha) by the standard position operator x on [0, l] escapes all quasi-periodic domains D(p_beta), whereas on the symmetric box [-l/2, l/2] it shifts the boundary phase by pi (from alpha to alpha + pi mod 2 pi), so [x, p] is ill-defined on D(p_alpha).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For a quantum particle in a 1D box, multiplying a momentum eigenfunction in a self-adjoint extension domain D(p_alpha) by the standard position operator x on [0, l] escapes all quasi-periodic domains D(p_beta), whereas on the symmetric box [-l/2, l/2] it shifts the boundary phase by pi (from alpha to alpha + pi mod 2 pi), so [x, p] is ill-defined on D(p_alpha)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Sec. 3, Eqs. (37)-(39), pp. 8-9",
-      "statement": "With a modified periodic/modified position operator on [-l/2, l/2] that preserves the momentum domain, the commutator expectation acquires a boundary correction term proportional to 1 - l |phi(l/2)|^2, which can vanish and produce a trivial zero uncertainty lower bound when |phi(l/2)|^2 = 1/l.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "With a modified periodic/modified position operator on [-l/2, l/2] that preserves the momentum domain, the commutator expectation acquires a boundary correction term proportional to 1 - l |phi(l/2)|^2, which can vanish and produce a trivial zero uncertainty lower bound when |phi(l/2)|^2 = 1/l."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
       "locator": "Sec. 4, Eqs. (41)-(58), pp. 9-13",
-      "statement": "In PT-symmetric quantum mechanics with Hamiltonian-dependent CPT inner product, an operator that is a valid CPT-observable (real expectation values for all states) with respect to one PT-symmetric Hamiltonian H_1 fails to be a CPT-observable with respect to another PT-symmetric Hamiltonian H_2, undermining universal Hamiltonian-independent uncertainty relations.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "In PT-symmetric quantum mechanics with Hamiltonian-dependent CPT inner product, an operator that is a valid CPT-observable (real expectation values for all states) with respect to one PT-symmetric Hamiltonian H_1 fails to be a CPT-observable with respect to another PT-symmetric Hamiltonian H_2, undermining universal Hamiltonian-independent uncertainty relations."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_comm_xy",
-      "claims": [
-        "c001"
-      ],
-      "note": "Exact commutator [sigma_x, sigma_y] = 2i sigma_z."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_robertson_and_vanishing",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves Pauli Robertson bound and exact vanishing characterization |a|^2 = |b|^2 (Eqs. 9-11)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_nontrivial_vanishing_witness",
-      "claims": [
-        "c001"
-      ],
-      "note": "Explicit non-eigenstate witness where <[sigma_x, sigma_y]> = 0 while both variances are positive."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_sum_variance_lower_bound",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves nontrivial sum variance lower bound Delta^2(sigma_x) + Delta^2(sigma_y) >= 1."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_comm_34",
-      "claims": [
-        "c001"
-      ],
-      "note": "Exact Gell-Mann commutator [lambda_3, lambda_4] = i lambda_5."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_robertson_and_vanishing",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves Gell-Mann Robertson bound and exact vanishing locus (documenting omitted a = 0 or c = 0 boundary in Eq. 18, e001)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains",
-      "claims": [
-        "c002"
-      ],
-      "note": "Verifies momentum eigenfunctions lie in the standard and symmetric box quasi-periodic domains."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.stdBox_posMul_escapes_domain",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves x * phi escapes every quasi-periodic self-adjoint momentum extension domain on [0, l] (Eqs. 23-29)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_shifts_phase",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves x * phi shifts the symmetric-box boundary phase by pi (Eqs. 30-31)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedBoxCommutatorFactor_characterization",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves boundary factor characterization 1 - l |phi(l/2)|^2 = 0 iff |phi(l/2)|^2 = 1/l (Eqs. 37-39)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metricExpect2_im_eq_zero_of_observable",
-      "claims": [
-        "c004"
-      ],
-      "note": "Proves real expectation values for metric-symmetric PT/CPT observables."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_observable_hamiltonian_dependent",
-      "claims": [
-        "c004"
-      ],
-      "note": "Explicit 2x2 PT-symmetric counterexample showing CPT observability depends on the Hamiltonian."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann3_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Gell-Mann matrix lambda_3 as linear map."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann4_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Gell-Mann matrix lambda_4 as linear map."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann5_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Gell-Mann matrix lambda_5 as linear map."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_apply",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Matrix-to-CLM application lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_comp",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Matrix-to-CLM composition lemma."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_isSymmetric_of_isHermitian",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Hermitian matrix induces symmetric operator on EuclideanSpace."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliX_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Pauli sigma_x."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliY_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Pauli sigma_y."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliZ_isSymmetric",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry of Pauli sigma_z."
-    }
-  ],
-  "supplemental_results": [
-    {
-      "id": "s001",
-      "statement": "Bridge lemmas converting finite Hermitian matrices (Pauli and Gell-Mann) to symmetric operators for Concepts.ObservableVariance.PureStateVariance.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "errata": [
-    {
-      "id": "e001",
-      "claims": [
-        "c001"
-      ],
-      "classification": "boundary",
-      "summary": "Eq. (18) characterizes <lambda_5> = 0 for a normalized C^3 state (a, b, c) by requiring the phase difference theta_a - theta_c in {0, pi} (i.e., Im(conj(a) * c) = 0 with nonzero a, c), omitting the boundary cases a = 0 or c = 0 where <lambda_5> = 0 holds identically regardless of phase.",
-      "source": {
-        "locator": "Sec. 2, Eq. (18), p. 5 of arXiv:2010.08339v1",
-        "evidence_urls": [
-          "https://arxiv.org/abs/2010.08339v1"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Exact algebraic characterization Im(conj(a) * c) = 0 proved in gellMann_robertson_and_vanishing, which explicitly includes a = 0 or c = 0."
-      },
-      "repair": {
-        "status": "unrepaired"
-      }
-    },
-    {
-      "id": "e002",
-      "claims": [
-        "c003"
-      ],
-      "classification": "typo",
-      "summary": "Eq. (40) prints the modified-box uncertainty bound with |phi(-l/2)|^2 duplicated and omits the factor 1/2 from the Robertson lower bound (1/2)|<[x, p]>| = (hbar/2)|1 - l |phi(l/2)|^2|.",
-      "source": {
-        "locator": "Sec. 3, Eq. (40), p. 9 of arXiv:2010.08339v1",
-        "evidence_urls": [
-          "https://arxiv.org/abs/2010.08339v1"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Direct inspection of Eqs. (38)-(40) in arXiv:2010.08339v1 and the exact commutator factor 1 - l |phi(l/2)|^2 formalized in modifiedBoxCommutatorFactor_characterization."
-      },
-      "repair": {
-        "status": "unrepaired"
-      }
-    }
-  ],
-  "relations": [
-    {
-      "target": "ObsVariance",
-      "kind": "related",
-      "locator": "Sec. 2",
-      "note": "Reuses pure-state Robertson uncertainty relation from Concepts.ObservableVariance.PureStateVariance."
-    },
-    {
-      "target": "StrongerUR25",
-      "kind": "related",
-      "locator": "Sec. 2",
-      "note": "Same author's earlier analysis of vanishing Robertson commutator bounds."
-    }
-  ],
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
-    "note": "Formally proves the Pauli and Gell-Mann vanishing-bound analyses and variance-sum lower bound (Sec. 2), particle-in-a-box domain escape and pi phase-shift (Sec. 3), modified position-operator boundary factor (Sec. 3), and 2x2 PT-symmetric Hamiltonian-dependence counterexample (Sec. 4), documenting errata e001 and e002. Full unbounded L^2 Sobolev-space integration-by-parts for the box operator is represented via boundary-condition domain predicates."
-  },
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Pauli and Gell-Mann trivial Robertson lower-bound loci (Sec. 2), particle-in-a-box momentum extension domain escape and modified position-operator boundary terms (Sec. 3), and Hamiltonian-dependence of PT-symmetric CPT observables (Sec. 4).",
-      "boundary": "Sec. 2 finite-dimensional Pauli/Gell-Mann theorems and Sec. 4 2x2 PT-symmetric counterexample are proved completely; Sec. 3 proves exact boundary-condition escape, pi phase shift, and boundary-term vanishing algebraically without constructing the full unbounded L^2 Sobolev operator domain.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains",
-          "coverage": "full",
-          "note": "Eigenfunctions satisfy quasi-periodic boundary domains."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_comm_34",
-          "coverage": "full",
-          "note": "Exact Gell-Mann commutator."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_robertson_and_vanishing",
-          "coverage": "full",
-          "note": "Full Gell-Mann Robertson and vanishing-locus theorem (including boundary e001)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metricExpect2_im_eq_zero_of_observable",
-          "coverage": "full",
-          "note": "Reality of CPT expectation values."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedBoxCommutatorFactor_characterization",
-          "coverage": "partial_support",
-          "note": "Proves exact vanishing condition of boundary correction factor 1 - l |phi(l/2)|^2 without L^2 integration by parts."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_comm_xy",
-          "coverage": "full",
-          "note": "Exact Pauli commutator."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_nontrivial_vanishing_witness",
-          "coverage": "full",
-          "note": "Explicit non-eigenstate witness."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_robertson_and_vanishing",
-          "coverage": "full",
-          "note": "Full Pauli Robertson and vanishing-locus theorem."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_sum_variance_lower_bound",
-          "coverage": "full",
-          "note": "Nontrivial Pauli variance sum lower bound."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_observable_hamiltonian_dependent",
-          "coverage": "full",
-          "note": "Explicit 2x2 Hamiltonian-dependence counterexample."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.stdBox_posMul_escapes_domain",
-          "coverage": "full",
-          "note": "Exact domain escape on [0, l]."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_shifts_phase",
-          "coverage": "full",
-          "note": "Exact pi phase shift on [-l/2, l/2]."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "The paper analyzes finite-dimensional matrices, a bounded-interval box, and 2x2 PT-symmetric models without asymptotic scaling claims."
@@ -338,9 +47,525 @@
       "rank": "not_applicable",
       "reason": "The paper does not contain quantum circuits."
     },
+    "math": {
+      "boundary": "All mathematical results of arXiv:2010.08339v1 — Pauli/Gell-Mann vanishing loci, rigorous intervalIntegral L^2/C^1 box momentum domains, symmetry, eigenfunctions, exact Delta x = l/(2 sqrt(3)), domain escape, modified/periodic position commutators and Robertson bounds, general n x n CPT-metric Robertson inequality, and 2x2 Bender PT-symmetric C-operator non-universality — are proved unconditionally from first principles, certifying four confirmed source errata (e001-e004).",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.bender_pt_spectral_and_C_construction",
+          "note": "Full 2x2 unbroken Bender PT-symmetric Hamiltonian spectrum, C operator (Eq. 47), and positive-definite CPT metric."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains",
+          "note": "Eigenfunctions satisfy quasi-periodic boundary domains."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_position_uncertainty_and_domain_escape",
+          "note": "Exact Delta x = l/(2 sqrt(3)), Delta x Delta p = 0, strict escape on [0, l], and pi phase shift on [-l/2, l/2]."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_spectral_properties",
+          "note": "C^1 domain membership, eigenvalue equation, orthonormality, and Delta p = 0 for u_n^theta."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentum_ibp_boundary_identity",
+          "note": "L^2/C^1 integration-by-parts boundary identity on [a, b]."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentum_symmetric_on_domains",
+          "note": "Genuine boxInner symmetry of P_x on D(P_x^theta), D(Pi_x^theta), and Dirichlet domains."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.cpt_observable_iff_metricObservable",
+          "note": "General n x n equivalence between CPT A CPT = A^T and eta-Hermiticity with real expectations."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_comm_34",
+          "note": "Exact Gell-Mann commutator."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_robertson_and_vanishing",
+          "note": "Full Gell-Mann Robertson and vanishing-locus theorem (including boundary e001)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metricExpect2_im_eq_zero_of_observable",
+          "note": "Reality of CPT expectation values."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metric_robertson_uncertainty",
+          "note": "General n x n positive-definite CPT/metric Robertson uncertainty relation."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedBoxCommutatorFactor_characterization",
+          "note": "Proves exact vanishing condition of boundary correction factor 1 - l |phi(l/2)|^2 without L^2 integration by parts."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedPosOp_commutator_and_uncertainty",
+          "note": "Modified position operator X_M (Eq. 33) exact L^2 commutator and corrected Robertson bound (certifying e002)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_comm_xy",
+          "note": "Exact Pauli commutator."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_nontrivial_vanishing_witness",
+          "note": "Explicit non-eigenstate witness."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_robertson_and_vanishing",
+          "note": "Full Pauli Robertson and vanishing-locus theorem."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_sum_variance_lower_bound",
+          "note": "Nontrivial Pauli variance sum lower bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.periodicPosOp_preserves_domain_commutator_and_uncertainty",
+          "note": "Periodic C^1 position operator domain preservation, exact commutator -i hbar <psi, f' psi>, and Robertson bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_functional_algebra_and_negative_norm",
+          "note": "Functional P, T algebra (Eqs. 42-44), negative PT-norm, and PT-invariance of D(Pi_x^theta)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_observable_hamiltonian_dependent",
+          "note": "Explicit 2x2 Hamiltonian-dependence counterexample."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_uncertainty_nonuniversality",
+          "note": "Hamiltonian-dependent non-universality of CPT observables and Robertson bounds for distinct Bender Hamiltonians."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.stdBox_posMul_escapes_domain",
+          "note": "Exact domain escape on [0, l]."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_commutator_boundary_and_nonsymmetry",
+          "note": "Exact distributional/weak commutator boundary terms (Eqs. 36-37) and non-symmetry discrepancy on [-l/2, l/2]."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_shifts_phase",
+          "note": "Exact pi phase shift on [-l/2, l/2]."
+        }
+      ],
+      "rank": "A",
+      "target": "Pauli and Gell-Mann trivial Robertson lower-bound loci, rigorous L^2/C^1 1D-box momentum self-adjoint extension domains, integration-by-parts symmetry, domain escape and pi phase shift, modified/periodic position-operator commutators and uncertainty relations, and general n x n / 2x2 Bender PT-symmetric CPT inner-product non-universality."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
     }
-  }
+  },
+  "coverage_review": {
+    "library_commit": "583bab9055cf9e51f7750a25cbe8ba17ec80bea4",
+    "status": "reviewed"
+  },
+  "doi": "10.3390/sym12101640",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Exact algebraic characterization Im(conj(a) * c) = 0 proved in gellMann_robertson_and_vanishing, which explicitly includes a = 0 or c = 0.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "boundary",
+      "id": "e001",
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2010.08339v1"
+        ],
+        "locator": "Sec. 2, Eq. (18), p. 5 of arXiv:2010.08339v1"
+      },
+      "summary": "Eq. (18) characterizes <lambda_5> = 0 for a normalized C^3 state (a, b, c) by requiring the phase difference theta_a - theta_c in {0, pi} (i.e., Im(conj(a) * c) = 0 with nonzero a, c), omitting the boundary cases a = 0 or c = 0 where <lambda_5> = 0 holds identically regardless of phase."
+    },
+    {
+      "assessment": {
+        "basis": "Direct inspection of Eqs. (38)-(40) in arXiv:2010.08339v1 and the exact commutator factor 1 - l |phi(l/2)|^2 formalized in modifiedBoxCommutatorFactor_characterization.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2010.08339v1"
+        ],
+        "locator": "Sec. 3, Eq. (40), p. 9 of arXiv:2010.08339v1"
+      },
+      "summary": "Eq. (40) prints the modified-box uncertainty bound with |phi(-l/2)|^2 duplicated and omits the factor 1/2 from the Robertson lower bound (1/2)|<[x, p]>| = (hbar/2)|1 - l |phi(l/2)|^2|."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked witness eq39_asymmetric_boundary_counterexample constructs an explicit normalized C^1 quadratic polynomial on [-l/2, l/2] for every l > 0 with |psi(-l/2)| != |psi(l/2)| and modifiedBoxCommutatorFactor l psi = 0.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "boundary",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/CuriositiesUR20/BoxSobolevAndPTClosure.lean",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.eq39_asymmetric_boundary_counterexample"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2010.08339v1"
+        ],
+        "locator": "Sec. 4.2, Eq. (39), p. 13 of arXiv:2010.08339v1"
+      },
+      "summary": "Eq. (39) (p. 13) asserts that |phi(-l/2)| != |phi(+l/2)| suffices for a nonzero modified-box commutator RHS in Eq. (37); for general normalized C^1 states outside D(Pi_x^theta), vanishing requires only |phi(-l/2)|^2 + |phi(l/2)|^2 = 2/l. On D(Pi_x^theta), where |phi(-l/2)| = |phi(l/2)|, Eq. (37) reduces to 1 - l |phi(l/2)|^2 as stated in c003."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked witness pt_symmetric_broken_phase_nonreal_eigenvalue exhibits H = [[2i, 1], [1, -2i]] obeying H^{PT} = H with nonzero eigenvector and non-real eigenvalue i sqrt(3).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "id": "e004",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/CuriositiesUR20/BoxSobolevAndPTClosure.lean",
+          "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_broken_phase_nonreal_eigenvalue"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2010.08339v1"
+        ],
+        "locator": "Sec. 5, p. 15 (after Eq. 46) of arXiv:2010.08339v1"
+      },
+      "summary": "Sec. 5 (p. 15, after Eq. 46) states unconditionally 'If H^{PT} = H then the eigenvalues E_n are real', omitting the unbroken-PT-symmetry hypothesis (that eigenstates of H are simultaneously eigenstates of PT)."
+    }
+  ],
+  "id": "CuriositiesUR20",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Sec. 2",
+      "note": "Reuses pure-state Robertson uncertainty relation from Concepts.ObservableVariance.PureStateVariance.",
+      "target": "ObsVariance"
+    },
+    {
+      "kind": "related",
+      "locator": "Sec. 2",
+      "note": "Same author's earlier analysis of vanishing Robertson commutator bounds.",
+      "target": "StrongerUR25"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "0ca2765aefef78097a552f083b5f272b543bf196b842d71fd0bfa9b43a09d99d",
+    "url": "https://arxiv.org/abs/2010.08339v1",
+    "version": "v1"
+  },
+  "summary": "Formalizes all mathematical results of arXiv:2010.08339v1 across finite-dimensional spin systems, L^2/C^1 1D-box Sobolev momentum domains, and PT-symmetric quantum mechanics: Pauli and Gell-Mann trivial Robertson lower-bound loci and variance-sum bounds (Sec. 2/3), rigorous intervalIntegral L^2 integration-by-parts symmetry of momentum extensions D(P_x^theta) and D(Pi_x^theta), orthonormal eigenfunctions, exact Delta x = l/(2 sqrt(3)), strict domain escape and pi phase shift, modified and periodic position-operator commutators with boundary terms and corrected Robertson uncertainty bounds (Sec. 3/4), functional P/T algebra, general n x n CPT-metric observable characterization and metric Robertson relation, and full 2x2 Bender PT-symmetric C-operator construction proving Hamiltonian-dependent non-universality (Sec. 4/5). Certifies four confirmed source errata (e001-e004).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Bridge lemmas converting finite Hermitian matrices (Pauli and Gell-Mann) to symmetric operators for Concepts.ObservableVariance.PureStateVariance."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint Lean witness certifying erratum e003: an explicit normalized C^1 quadratic state on [-l/2, l/2] (for every l > 0) with |psi(-l/2)| != |psi(l/2)| yet modifiedBoxCommutatorFactor = 0, refuting the second disjunct of Eq. (39)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Disjoint Lean witness certifying erratum e004: the 2x2 PT-symmetric matrix H = [[2i, 1], [1, -2i]] has non-real eigenvalue i sqrt(3), refuting the unqualified claim after Eq. (46) that H^{PT} = H alone guarantees real eigenvalues."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_comm_xy",
+      "note": "Exact commutator [sigma_x, sigma_y] = 2i sigma_z."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_robertson_and_vanishing",
+      "note": "Proves Pauli Robertson bound and exact vanishing characterization |a|^2 = |b|^2 (Eqs. 9-11)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_nontrivial_vanishing_witness",
+      "note": "Explicit non-eigenstate witness where <[sigma_x, sigma_y]> = 0 while both variances are positive."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_sum_variance_lower_bound",
+      "note": "Proves nontrivial sum variance lower bound Delta^2(sigma_x) + Delta^2(sigma_y) >= 1."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_comm_34",
+      "note": "Exact Gell-Mann commutator [lambda_3, lambda_4] = i lambda_5."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_robertson_and_vanishing",
+      "note": "Proves Gell-Mann Robertson bound and exact vanishing locus (documenting omitted a = 0 or c = 0 boundary in Eq. 18, e001)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains",
+      "note": "Verifies momentum eigenfunctions lie in the standard and symmetric box quasi-periodic domains."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.stdBox_posMul_escapes_domain",
+      "note": "Proves x * phi escapes every quasi-periodic self-adjoint momentum extension domain on [0, l] (Eqs. 23-29)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_shifts_phase",
+      "note": "Proves x * phi shifts the symmetric-box boundary phase by pi (Eqs. 30-31)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedBoxCommutatorFactor_characterization",
+      "note": "Proves boundary factor characterization 1 - l |phi(l/2)|^2 = 0 iff |phi(l/2)|^2 = 1/l (Eqs. 37-39)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metricExpect2_im_eq_zero_of_observable",
+      "note": "Proves real expectation values for metric-symmetric PT/CPT observables."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_observable_hamiltonian_dependent",
+      "note": "Explicit 2x2 PT-symmetric counterexample showing CPT observability depends on the Hamiltonian."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann3_isSymmetric",
+      "note": "Symmetry of Gell-Mann matrix lambda_3 as linear map.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann4_isSymmetric",
+      "note": "Symmetry of Gell-Mann matrix lambda_4 as linear map.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann5_isSymmetric",
+      "note": "Symmetry of Gell-Mann matrix lambda_5 as linear map.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_apply",
+      "note": "Matrix-to-CLM application lemma.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_comp",
+      "note": "Matrix-to-CLM composition lemma.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.matCLM_isSymmetric_of_isHermitian",
+      "note": "Hermitian matrix induces symmetric operator on EuclideanSpace.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliX_isSymmetric",
+      "note": "Symmetry of Pauli sigma_x.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliY_isSymmetric",
+      "note": "Symmetry of Pauli sigma_y.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pauliZ_isSymmetric",
+      "note": "Symmetry of Pauli sigma_z.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentum_ibp_boundary_identity",
+      "note": "L^2/C^1 integration-by-parts boundary identity on [a, b] via intervalIntegral."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentum_symmetric_on_domains",
+      "note": "Genuine boxInner symmetry of P_x on D(P_x^theta), D(Pi_x^theta), and Dirichlet domains."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_spectral_properties",
+      "note": "C^1 domain membership, eigenvalue equation, orthonormality, and Delta p = 0 for u_n^theta."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_position_uncertainty_and_domain_escape",
+      "note": "Exact Delta x = l/(2 sqrt(3)), Delta x Delta p = 0, strict domain escape on [0, l], and pi phase shift characterization on [-l/2, l/2]."
+    },
+    {
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_commutator_boundary_and_nonsymmetry",
+      "note": "Exact distributional/weak commutator boundary terms (Eqs. 36-37) and non-symmetry discrepancy on [-l/2, l/2]."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedPosOp_commutator_and_uncertainty",
+      "note": "Modified position operator X_M (Eq. 33) exact L^2 commutator and corrected Robertson bound (certifying e002)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.periodicPosOp_preserves_domain_commutator_and_uncertainty",
+      "note": "Periodic C^1 position operator domain preservation, exact commutator -i hbar <psi, f' psi>, Robertson bound, and consistency on u_n^theta."
+    },
+    {
+      "claims": [
+        "c004",
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_functional_algebra_and_negative_norm",
+      "note": "Functional P, T algebra (Eqs. 42-44), negative PT-norm, and PT-invariance of D(Pi_x^theta)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.cpt_observable_iff_metricObservable",
+      "note": "General n x n equivalence between CPT A CPT = A^T and eta-Hermiticity A^dagger eta = eta A with real expectations."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.metric_robertson_uncertainty",
+      "note": "General n x n positive-definite CPT/metric Robertson uncertainty relation."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.bender_pt_spectral_and_C_construction",
+      "note": "Full 2x2 unbroken Bender PT-symmetric Hamiltonian spectrum, outer-product C operator (Eq. 47), and positive-definite CPT metric."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_uncertainty_nonuniversality",
+      "note": "Hamiltonian-dependent non-universality of CPT observables and Robertson bounds for distinct Bender Hamiltonians H_1, H_2."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.eq39_asymmetric_boundary_counterexample",
+      "note": "Disjoint witness refuting the asymmetric-boundary second disjunct of Eq. (39) (erratum e003).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_broken_phase_nonreal_eigenvalue",
+      "note": "Disjoint witness certifying missing unbroken-PT hypothesis after Eq. (46) (erratum e004).",
+      "supplemental": "s003"
+    }
+  ],
+  "title": "Uncertainty relations: curiosities and inconsistencies",
+  "venue": "Symmetry 12(10), 1640 (2020)",
+  "year": "2020"
 }

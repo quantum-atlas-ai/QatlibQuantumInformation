@@ -1,0 +1,252 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All operator-level and finite-subspace theorems across Eqs. (4)-(19) of arXiv:0704.1939v2 — including the infinite-dimensional two-mode bosonic Fock space Fock2, exact CCR, Schwinger algebras, mode-B PT moment identities (Eqs. 8, 11) discharging SatisfiesPTIdentities, Peres PPT positivity, unconditional separability criteria Eqs. (9), (12), (14), and two-photon entanglement certification — are proved unconditionally from first principles (certifying boundary erratum e001).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq12_srr_separability": {
+              "coverage": "full",
+              "note": "Derivation of stricter SRR separability condition Eq. (12) from Eq. (10) and PT identities."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq12_strictly_stronger_than_eq9": {
+              "coverage": "full",
+              "note": "Eq. (12) implies Eq. (9) and strictly strengthens it when Cov != 0."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq9_hur_separability": {
+              "coverage": "full",
+              "note": "Derivation of HUR separability condition Eq. (9) from Eq. (7) and PT identities."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.covMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (covMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.covMat_trace": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (covMat_trace)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq14_covMat_equiv": {
+              "coverage": "full",
+              "note": "Algebraic equivalence between Eq. (12) and covariance-matrix form Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq14_phase_shift_invariant": {
+              "coverage": "full",
+              "note": "Invariance of Eq. (14) under all local phase shifts R(phi) (Eq. 15)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq18_rotated_offdiag": {
+              "coverage": "full",
+              "note": "Off-diagonal covariance transformation under local phase shift (Eq. 18)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq19_diagonalizing_phase": {
+              "coverage": "full",
+              "note": "Existence of a local phase shift zeroing the off-diagonal covariance (Eq. 19)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq19_eq12_equiv_rotated_eq9": {
+              "coverage": "full",
+              "note": "Operational equivalence of Eq. (12) with Eq. (9) over all local phase shifts."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotMat_mul_transpose": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotMat_mul_transpose)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_eq_covMat_rotatedMoments": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_eq_covMat_rotatedMoments)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_trace": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_trace)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq16_Nminus_pi_div_two": {
+              "coverage": "full",
+              "note": "Linear-optical 50:50 beam-splitter measurement identities (Eqs. 16-17) (eq16_Nminus_pi_div_two)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq16_Nminus_zero": {
+              "coverage": "full",
+              "note": "Linear-optical 50:50 beam-splitter measurement identities (Eqs. 16-17) (eq16_Nminus_zero)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq17_anticomm_from_beam_splitter": {
+              "coverage": "full",
+              "note": "Anticommutator J_x J_y + J_y J_x from N_{-,+-pi/4}^2 (Eq. 17)."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.Jx2_mulVec_psi2": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (Jx2_mulVec_psi2)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.Jy2_mulVec_psi2": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (Jy2_mulVec_psi2)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_comm_Jx_Jy": {
+              "coverage": "full",
+              "note": "Verification of [J_x, J_y] = i J_z on the two-photon Fock subspace."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_moments_exact": {
+              "coverage": "full",
+              "note": "Exact expectation values, variances, covariance, and <N_+> of |Psi(theta)>."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_norm": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (psi2_norm)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_satisfies_eq9": {
+              "coverage": "full",
+              "note": "|Psi(theta)> saturates Eq. (9) for every theta."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.twoPhotonFockState_not_separable": {
+              "coverage": "full",
+              "note": "Infinite-dimensional entanglement certification of cos(theta)|2,0> + i sin(theta)|0,2> iff sin(2*theta) != 0."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.bosonic_ccr": {
+              "coverage": "full",
+              "note": "Exact two-mode bosonic CCR on infinite-dimensional Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.bosonic_satisfiesPTIdentities": {
+              "coverage": "full",
+              "note": "Unconditional first-principles discharge of SatisfiesPTIdentities on Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.bosonic_separable_eq12": {
+              "coverage": "full",
+              "note": "Eq. (12) SRR separability unconditionally for finite-support separable bosonic Fock states."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.bosonic_separable_eq14": {
+              "coverage": "full",
+              "note": "Eq. (14) covariance-matrix separability unconditionally on Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.bosonic_separable_eq9": {
+              "coverage": "full",
+              "note": "Eq. (9) HUR separability unconditionally for finite-support separable bosonic Fock states."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq11_pt_symmetric_covariance": {
+              "coverage": "full",
+              "note": "Eq. (11) exact PT symmetric covariance identity on Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq8_pt_normal_ordered_moment": {
+              "coverage": "full",
+              "note": "Eq. (8) exact normal-ordered PT moment identity on Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.su11_commutation_relations": {
+              "coverage": "full",
+              "note": "Exact su(1,1) Lie algebra for Schwinger K_x, K_y, K_z on Fock2."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.su2_commutation_relations": {
+              "coverage": "full",
+              "note": "Exact su(2) Lie algebra for Schwinger J_x, J_y, J_z on Fock2."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Infinite-dimensional two-mode bosonic Fock space construction, CCR, Schwinger su(2)/su(1,1) generators, exact mode-B partial-transposition moment identities (Eqs. 8, 11), unconditional HUR (Eq. 9) and stricter Schrodinger-Robertson (Eqs. 12, 14) separability conditions, local phase-shift invariance and diagonalization (Eqs. 15, 18-19), 50:50 beam-splitter readout (Eqs. 16-17), and two-photon entanglement certification."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (6)-(12) assert HUR and stricter Schrodinger-Robertson separability conditions from su(1,1)/su(2) PT identities."
+      },
+      "c002": {
+        "math": "Eqs. (14)-(15), (18)-(19) assert covariance-matrix equivalence, phase-shift invariance, and diagonalization."
+      },
+      "c003": {
+        "math": "Eqs. (16)-(17) assert beam-splitter readout of J_x, J_y, and {J_x, J_y}."
+      },
+      "c004": {
+        "math": "Sec. III asserts exact moments of cos(theta)|2,0> + i sin(theta)|0,2> saturating Eq. (9) and violating Eq. (12) when sin(2*theta) != 0."
+      },
+      "c005": {
+        "math": "Eqs. (4)-(5), (8), (11) assert exact operator-level bosonic PT normal-ordered moment and covariance identities on two-mode Fock space."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eqs. (6)-(12) against fixed arXiv:0704.1939v2; proved unconditionally on Fock2."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Eqs. (14)-(15), (18)-(19) against fixed arXiv:0704.1939v2; proved unconditionally."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Eqs. (16)-(17) against fixed arXiv:0704.1939v2; proved unconditionally."
+      },
+      "c004": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified two-photon Fock state against fixed arXiv:0704.1939v2; certified boundary erratum e001 via disjoint witness."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Verified Eqs. (4)-(5), (8), (11) from bosonic CCR on infinite-dimensional Fock2; discharged SatisfiesPTIdentities unconditionally."
+      }
+    },
+    "contributions": {
+      "Sec. II, Eqs. (14)-(15), (18)-(19): covariance-matrix equivalence, local phase-shift invariance, and diagonalization": [
+        "c002"
+      ],
+      "Sec. II, Eqs. (16)-(17): 50:50 linear-optical beam-splitter measurement identities": [
+        "c003"
+      ],
+      "Sec. II, Eqs. (4)-(5), (8), (11): operator-level infinite-dimensional two-mode bosonic Fock space derivation of PT moment identities": [
+        "c005"
+      ],
+      "Sec. II, Eqs. (6)-(12): su(1,1) HUR and Schrodinger-Robertson separability conditions from PT moment identities": [
+        "c001"
+      ],
+      "Sec. III: two-photon Fock-state entanglement violation of Eq. (12) vs saturation of Eq. (9)": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "583bab9055cf9e51f7750a25cbe8ba17ec80bea4",
+  "paper_id": "SRsu2Ent07",
+  "source_sha256": "ebae44d37a6ce1bb34765a18c0bf2154d572d7841d3649909e96e777ec5a0562"
+}

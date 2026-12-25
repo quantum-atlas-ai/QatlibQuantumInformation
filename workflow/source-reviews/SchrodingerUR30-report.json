@@ -1,0 +1,50 @@
+{
+  "paper_id": "SchrodingerUR30",
+  "source_sha256": "711f76084dbccc52437c5964cee51f8f377f195c243aa47ce36fe11f3583afdb",
+  "library_commit": "583bab9055cf9e51f7750a25cbe8ba17ec80bea4",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e002",
+        "e003"
+      ]
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004"
+  ],
+  "passed": true
+}

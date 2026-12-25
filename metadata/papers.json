@@ -229,10 +229,11 @@
     "doi": "10.3390/sym12101640",
     "file": "metadata/papers/CuriositiesUR20.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.CuriositiesUR20.BoxSobolevAndPTClosure",
       "QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities"
     ],
-    "supplemental_results": 1,
-    "theorems": 21,
+    "supplemental_results": 3,
+    "theorems": 35,
     "title": "Uncertainty relations: curiosities and inconsistencies",
     "year": "2020"
   },
@@ -567,10 +568,11 @@
     "doi": "10.1142/s0217751x1450016x",
     "file": "metadata/papers/HeisRevisit14.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.HeisRevisit14.HeisenbergRevisited"
+      "QatlibQuantumInformation.Papers.HeisRevisit14.HeisenbergRevisited",
+      "QatlibQuantumInformation.Papers.HeisRevisit14.UnboundedDomainsAndNeutronSpin"
     ],
-    "supplemental_results": 0,
-    "theorems": 29,
+    "supplemental_results": 1,
+    "theorems": 69,
     "title": "Heisenberg Uncertainty Relation Revisited",
     "year": "2014"
   },
@@ -1307,10 +1309,11 @@
     "doi": "10.1103/physrevresearch.4.013075",
     "file": "metadata/papers/QFIVariance22.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.QFIVariance22.ConvexRoofAndSpinEntanglement",
       "QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 58,
+    "supplemental_results": 2,
+    "theorems": 106,
     "title": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions of density matrices",
     "year": "2022"
   },
@@ -1400,10 +1403,11 @@
     "doi": "10.1103/physreva.76.014305",
     "file": "metadata/papers/SRsu2Ent07.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.SRsu2Ent07.BosonicFockPTIdentities",
       "QatlibQuantumInformation.Papers.SRsu2Ent07.SRsu2Entanglement"
     ],
     "supplemental_results": 0,
-    "theorems": 25,
+    "theorems": 54,
     "title": "Entanglement condition via su(2) and su(1,1) algebra using Schrödinger-Robertson uncertainty relation",
     "year": "2007"
   },
@@ -1421,10 +1425,11 @@
     "claims": 4,
     "file": "metadata/papers/SchrodingerUR30.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.SchrodingerUR30.SchrodingerUR"
+      "QatlibQuantumInformation.Papers.SchrodingerUR30.SchrodingerUR",
+      "QatlibQuantumInformation.Papers.SchrodingerUR30.UnboundedDomainsAndCanonicalQP"
     ],
-    "supplemental_results": 0,
-    "theorems": 36,
+    "supplemental_results": 3,
+    "theorems": 77,
     "title": "About Heisenberg Uncertainty Relation (by E.Schrodinger)",
     "year": "1999"
   },
