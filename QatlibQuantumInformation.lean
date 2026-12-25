@@ -33,6 +33,7 @@ public import QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR
 public import QatlibQuantumInformation.Papers.ChannelCohUR24.ChannelCoherenceUR
 public import QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR
 public import QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR
+public import QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal
 public import QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities
 public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DIIncomp21.DIIncompatibility
@@ -47,6 +48,7 @@ public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturatio
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
 public import QatlibQuantumInformation.Papers.DissTimeUR06.FiniteTimeIntegral
 public import QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR
+public import QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp
 public import QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR
 public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
 public import QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv
@@ -56,6 +58,7 @@ public import QatlibQuantumInformation.Papers.GaussGeomQD11.GGD
 public import QatlibQuantumInformation.Papers.GaussGeomQD11.GQC
 public import QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm
 public import QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR
+public import QatlibQuantumInformation.Papers.GeoOptUR26.CuttingPlaneAlgorithm
 public import QatlibQuantumInformation.Papers.GeoOptUR26.GeometricOptUR
 public import QatlibQuantumInformation.Papers.HeisRevisit14.HeisenbergRevisited
 public import QatlibQuantumInformation.Papers.HermitianMap26.Construction.Basic
@@ -120,6 +123,7 @@ public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.ThreeB
 public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.SeedCover.HorizontalPhases
 public import QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR
 public import QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM
+public import QatlibQuantumInformation.Papers.MetricSkewUR23.Examples
 public import QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewUR
 public import QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLocking
 public import QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord
@@ -183,6 +187,7 @@ public import QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions
 public import QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation
 public import QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics
+public import QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
 public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightQDBound11.BellDiagonalBounds
