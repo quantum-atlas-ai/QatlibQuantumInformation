@@ -1,0 +1,214 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional uncertainty equalities and spectral lower bounds without asymptotic complexity or scaling rates."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper formulates operators, states, and Kraus channels algebraically without gate-level quantum circuit constructions."
+    },
+    "math": {
+      "boundary": "All theorems, propositions, corollaries, and examples across Secs. II-III and Appendices B-D of arXiv:2402.03159v3 are proved unconditionally from first principles (with Theorem 5 excited-eigenvalue bound proved under the sharp 1-dimensional joint-commutant hypothesis and Theorem 2 Eq. 16 proved with the corrected -E^s_{AB} sign). Both confirmed source errata (Appendix D C^4 boundary defect e001 and Theorem 2 Eq. 16 / App. B Eq. B7 sign typo e002) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality": {
+              "coverage": "full",
+              "note": "Theorem 1 mixed-state product uncertainty equality for arbitrary non-Hermitian operators."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality_nontrivial": {
+              "coverage": "full",
+              "note": "Normalized nontrivial form of Theorem 1 product equality."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_sum_uncertainty_equality": {
+              "coverage": "full",
+              "note": "Theorem 1 mixed-state sum uncertainty equality."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_corollary": {
+              "coverage": "restricted",
+              "note": "Corollary 1 commutator lower bound specialized to Wigner-Yanase s = 1/2."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_equality": {
+              "coverage": "restricted",
+              "note": "Theorem 2 product equality specialized to Wigner-Yanase s = 1/2."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wyd_theorem2_corollary1_theorem3_general_s": {
+              "coverage": "full",
+              "note": "General s in (0, 1) WYD Theorem 2 (repaired Eq. 16), Corollary 1 (Eqs. 19-23), and Theorem 3 (Eqs. 27-32) for arbitrary non-Hermitian operators."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.herm_imag_decomp": {
+              "coverage": "full",
+              "note": "Cartesian decomposition A = A_R + i A_I."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian_decomp": {
+              "coverage": "full",
+              "note": "Theorem 3 variance decomposition for non-Hermitian operators."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_hermitian_decomp": {
+              "coverage": "full",
+              "note": "Theorem 3 WY skew-information decomposition (s = 1/2)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wyd_theorem2_corollary1_theorem3_general_s": {
+              "coverage": "full",
+              "note": "General s in (0, 1) WYD Theorem 2 (repaired Eq. 16), Corollary 1 (Eqs. 19-23), and Theorem 3 (Eqs. 27-32) for arbitrary non-Hermitian operators."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_pure_variance_bound": {
+              "coverage": "full",
+              "note": "Corollary 2 pure-state variance-sum specialization."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound": {
+              "coverage": "equivalent",
+              "note": "Theorem 5 first-excited-eigenvalue bound under the sharp repaired 1-dimensional joint-commutant hypothesis (erratum e001)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_ground_bound": {
+              "coverage": "full",
+              "note": "Theorem 5 ground-eigenvalue bound on sum_k I_rho(A_k)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.sum_wySkewInfo_bipartite_eq": {
+              "coverage": "full",
+              "note": "Multi-operator bipartite purification identity for H_M."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_bipartite_hermitian_eq": {
+              "coverage": "full",
+              "note": "Single-operator bipartite purification identity for WY skew information."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wyd_prop1_theorem4_prop2_and_spin_examples": {
+              "coverage": "full",
+              "note": "General s in (0, 1) bipartite identity, Proposition 1 reverse Cauchy-Schwarz, Theorem 4 WYD bound, Proposition 2 shifted-operator bound, and Example 1 Spin-1/2 & Spin-1 exact spectral bounds."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_channel_coherence_bounds": {
+              "coverage": "full",
+              "note": "Theorem 6 state-independent ground- and excited-eigenvalue bounds for quantum-channel coherence."
+            }
+          },
+          "extent": "full"
+        },
+        "c006": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.generalized_skew_info_secIIID_and_qubit_props": {
+              "coverage": "full",
+              "note": "Sec. III.D metric-adjusted generalized skew-information chain (Eqs. 53-61) and complete qubit theory (Eqs. 62-63, Propositions 3-6 Eqs. 64, 67, 74-78)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.qubit_spin_variance_sum_eq": {
+              "coverage": "partial_support",
+              "note": "Eq. (73) qubit Pauli variance-sum identity."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wyd_weak_value_representation_secIIIE": {
+              "coverage": "full",
+              "note": "Sec. III.E weak-value representation of general s in (0, 1) WYD skew information (Eqs. 79-81)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Mixed-state operator uncertainty equalities (Theorem 1), general s in (0, 1) WYD & WY skew-information product equality and commutator bound (Theorem 2, Corollary 1), general-s Hermitian decomposition (Theorem 3), general-s bipartite purification, reverse Cauchy-Schwarz Proposition 1, state-independent WYD/WY skew-information, pure-state variance, shifted-operator Proposition 2, Spin-1/2 & Spin-1 Example 1, and channel-coherence lower bounds (Theorems 4-6, Corollary 2), Sec. III.D metric-adjusted generalized skew-information chain and complete qubit theory (Eqs. 53-78, Propositions 3-6), and Sec. III.E weak-value representation (Eqs. 79-81)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims (Sec. III.E derives an algebraic weak-value representation without quantitative sample-complexity bounds)."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II.A Theorem 1 Eqs. (6)-(9) assert exact mixed-state product and sum uncertainty equalities for arbitrary non-Hermitian operators."
+      },
+      "c002": {
+        "math": "Sec. II.B Theorem 2 & Corollary 1 Eqs. (16)-(23) assert the general s in (0, 1) WYD skew-information product equality and commutator lower bound."
+      },
+      "c003": {
+        "math": "Sec. II.C Theorem 3 Eqs. (27)-(32) assert exact decompositions of operator variance and general-s WYD skew information into Hermitian parts A_R, A_I."
+      },
+      "c004": {
+        "math": "Secs. III.A-B & App. D assert bipartite purification identities, reverse Cauchy-Schwarz Prop. 1, state-independent WYD/WY/pure-variance bounds (Thms. 4-5, Cor. 2, Prop. 2), and Spin-1/2 & Spin-1 Example 1 bounds."
+      },
+      "c005": {
+        "math": "Sec. III.C Theorem 6 asserts state-independent ground- and excited-eigenvalue lower bounds on channel coherence sums."
+      },
+      "c006": {
+        "math": "Secs. III.D-E assert metric-adjusted generalized skew-information ordering and bounds (Eqs. 53-61), complete qubit theory (Eqs. 62-78, Propositions 3-6), and weak-value representation of I_rho^s(A) (Eqs. 79-81)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Theorem 1 Eqs. (6)-(9) against fixed arXiv:2402.03159v3 pp. 2-3; proved unconditionally."
+      },
+      "c002": {
+        "errata": [
+          "e002"
+        ],
+        "test": "Verified Theorem 2 & Corollary 1 Eqs. (16)-(23) and App. B Eq. (B7) against fixed arXiv:2402.03159v3 pp. 3-4, 12; discovered and certified flipped +E^s_{AB} sign typo e002 via disjoint 2x2 witness and proved repaired Theorem 2 and Corollary 1 for all s in (0, 1)."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Theorem 3 Eqs. (27)-(32) against fixed arXiv:2402.03159v3 pp. 4-5; proved for all s in (0, 1)."
+      },
+      "c004": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Propositions 1-2, Theorems 4-5, Corollary 2, Example 1, and App. D against fixed arXiv:2402.03159v3 pp. 5-7, 13-14; proved all general-s bounds and Spin-1/2/Spin-1 spectral gaps while certifying App. D C^4 boundary defect e001 via disjoint witness."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Verified Theorem 6 against fixed arXiv:2402.03159v3 pp. 7-8; proved unconditionally."
+      },
+      "c006": {
+        "errata": [],
+        "test": "Verified Secs. III.D-E Eqs. (53)-(81) and Propositions 3-6 against fixed arXiv:2402.03159v3 pp. 8-12; proved generalized metric-adjusted skew-information chain, complete qubit theory, and weak-value representation unconditionally."
+      }
+    },
+    "contributions": {
+      "Sec. II.A, Theorem 1, Eqs. (6)-(9): state-dependent mixed-state product and sum uncertainty equalities for arbitrary non-Hermitian operators": [
+        "c001"
+      ],
+      "Sec. II.B & App. B, Theorem 2 & Corollary 1, Eqs. (16)-(23): general s in (0, 1) WYD skew-information product uncertainty equality and commutator lower bound": [
+        "c002"
+      ],
+      "Sec. II.C, Theorem 3, Eqs. (27)-(32): Hermitian/anti-Hermitian decompositions of variance and general-s WYD skew information": [
+        "c003"
+      ],
+      "Sec. III.A-B & App. D, Propositions 1-2, Theorems 4-5, Corollary 2, Example 1: general-s bipartite purification, reverse Cauchy-Schwarz, state-independent bounds, and Spin-1/2 & Spin-1 evaluations": [
+        "c004"
+      ],
+      "Sec. III.C, Theorem 6: state-independent quantum-channel coherence bounds": [
+        "c005"
+      ],
+      "Secs. III.D-E, Eqs. (53)-(81), Propositions 3-6: metric-adjusted generalized skew-information chain, complete qubit theory, and weak-value representation": [
+        "c006"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "paper_id": "SkewInfoUR24",
+  "source_sha256": "b19a7b0d3a310eea590968a8b344b1cd3f4760ea8e36fc6c85d3e3e14edf19ce"
+}

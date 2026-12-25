@@ -1,0 +1,62 @@
+{
+  "paper_id": "AxisymClone10",
+  "source_sha256": "bc06a5e7c03cb43e34fb0296591850d6979e915d41a0a8b184bbceb6d100804b",
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e002"
+      ]
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e003"
+      ]
+    },
+    "c005": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "circuit": "A"
+      },
+      "errata": [
+        "e004"
+      ]
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004",
+    "c005"
+  ],
+  "passed": true
+}

@@ -1,0 +1,45 @@
+{
+  "paper_id": "FineGrainEUR12",
+  "source_sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3",
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001",
+        "e002"
+      ]
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "resource": "A"
+      },
+      "errata": [
+        "e003"
+      ]
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003"
+  ],
+  "passed": true
+}

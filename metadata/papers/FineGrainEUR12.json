@@ -1,230 +1,39 @@
 {
-  "id": "FineGrainEUR12",
-  "cite_key": "FineGrainEUR12",
-  "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
+  "arxiv_id": "1205.0138",
   "authors": [
     "Tanumoy Pramanik",
     "Prasenjit Chowdhury",
     "Archan S. Majumdar"
   ],
-  "year": "2013",
-  "arxiv_id": "1205.0138",
-  "doi": "10.1103/PhysRevLett.110.020402",
-  "venue": "Physical Review Letters 110, 020402 (2013)",
-  "summary": "Derives a fine-grained entropic uncertainty lower bound in the presence of quantum memory for two-qubit states with maximally mixed marginals (Bell-diagonal states) via bipartite guessing/disagreement probabilities p_d. Reuses Concepts.ShannonEntropy.ConditionalEntropy to prove unconditionally the exact disagreement probability p_d = (1 - sum_i c_i n_i^2)/2, symmetry-aware binary-entropy monotonicity, the globally optimal fine-grained lower bound for Bell-diagonal states (Eqs. 6-10), the Li et al. experimental state analysis, strict dominance of the fine-grained lower bound over the Berta et al. quantum-memory bound across the entire Werner-state family (0 <= p <= 1), and the resulting BB84 QKD key-rate comparison. Also documents two source errata: Eqs. (8)-(10) write inf p_d without accounting for the binary entropy symmetry h(p) = h(1 - p) (e001), and two of the four physicality inequalities on p. 4 have sign typos (e002).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/1205.0138v2",
-    "version": "v2",
-    "sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3"
-  },
+  "cite_key": "FineGrainEUR12",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Eqs. (4)-(10), pp. 2-4",
-      "statement": "For any two-qubit state with maximally mixed marginals rho_{AB} = (1/4)(I otimes I + sum_i c_i sigma_i otimes sigma_i) and a projective qubit observable along unit Bloch direction n, the disagreement probability between Alice and Bob is p_d(n) = (1 - sum_i c_i n_i^2)/2, and minimizing binary entropy h(p_d) over observables yields the fine-grained memory-assisted entropic uncertainty bound.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any two-qubit state with maximally mixed marginals rho_{AB} = (1/4)(I otimes I + sum_i c_i sigma_i otimes sigma_i) and a projective qubit observable along unit Bloch direction n, the disagreement probability between Alice and Bob is p_d(n) = (1 - sum_i c_i n_i^2)/2, and minimizing binary entropy h(p_d) over observables yields the fine-grained memory-assisted entropic uncertainty bound."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Bell-diagonal & Li et al. experimental state, pp. 3-4",
-      "statement": "For Bell-diagonal states (including the Li et al. experimental state with c_1 = 1 - p, c_2 = -(1 - p), c_3 = 1 - 2p), the optimal fine-grained bound is governed by max_i |c_i|, recovering h(0) = 0 for maximally entangled states and accounting for the observed Bell-diagonal entropic uncertainty values.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For Bell-diagonal states (including the Li et al. experimental state with c_1 = 1 - p, c_2 = -(1 - p), c_3 = 1 - 2p), the optimal fine-grained bound is governed by max_i |c_i|, recovering h(0) = 0 for maximally entangled states and accounting for the observed Bell-diagonal entropic uncertainty values."
     },
     {
-      "id": "c003",
-      "locator": "Werner states & QKD key rate, pp. 4-5",
-      "statement": "For two-qubit Werner states (c_1 = c_2 = c_3 = -p), the disagreement probability is isotropic (p_d = (1 + p)/2), the fine-grained lower bound 2 h((1 - p)/2) strictly dominates the Berta et al. lower bound 1 + S(A|B) over the nontrivial Werner regime, and yields a correspondingly improved QKD secret key rate estimate.",
       "aspects": [
         "math",
         "resource"
-      ]
+      ],
+      "id": "c003",
+      "locator": "Werner states & QKD key rate, pp. 4-5",
+      "statement": "For two-qubit Werner states (c_1 = c_2 = c_3 = -p), the disagreement probability is isotropic (p_d = (1 + p)/2), the fine-grained lower bound 2 h((1 - p)/2) strictly dominates the Berta et al. lower bound 1 + S(A|B) over the nontrivial Werner regime, and yields a correspondingly improved QKD secret key rate estimate."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves the disagreement projector identity Pi_d(n) = (I - (n.sigma) otimes (n.sigma))/2."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves exact formula p_d(n) = (1 - sum_i c_i n_i^2)/2 for arbitrary maximally-mixed-marginal two-qubit states."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound",
-      "claims": [
-        "c001",
-        "c002"
-      ],
-      "note": "Proves the symmetry-corrected optimal fine-grained lower bound governed by max_i |c_i| (Eqs. 6-10, documenting e001)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis",
-      "claims": [
-        "c002"
-      ],
-      "note": "Verifies exact fine-grained and conditional entropic bounds for the Li et al. experimental Bell-diagonal state."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves isotropy of p_d = (1 + p)/2 on Werner states."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves fine-grained lower bound dominates Berta et al. across all Werner states p in [0, 1], strictly for 0 < p < 1."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves the improved BB84 QKD key-rate inequality from the fine-grained bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.abs_le_one_of_isPhysicalBellDiag",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Derives |c_i| <= 1 from the corrected Bell-diagonal physicality tetrahedron constraints (e002)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.binaryEntropyBit_antitoneOn_Icc",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Antitonicity of binary entropy h(p) on [1/2, 1]."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.binaryEntropyBit_le_of_abs_ge",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Symmetry-aware comparison h((1 - x)/2) <= h((1 - y)/2) when |x| >= |y|."
-    }
-  ],
-  "supplemental_results": [
-    {
-      "id": "s001",
-      "statement": "Bell-diagonal physicality tetrahedron bounds and symmetry-aware monotonicity lemmas for binary Shannon entropy.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "errata": [
-    {
-      "id": "e001",
-      "claims": [
-        "c001",
-        "c002"
-      ],
-      "classification": "boundary",
-      "summary": "Eqs. (8)-(10) define the fine-grained lower bound via inf_{observable} p_d, overlooking the reflection symmetry h(p) = h(1 - p) of binary Shannon entropy; minimizing h(p_d) corresponds to maximizing |2 p_d - 1| = |sum_i c_i n_i^2| (e.g., for the singlet/Bell state with p_d^{sigma_y} = 1, p_d = 1 is a supremum rather than infimum, yet achieves h(1) = 0).",
-      "source": {
-        "locator": "Eqs. (8)-(10), pp. 2-3 of arXiv:1205.0138v2",
-        "evidence_urls": [
-          "https://arxiv.org/abs/1205.0138v2"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Proved rigorously in binaryEntropyBit_le_of_abs_ge and fineGrained_bellDiag_optimal_lower_bound."
-      },
-      "repair": {
-        "status": "unrepaired"
-      }
-    },
-    {
-      "id": "e002",
-      "claims": [
-        "c002"
-      ],
-      "classification": "typo",
-      "summary": "On p. 4, the printed positivity conditions for Bell-diagonal states rho_{AB} = (1/4)(I otimes I + sum c_i sigma_i otimes sigma_i) contain sign typos in two of the four eigenvalue inequalities; the correct physicality tetrahedron constraints are 1 - c_1 - c_2 - c_3 >= 0, 1 - c_1 + c_2 + c_3 >= 0, 1 + c_1 - c_2 + c_3 >= 0, and 1 + c_1 + c_2 - c_3 >= 0.",
-      "source": {
-        "locator": "p. 4 (Bell-diagonal state physicality inequalities) of arXiv:1205.0138v2",
-        "evidence_urls": [
-          "https://arxiv.org/abs/1205.0138v2"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "The four eigenvalues of (1/4)(I otimes I + sum c_i sigma_i otimes sigma_i) are (1/4)(1 +/- c_1 +/- c_2 +/- c_3) with an even number of minus signs; abs_le_one_of_isPhysicalBellDiag verifies |c_i| <= 1 under the corrected tetrahedron constraints."
-      },
-      "repair": {
-        "status": "unrepaired"
-      }
-    }
-  ],
-  "relations": [
-    {
-      "target": "ShannonEntropy",
-      "kind": "related",
-      "locator": "Eqs. (4)-(10)",
-      "note": "Reuses binaryEntropyBit from Concepts.ShannonEntropy.ConditionalEntropy."
-    }
-  ],
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
-    "note": "Proves all main analytical results for two-qubit states with maximally mixed marginals: exact disagreement probability, symmetry-corrected optimal fine-grained bound for Bell-diagonal states, Li et al. experimental state evaluation, strict dominance over Berta et al. on all Werner states, and QKD key-rate comparison, while documenting errata e001-e002. General non-maximally-mixed-marginal states and full cryptographic security proofs beyond the Devetak-Winter key-rate comparison are not formalized."
-  },
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Fine-grained memory-assisted entropic uncertainty bound for two-qubit maximally-mixed-marginal states (Eqs. 4-10), Li et al. Bell-diagonal analysis, and strict dominance over Berta et al. on Werner states.",
-      "boundary": "All two-qubit Bell-diagonal, Li et al. experimental state, and Werner-state analytical theorems are unconditionally proved (with symmetry-aware correction e001 and physicality tetrahedron e002). General bipartite states beyond maximally mixed marginals and abstract Oppenheim-Wehner game derivations are not formalized.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis",
-          "coverage": "full",
-          "note": "Exact Li et al. experimental state evaluation."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState",
-          "coverage": "full",
-          "note": "Exact disagreement probability for maximally mixed marginals."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub",
-          "coverage": "full",
-          "note": "Exact disagreement projector formula."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound",
-          "coverage": "full",
-          "note": "Exact symmetry-corrected optimal lower bound for Bell-diagonal states (e001)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
-          "coverage": "full",
-          "note": "QKD key-rate comparison inequality."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic",
-          "coverage": "full",
-          "note": "Isotropic Werner disagreement probability."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta",
-          "coverage": "full",
-          "note": "Strict dominance over Berta bound across Werner states."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "The paper evaluates single-copy two-qubit entropic uncertainty bounds without asymptotic scaling derivations."
@@ -233,17 +42,327 @@
       "rank": "not_applicable",
       "reason": "The paper does not contain gate-level quantum circuits."
     },
-    "resource": {
-      "rank": "B",
-      "target": "QKD secret key rate lower-bound comparison between fine-grained and Berta et al. entropic uncertainty bounds.",
-      "boundary": "Proves the exact QKD key-rate comparison inequality on Werner states in qkd_key_rate_fineGrained_vs_berta; full finite-key cryptographic security reductions are outside the paper and formalization.",
+    "math": {
+      "boundary": "All theoretical claims of arXiv:1205.0138v2 — including arbitrary general two-qubit states with non-maximally-mixed marginals (proving local Bloch vector cancellation in p_d(n) = (1 - n^T T n)/2), Oppenheim-Wehner game reduction, symmetry-corrected optimal Bell-diagonal bound, Li et al. and Fig. 1 strict Berta-violation analyses, full Werner-state dominance, and the complete Devetak-Winter to BB84 QKD key-rate chain — are proved unconditionally. Three confirmed source errata (e001-e003) are certified via dedicated disjoint Lean witnesses.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
           "coverage": "full",
-          "note": "Direct comparison of QKD key-rate lower bounds."
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis",
+          "note": "Exact evaluation of the Li et al. experimental Bell-diagonal state."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_general_twoQubit_state",
+          "note": "Exact disagreement probability p_d(n) = (1 - n^T T n)/2 for arbitrary general two-qubit states (a, b, T) and Oppenheim-Wehner game bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState",
+          "note": "Exact disagreement probability for maximally mixed marginals."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub",
+          "note": "Exact disagreement projector identity Pi_d(n) = (I - (n.sigma) otimes (n.sigma))/2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fig1_example_strictly_beats_berta",
+          "note": "Rigorous proof that the Fig. 1 maximally-mixed-marginal example strictly beats Berta et al."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound",
+          "note": "Exact symmetry-corrected optimal fine-grained lower bound governed by max_i |c_i| (Eqs. 6-10, certifying e001)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
+          "note": "Direct BB84 QKD key-rate comparison inequality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_full_chain_and_werner",
+          "note": "Complete Devetak-Winter -> fine-grained EUR -> BB84 QKD key-rate lower-bound chain and Werner-state improvement."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic",
+          "note": "Isotropic Werner disagreement probability p_d = (1 + p)/2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta",
+          "note": "Strict dominance over Berta et al. across nontrivial Werner states 0 < p < 1."
         }
-      ]
+      ],
+      "rank": "A",
+      "target": "Fine-grained memory-assisted entropic uncertainty bound for arbitrary two-qubit states via Oppenheim-Wehner bipartite retrieval games (Eqs. 4-10), Bell-diagonal, Li et al., and Fig. 1 analyses, strict dominance over Berta et al. on all Werner states, and BB84 QKD key-rate comparison."
+    },
+    "resource": {
+      "boundary": "Proves the complete Devetak-Winter secret key-rate lower-bound chain r >= 1 - (H(R|B) + H(S|B)) >= 1 - 2 h((1-p)/2) and its strict improvement over the Berta et al. key-rate bound across Werner states, while certifying the p. 4 missing-parentheses printing typo (e003).",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
+          "note": "Direct BB84 QKD key-rate comparison inequality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_full_chain_and_werner",
+          "note": "Complete Devetak-Winter -> fine-grained EUR -> BB84 QKD key-rate lower-bound chain and Werner-state improvement."
+        }
+      ],
+      "rank": "A",
+      "target": "Devetak-Winter to BB84 QKD secret key-rate lower bound derived from the fine-grained entropic uncertainty relation and its strict improvement over Berta et al. on Werner states."
     }
-  }
+  },
+  "coverage_review": {
+    "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/PhysRevLett.110.020402",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Proved rigorously in binaryEntropyBit_le_of_abs_ge and fineGrained_bellDiag_optimal_lower_bound.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "classification": "boundary",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/FineGrainEUR12/GeneralBipartiteGameAndQKD.lean",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e001_singlet_inf_vs_sup_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1205.0138v2"
+        ],
+        "locator": "Eqs. (8)-(10), pp. 2-3 of arXiv:1205.0138v2"
+      },
+      "summary": "Eqs. (8)-(10) define the fine-grained lower bound via inf_{observable} p_d, overlooking the reflection symmetry h(p) = h(1 - p) of binary Shannon entropy; minimizing h(p_d) corresponds to maximizing |2 p_d - 1| = |sum_i c_i n_i^2| (e.g., for the singlet/Bell state with p_d^{sigma_y} = 1, p_d = 1 is a supremum rather than infimum, yet achieves h(1) = 0)."
+    },
+    {
+      "assessment": {
+        "basis": "The four eigenvalues of (1/4)(I otimes I + sum c_i sigma_i otimes sigma_i) are (1/4)(1 +/- c_1 +/- c_2 +/- c_3) with an even number of minus signs; abs_le_one_of_isPhysicalBellDiag verifies |c_i| <= 1 under the corrected tetrahedron constraints.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/FineGrainEUR12/GeneralBipartiteGameAndQKD.lean",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e002_p4_physicality_sign_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1205.0138v2"
+        ],
+        "locator": "p. 4 (Bell-diagonal state physicality inequalities) of arXiv:1205.0138v2"
+      },
+      "summary": "On p. 4, the printed positivity conditions for Bell-diagonal states rho_{AB} = (1/4)(I otimes I + sum c_i sigma_i otimes sigma_i) contain sign typos in two of the four eigenvalue inequalities; the correct physicality tetrahedron constraints are 1 - c_1 - c_2 - c_3 >= 0, 1 - c_1 + c_2 + c_3 >= 0, 1 + c_1 - c_2 + c_3 >= 0, and 1 + c_1 + c_2 - c_3 >= 0."
+    },
+    {
+      "assessment": {
+        "basis": "Direct inspection of arXiv:1205.0138v2 p. 4 and Lean proof erratum_e003_qkd_parentheses_typo_witness: evaluating literal 1 - h(R) + h(S) at maximal noise h(R) = h(S) = 1 yields 1 > 0, whereas the true Devetak-Winter bound 1 - (h(R) + h(S)) evaluates to -1 <= 0.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/FineGrainEUR12/GeneralBipartiteGameAndQKD.lean",
+          "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e003_qkd_parentheses_typo_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1205.0138v2"
+        ],
+        "locator": "p. 4 (BB84 QKD secret key-rate expression) of arXiv:1205.0138v2"
+      },
+      "summary": "On p. 4, the printed BB84 QKD secret key-rate lower bound writes 1 - h(R) + h(S) instead of 1 - (h(R) + h(S)) = 1 - h(R) - h(S), omitting the parentheses around the sum of binary entropies."
+    }
+  ],
+  "id": "FineGrainEUR12",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Eqs. (4)-(10)",
+      "note": "Reuses binaryEntropyBit from Concepts.ShannonEntropy.ConditionalEntropy.",
+      "target": "ShannonEntropy"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3",
+    "url": "https://arxiv.org/abs/1205.0138v2",
+    "version": "v2"
+  },
+  "summary": "Derives a fine-grained entropic uncertainty lower bound in the presence of quantum memory for arbitrary two-qubit states via bipartite Oppenheim-Wehner guessing/disagreement probabilities p_d. Proves unconditionally that local Bloch vectors cancel for general two-qubit states with arbitrary marginals (p_d(n) = (1 - n^T T n)/2), symmetry-aware binary-entropy monotonicity, the globally optimal fine-grained lower bound for Bell-diagonal states (Eqs. 6-10), both the Li et al. experimental state and Fig. 1 strict Berta-violation analyses, strict dominance over Berta et al. across all two-qubit Werner states (0 <= p <= 1), and the complete Devetak-Winter to BB84 QKD secret key-rate comparison chain. Documents and certifies three confirmed source errata via disjoint Lean witnesses: inf-vs-sup symmetry omission in Eqs. (8)-(10) (e001), p. 4 Bell-diagonal physicality sign typos (e002), and p. 4 QKD key-rate missing parentheses (e003).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Bell-diagonal physicality tetrahedron bounds and symmetry-aware monotonicity lemmas for binary Shannon entropy."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Machine-checked witness for erratum e001: on the two-qubit singlet state with sigma_y, p_d = 1 is a supremum rather than infimum yet achieves minimum binary entropy h(1) = 0."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Machine-checked witness for erratum e002: the literal printed p. 4 Bell-diagonal physicality inequalities violate positivity / admit unphysical eigenvalues whereas the corrected tetrahedron inequalities are exact."
+    },
+    {
+      "aspects": [
+        "math",
+        "resource"
+      ],
+      "id": "s004",
+      "statement": "Machine-checked witness for erratum e003: the literal printed p. 4 QKD secret key-rate formula 1 - h(R) + h(S) omits parentheses around h(R) + h(S), yielding 1 > 0 even at maximal noise h(R) = h(S) = 1 instead of 1 - (h(R) + h(S)) = -1."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub",
+      "note": "Proves the disagreement projector identity Pi_d(n) = (I - (n.sigma) otimes (n.sigma))/2."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState",
+      "note": "Proves exact formula p_d(n) = (1 - sum_i c_i n_i^2)/2 for arbitrary maximally-mixed-marginal two-qubit states."
+    },
+    {
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound",
+      "note": "Proves the symmetry-corrected optimal fine-grained lower bound governed by max_i |c_i| (Eqs. 6-10, documenting e001)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis",
+      "note": "Verifies exact fine-grained and conditional entropic bounds for the Li et al. experimental Bell-diagonal state."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic",
+      "note": "Proves isotropy of p_d = (1 + p)/2 on Werner states."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta",
+      "note": "Proves fine-grained lower bound dominates Berta et al. across all Werner states p in [0, 1], strictly for 0 < p < 1."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta",
+      "note": "Proves the improved BB84 QKD key-rate inequality from the fine-grained bound."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.abs_le_one_of_isPhysicalBellDiag",
+      "note": "Derives |c_i| <= 1 from the corrected Bell-diagonal physicality tetrahedron constraints (e002).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.binaryEntropyBit_antitoneOn_Icc",
+      "note": "Antitonicity of binary entropy h(p) on [1/2, 1].",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.binaryEntropyBit_le_of_abs_ge",
+      "note": "Symmetry-aware comparison h((1 - x)/2) <= h((1 - y)/2) when |x| >= |y|.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_general_twoQubit_state",
+      "note": "Proves exact disagreement probability p_d(n) = (1 - n^T T n)/2 for arbitrary general two-qubit states (a, b, T) with non-maximally-mixed marginals and derives the Oppenheim-Wehner bipartite retrieval game bound."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.fig1_example_strictly_beats_berta",
+      "note": "Proves rigorously that the Fig. 1 Bell-diagonal / maximally-mixed-marginal example strictly beats the Berta et al. quantum-memory bound."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_full_chain_and_werner",
+      "note": "Proves the complete Devetak-Winter -> fine-grained EUR -> BB84 secret key-rate lower-bound chain and its strict improvement over Berta et al. on nontrivial Werner states."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e001_singlet_inf_vs_sup_witness",
+      "note": "Disjoint Lean witness certifying erratum e001 (Eqs. 8-10 inf vs sup under h(p) = h(1-p) symmetry).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e002_p4_physicality_sign_typo_witness",
+      "note": "Disjoint Lean witness certifying erratum e002 (p. 4 Bell-diagonal physicality sign typos).",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.FineGrainEUR12.erratum_e003_qkd_parentheses_typo_witness",
+      "note": "Disjoint Lean witness certifying erratum e003 (p. 4 QKD secret key-rate missing parentheses).",
+      "supplemental": "s004"
+    }
+  ],
+  "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
+  "venue": "Physical Review Letters 110, 020402 (2013)",
+  "year": "2013"
 }

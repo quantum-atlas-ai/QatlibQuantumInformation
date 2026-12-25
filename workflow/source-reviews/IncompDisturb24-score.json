@@ -1,0 +1,178 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit synthesis claims appear in the paper."
+    },
+    "math": {
+      "boundary": "All theorems and appendices of arXiv:2305.16931v5 — Lemma 1, CausalOPT incompatibility -> irreversibility, Theorem 1 (App. B Eq. B1), full MCT CausalOPT construction and strict separation theorem, Theorem 2 (App. C Eqs. C3-C4 inductive MOPT normal-form reduction), Lemma 2 (App. C.1 Eq. C5 deterministic normal form), Theorem 3 (App. C.1 closure), Theorem 4 (App. C.1 Eq. C7 pigeonhole subsequence), and App. D.2 ancilla elimination & generalized Spekkens noncontextuality — are proved unconditionally from first principles.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.incompatibility_implies_irreversibility": {
+              "coverage": "full",
+              "note": "Measurement incompatibility implies intrinsic irreversibility."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.intrinsicallyIrreversible_iff_excludes_id": {
+              "coverage": "full",
+              "note": "Intrinsic irreversibility iff excludes identity."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.lemma1_non_exclusion_id_implies_all": {
+              "coverage": "full",
+              "note": "Lemma 1: any test not excluding the identity excludes no test."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.non_excluding_tests_induce_compatible_obs": {
+              "coverage": "full",
+              "note": "Non-excluding tests induce compatible observations."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.incompatibility_strictly_stronger_than_disturbance": {
+              "coverage": "full",
+              "note": "Main separation theorem: measurement incompatibility is strictly stronger than irreversible disturbance."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.theorem1_bipartite_perm_decomp_eqB1": {
+              "coverage": "full",
+              "note": "Theorem 1 (App. B, Eq. B1): bipartite permutation decomposition."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.incompatibility_strictly_stronger_than_disturbance": {
+              "coverage": "full",
+              "note": "Main separation theorem: measurement incompatibility is strictly stronger than irreversible disturbance."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mctIsTest_comp": {
+              "coverage": "full",
+              "note": "MCT test closure under sequential composition."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_all_obs_compatible": {
+              "coverage": "full",
+              "note": "All MCT observations are jointly measurable (compatible)."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_det_channel_closed": {
+              "coverage": "full",
+              "note": "Theorem 3 (App. C.1): pointwise closure of MCT deterministic channels."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_has_irreversibility": {
+              "coverage": "full",
+              "note": "MCT exhibits intrinsic irreversible measurement disturbance."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_identity_atomic": {
+              "coverage": "full",
+              "note": "Sec. IV.B Eq. (5): atomic identity in MCT."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_broadcasting": {
+              "coverage": "full",
+              "note": "Sec. V: generalized no-broadcasting in MCT."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_info_without_disturbance": {
+              "coverage": "full",
+              "note": "Sec. V: no-information without disturbance in MCT."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mopt_lemma2_det_normal_form_eqC5": {
+              "coverage": "full",
+              "note": "Lemma 2 (App. C.1, Eq. C5): every deterministic Eq. (C3) transformation reduces to destroy-and-reprepare on non-through wires."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mopt_theorem4_pigeonhole_subsequence_eqC7": {
+              "coverage": "full",
+              "note": "Theorem 4 (App. C.1, Eq. C7): finiteness of through-wire structures yields a constant-structure subsequence."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_ancilla_elimination_and_noncontextuality_appD2": {
+              "coverage": "full",
+              "note": "Appendix D.2 simplex-vertex ancilla elimination and Sec. V generalized Spekkens noncontextuality for MCT."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mopt_lemma2_det_normal_form_eqC5": {
+              "coverage": "full",
+              "note": "Lemma 2 (App. C.1, Eq. C5): every deterministic Eq. (C3) transformation reduces to destroy-and-reprepare on non-through wires."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mopt_theorem2_eqC3_eqC4": {
+              "coverage": "full",
+              "note": "Theorem 2 (App. C, Eqs. C3-C4): every finite MOPT circuit built from identities, swaps, states, and effects admits Eqs. (C4) and (C3) bipartite normal forms."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mopt_theorem4_pigeonhole_subsequence_eqC7": {
+              "coverage": "full",
+              "note": "Theorem 4 (App. C.1, Eq. C7): finiteness of through-wire structures yields a constant-structure subsequence."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Causal OPT implication incompatibility -> irreversibility (Lemma 1), bipartite permutation decomposition (Theorem 1, Eq. B1), explicit Minimal Classical Theory (MCT) proving full compatibility, atomic identity (Eq. 5), irreversibility, no-information without disturbance, generalized no-broadcasting, closure of deterministic channels (Theorem 3, App. C.1), strict separation theorem, full MOPT inductive normal-form characterization (Theorem 2 Eqs. C3-C4, Lemma 2 Eq. C5, Theorem 4 Eq. C7), and App. D.2 ancilla elimination / Sec. V generalized Spekkens noncontextuality."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost claims appear in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Secs. II-III Lemma 1 & Eqs. (1)-(3) assert that in any causal OPT, tests not excluding the identity exclude no test and induce compatible observations, so incompatibility implies intrinsic irreversibility."
+      },
+      "c002": {
+        "math": "Appendix B Theorem 1 Eq. (B1) asserts every bipartite permutation decomposes via four bijections into a parallel-swap circuit."
+      },
+      "c003": {
+        "math": "Secs. IV.B-V and App. C.1 Theorem 3 assert that MCT is a causal OPT with all observations compatible yet atomic identity (Eq. 5), intrinsic irreversibility, no-information without disturbance, generalized no-broadcasting, and closed deterministic channels."
+      },
+      "c004": {
+        "math": "Appendix C (Theorem 2 Eqs. C3-C4, Lemma 2 Eq. C5, Theorem 4 Eq. C7) and Sec. V / App. D.2 assert inductive normal-form reduction of all MOPT circuits, deterministic normal form, pigeonhole subsequence, ancilla elimination, and generalized Spekkens noncontextuality of MCT."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Secs. II-III Lemma 1 and Eqs. (1)-(3) against fixed arXiv:2305.16931v5 pp. 2-5; proved unconditionally."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Appendix B Theorem 1 Eq. (B1) against fixed arXiv:2305.16931v5 pp. 7-8; proved unconditionally."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified MCT construction, Eq. (5), and App. C.1 Theorem 3 against fixed arXiv:2305.16931v5 pp. 5-7, 9-11; proved unconditionally."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Theorem 2 (Eqs. C3-C4), Lemma 2 (Eq. C5), Theorem 4 (Eq. C7), App. D.2 ancilla elimination, and Sec. V generalized Spekkens noncontextuality against fixed arXiv:2305.16931v5 pp. 7, 8-14; proved unconditionally."
+      }
+    },
+    "contributions": {
+      "Appendix B, Theorem 1, Eq. (B1): bipartite permutation decomposition": [
+        "c002"
+      ],
+      "Appendix C (Theorem 2 Eqs. C3-C4, Lemma 2 Eq. C5, Theorem 4 Eq. C7) & Sec. V / Appendix D.2: inductive MOPT generator normal-form characterization, ancilla elimination, and generalized Spekkens noncontextuality": [
+        "c004"
+      ],
+      "Secs. II-III, Lemma 1, Eqs. (1)-(3): causal OPT non-exclusion implies compatibility and incompatibility implies intrinsic irreversibility": [
+        "c001"
+      ],
+      "Secs. IV.B-V, Eq. (5), App. C.1 Theorem 3: Minimal Classical Theory (MCT) full compatibility, atomic identity, irreversibility, no-info-without-disturbance, no-broadcasting, closure, and strict separation": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "paper_id": "IncompDisturb24",
+  "source_sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415"
+}

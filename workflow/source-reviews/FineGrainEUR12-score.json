@@ -1,0 +1,150 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper evaluates single-copy two-qubit entropic uncertainty bounds without asymptotic scaling derivations."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain gate-level quantum circuits."
+    },
+    "math": {
+      "boundary": "All theoretical claims of arXiv:1205.0138v2 — including arbitrary general two-qubit states with non-maximally-mixed marginals (proving local Bloch vector cancellation in p_d(n) = (1 - n^T T n)/2), Oppenheim-Wehner game reduction, symmetry-corrected optimal Bell-diagonal bound, Li et al. and Fig. 1 strict Berta-violation analyses, full Werner-state dominance, and the complete Devetak-Winter to BB84 QKD key-rate chain — are proved unconditionally. Three confirmed source errata (e001-e003) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_general_twoQubit_state": {
+              "coverage": "full",
+              "note": "Exact disagreement probability p_d(n) = (1 - n^T T n)/2 for arbitrary general two-qubit states (a, b, T) and Oppenheim-Wehner game bound."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState": {
+              "coverage": "full",
+              "note": "Exact disagreement probability for maximally mixed marginals."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub": {
+              "coverage": "full",
+              "note": "Exact disagreement projector identity Pi_d(n) = (I - (n.sigma) otimes (n.sigma))/2."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound": {
+              "coverage": "full",
+              "note": "Exact symmetry-corrected optimal fine-grained lower bound governed by max_i |c_i| (Eqs. 6-10, certifying e001)."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis": {
+              "coverage": "full",
+              "note": "Exact evaluation of the Li et al. experimental Bell-diagonal state."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.fig1_example_strictly_beats_berta": {
+              "coverage": "full",
+              "note": "Rigorous proof that the Fig. 1 maximally-mixed-marginal example strictly beats Berta et al."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound": {
+              "coverage": "full",
+              "note": "Exact symmetry-corrected optimal fine-grained lower bound governed by max_i |c_i| (Eqs. 6-10, certifying e001)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta": {
+              "coverage": "full",
+              "note": "Direct BB84 QKD key-rate comparison inequality."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_full_chain_and_werner": {
+              "coverage": "full",
+              "note": "Complete Devetak-Winter -> fine-grained EUR -> BB84 QKD key-rate lower-bound chain and Werner-state improvement."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic": {
+              "coverage": "full",
+              "note": "Isotropic Werner disagreement probability p_d = (1 + p)/2."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta": {
+              "coverage": "full",
+              "note": "Strict dominance over Berta et al. across nontrivial Werner states 0 < p < 1."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Fine-grained memory-assisted entropic uncertainty bound for arbitrary two-qubit states via Oppenheim-Wehner bipartite retrieval games (Eqs. 4-10), Bell-diagonal, Li et al., and Fig. 1 analyses, strict dominance over Berta et al. on all Werner states, and BB84 QKD key-rate comparison."
+    },
+    "resource": {
+      "boundary": "Proves the complete Devetak-Winter secret key-rate lower-bound chain r >= 1 - (H(R|B) + H(S|B)) >= 1 - 2 h((1-p)/2) and its strict improvement over the Berta et al. key-rate bound across Werner states, while certifying the p. 4 missing-parentheses printing typo (e003).",
+      "claims": {
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta": {
+              "coverage": "full",
+              "note": "Direct BB84 QKD key-rate comparison inequality."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_full_chain_and_werner": {
+              "coverage": "full",
+              "note": "Complete Devetak-Winter -> fine-grained EUR -> BB84 QKD key-rate lower-bound chain and Werner-state improvement."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Devetak-Winter to BB84 QKD secret key-rate lower bound derived from the fine-grained entropic uncertainty relation and its strict improvement over Berta et al. on Werner states."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (4)-(10) assert exact disagreement probability p_d(n) = (1 - n^T T n)/2 for two-qubit states and the resulting fine-grained entropic uncertainty bound from Oppenheim-Wehner games."
+      },
+      "c002": {
+        "math": "pp. 3-4 and Fig. 1 assert the optimal Bell-diagonal fine-grained bound governed by max_i |c_i|, the Li et al. experimental state evaluation, and strict improvement over Berta et al. on Fig. 1."
+      },
+      "c003": {
+        "math": "pp. 4-5 assert isotropic p_d = (1+p)/2 on Werner states and strict dominance of 2 h((1-p)/2) over 1 + S(A|B) for 0 < p < 1.",
+        "resource": "pp. 4-5 assert that substituting the fine-grained memory-assisted EUR into the Devetak-Winter formula yields a strictly higher BB84 secret key-rate lower bound than Berta et al. on nontrivial Werner states."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Eqs. (4)-(10) against fixed arXiv:1205.0138v2 pp. 2-4; proved general two-qubit cancellation of local Bloch vectors and certified inf-vs-sup symmetry omission e001 via disjoint witness."
+      },
+      "c002": {
+        "errata": [
+          "e001",
+          "e002"
+        ],
+        "test": "Verified Bell-diagonal, Li et al., and Fig. 1 analyses against fixed arXiv:1205.0138v2 pp. 3-4; proved Fig. 1 strict Berta violation and certified e001 and p. 4 physicality sign typos e002 via disjoint witnesses."
+      },
+      "c003": {
+        "errata": [
+          "e003"
+        ],
+        "test": "Verified Werner-state dominance and BB84 QKD key-rate chain against fixed arXiv:1205.0138v2 pp. 4-5; certified p. 4 QKD missing-parentheses typo e003 via disjoint witness."
+      }
+    },
+    "contributions": {
+      "Eqs. (4)-(10), pp. 2-4: general two-qubit disagreement probability p_d(n), Oppenheim-Wehner retrieval game bound, and fine-grained memory-assisted EUR": [
+        "c001"
+      ],
+      "pp. 3-4 & Fig. 1: Bell-diagonal optimal bound, Li et al. experimental state analysis, and Fig. 1 strict Berta violation": [
+        "c002"
+      ],
+      "pp. 4-5: two-qubit Werner-state isotropic p_d, strict dominance over Berta et al., and improved Devetak-Winter BB84 QKD secret key rate": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "paper_id": "FineGrainEUR12",
+  "source_sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3"
+}

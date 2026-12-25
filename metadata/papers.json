@@ -90,10 +90,11 @@
     "modules": [
       "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
       "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
-      "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit"
+      "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+      "QatlibQuantumInformation.Papers.AxisymClone10.DistributionsAndCircuitFactorization"
     ],
     "supplemental_results": 4,
-    "theorems": 44,
+    "theorems": 48,
     "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
     "year": "2010"
   },
@@ -416,10 +417,11 @@
     "doi": "10.1103/PhysRevLett.110.020402",
     "file": "metadata/papers/FineGrainEUR12.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR"
+      "QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR",
+      "QatlibQuantumInformation.Papers.FineGrainEUR12.GeneralBipartiteGameAndQKD"
     ],
-    "supplemental_results": 1,
-    "theorems": 10,
+    "supplemental_results": 4,
+    "theorems": 16,
     "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
     "year": "2013"
   },
@@ -655,10 +657,11 @@
     "doi": "10.1103/physreva.109.022239",
     "file": "metadata/papers/IncompDisturb24.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsDisturbance"
+      "QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsDisturbance",
+      "QatlibQuantumInformation.Papers.IncompDisturb24.MOPTNormalFormAndNoncontextuality"
     ],
     "supplemental_results": 0,
-    "theorems": 41,
+    "theorems": 46,
     "title": "Measurement incompatibility is strictly stronger than disturbance",
     "year": "2024"
   },
@@ -1434,11 +1437,12 @@
     "claims": 6,
     "file": "metadata/papers/SkewInfoUR24.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.SkewInfoUR24.GeneralizedSkewAndWeakValue",
       "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
       "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds"
     ],
-    "supplemental_results": 2,
-    "theorems": 34,
+    "supplemental_results": 3,
+    "theorems": 39,
     "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
     "year": "2024"
   },
@@ -1680,10 +1684,11 @@
     "doi": "10.21468/scipostphys.20.6.177",
     "file": "metadata/papers/ThermoQFI25.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.ThermoQFI25.KuboResponseAndTFIM",
       "QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds"
     ],
     "supplemental_results": 0,
-    "theorems": 20,
+    "theorems": 23,
     "title": "Bounds on quantum Fisher information and uncertainty relations for thermodynamically conjugate variables",
     "year": "2025"
   },

@@ -1,0 +1,287 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper solves an exact fixed-size 1->2 single-qubit optimal cloning problem without asymptotic scaling theorems."
+    },
+    "circuit": {
+      "boundary": "Proves unitarity of Eq. (27), exact controlled-Hadamard decomposition U_CH^(32) = A^(2) U_CNOT^(32) A^(2) (Eq. 29), exact output state on arbitrary |psi>|00>, ancilla qubit-3 bit-flip relation (e004), exact two-clone and single-clone channel equivalence after tracing out qubit 3, and the Fig. 6 MPCC circuit factorization reducing controlled-Ry to identity when alpha_+ = alpha_-.",
+      "claims": {
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.ch32_decomp_eq29": {
+              "coverage": "full",
+              "note": "Exact controlled-Hadamard decomposition Eq. (29)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState_eq": {
+              "coverage": "full",
+              "note": "Exact three-qubit output state of Eq. (27) on arbitrary |psi>|00>."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_channel_equiv": {
+              "coverage": "full",
+              "note": "Exact two-clone and single-clone channel equivalence of Eq. (27) to Eq. (26)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_unitary": {
+              "coverage": "full",
+              "note": "Full three-qubit unitarity of six-gate circuit Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.fig6_mpcc_circuit_factorization": {
+              "coverage": "full",
+              "note": "Sec. VI Fig. 6 MPCC circuit factorization at alpha_+ = alpha_-."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.gateA_hermitian_involutory": {
+              "coverage": "full",
+              "note": "Hermiticity and involutory property of Eq. (29) gate A."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Six-gate three-qubit quantum circuit Eq. (27), controlled-Hadamard decomposition Eq. (29), unitarity, exact state action, channel equivalence to Eq. (26), and Fig. 6 MPCC circuit factorization."
+    },
+    "math": {
+      "boundary": "All analytical theorems across Secs. II-VI of arXiv:1007.0780v3 — including continuous Bloch-sphere surface integrals, both north- and south-hemisphere PCC boundaries, explicit belt, von Mises-Fisher (corrected Eq. 15), and Brosseau moment integrations, global CPTP Choi optimality, and six-gate / Fig. 6 MPCC circuit equivalence — are proved unconditionally from first principles. Four confirmed source typos (e001-e004 in Eqs. 8, 15, 25, 27) are certified via dedicated disjoint Lean witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.bloch_integral_avgFidelity_reduction": {
+              "coverage": "full",
+              "note": "Exact continuous Bloch-sphere surface-integral reduction of average fidelity to avgFidelity(a1, a2, alpha_+, alpha_-) for arbitrary integrable axisymmetric distributions g(theta)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1_eq_correctedEq8": {
+              "coverage": "full",
+              "note": "Exact corrected Eq. (8) single-clone reduced density matrix."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState2_eq_1": {
+              "coverage": "full",
+              "note": "Equality of single-clone reduced density matrices rho_2 = rho_1."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_isometry": {
+              "coverage": "full",
+              "note": "Inner-product preservation (isometry) of Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_swap_symm": {
+              "coverage": "full",
+              "note": "Clone-exchange symmetry of Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.correctedEq8State_trace": {
+              "coverage": "full",
+              "note": "Unit trace of corrected Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq": {
+              "coverage": "full",
+              "note": "Exact Eq. (9) single-copy fidelity formula."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq_avgFidelity_pointwise": {
+              "coverage": "full",
+              "note": "Pointwise reduction to Legendre moments (cos theta, P_2(cos theta))."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_interior": {
+              "coverage": "full",
+              "note": "Global interior optimum Eqs. (10)-(13) for |Gamma| <= 1."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_pcc_north": {
+              "coverage": "full",
+              "note": "North-hemisphere Fiurasek PCC boundary optimum for Gamma >= 1."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_pcc_south": {
+              "coverage": "full",
+              "note": "South-hemisphere Fiurasek PCC mirror boundary optimum for Gamma <= -1."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.bloch_integral_avgFidelity_reduction": {
+              "coverage": "full",
+              "note": "Exact continuous Bloch-sphere surface-integral reduction of average fidelity to avgFidelity(a1, a2, alpha_+, alpha_-) for arbitrary integrable axisymmetric distributions g(theta)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.equatorial_pcc_optimal_fidelity": {
+              "coverage": "full",
+              "note": "Equatorial PCC exact optimal fidelity (2 + sqrt(2))/4."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.mpcc_table1_fidelity_formula": {
+              "coverage": "full",
+              "note": "Table I mirror PCC (MPCC) closed-form fidelity."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.pcc_table1_fidelity_formula": {
+              "coverage": "full",
+              "note": "Table I general PCC closed-form fidelity."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.secIV_belt_vmf_brosseau_moments": {
+              "coverage": "full",
+              "note": "Exact continuous integrals and Legendre moments (a1, a2) for Sec. IV Bloch-sphere belt, von Mises-Fisher (corrected Eq. 15), and Brosseau distributions."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.universal_cloner_optimal_fidelity": {
+              "coverage": "full",
+              "note": "Universal cloner exact optimal fidelity 5/6."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi_block_diag": {
+              "coverage": "full",
+              "note": "Eq. (22) 2+2+1+1+1+1 block diagonalization of Choi matrix chi."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU_orthogonal": {
+              "coverage": "full",
+              "note": "Orthogonality of Sec. V 8x8 symmetry-adapted basis U."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_interior_optimal": {
+              "coverage": "full",
+              "note": "Combined global CPTP upper bound in the interior regime."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_optimal_isometry": {
+              "coverage": "full",
+              "note": "Global CPTP optimality over all symmetric phase-independent Choi matrices."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_trace_eq": {
+              "coverage": "full",
+              "note": "Eq. (23) exact trace expansion Tr(chi R)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_blocks_rank_one": {
+              "coverage": "full",
+              "note": "Eq. (24) rank-one extremality identity chi_i^2 = Tr(chi_i) chi_i."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_fidelity_eq_avgFidelity": {
+              "coverage": "full",
+              "note": "Exact fidelity agreement of extremal Choi family with avgFidelity."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_is_cptp": {
+              "coverage": "full",
+              "note": "CPTP verification of corrected extremal Choi matrix Eq. (25)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp_block_diag": {
+              "coverage": "full",
+              "note": "Eq. (22) simultaneous block diagonalization of fidelity operator R(a1, a2)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp_phase_avg": {
+              "coverage": "full",
+              "note": "Exact azimuthal phase averaging Eq. (19)."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AxisymClone10.ch32_decomp_eq29": {
+              "coverage": "full",
+              "note": "Exact controlled-Hadamard decomposition Eq. (29)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState_eq": {
+              "coverage": "full",
+              "note": "Exact three-qubit output state of Eq. (27) on arbitrary |psi>|00>."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_channel_equiv": {
+              "coverage": "full",
+              "note": "Exact two-clone and single-clone channel equivalence of Eq. (27) to Eq. (26)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_unitary": {
+              "coverage": "full",
+              "note": "Full three-qubit unitarity of six-gate circuit Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.fig6_mpcc_circuit_factorization": {
+              "coverage": "full",
+              "note": "Sec. VI Fig. 6 MPCC circuit factorization at alpha_+ = alpha_-."
+            },
+            "QatlibQuantumInformation.Papers.AxisymClone10.gateA_hermitian_involutory": {
+              "coverage": "full",
+              "note": "Hermiticity and involutory property of Eq. (29) gate A."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Axisymmetric 1->2 cloning isometry and corrected single-clone reduced state/fidelity (Eqs. 4-9), continuous Bloch-sphere surface integral reduction, closed-form interior (|Gamma| <= 1) and north/south Fiurasek PCC boundary optima (Eqs. 10-13), UC/PCC/MPCC Table I and Sec. IV belt/vMF/Brosseau moment distributions, global CPTP Choi-matrix optimality via 2+2+1+1+1+1 block diagonalization (Eqs. 19-25), and six-gate circuit / Fig. 6 MPCC factorization (Eqs. 26-29)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper presents a fixed six-gate three-qubit circuit construction without asymptotic gate-count, depth, or fault-tolerant resource bounds."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II Eqs. (4)-(9) assert that V_{alpha_+, alpha_-} is a clone-exchange-symmetric isometry with rho_1 = rho_2 and single-copy fidelity depending on theta only via cos(theta) and P_2(cos(theta)), integrating to F(a1, a2, alpha_+, alpha_-)."
+      },
+      "c002": {
+        "math": "Secs. II-III Eqs. (10)-(13) assert the exact interior optimum for |Gamma| <= 1 and the north/south Fiurasek PCC boundary optima when |Gamma| >= 1."
+      },
+      "c003": {
+        "math": "Sec. IV & Table I assert exact optimal fidelities for UC (5/6), equatorial PCC ((2+sqrt(2))/4), general PCC/MPCC, and the belt, von Mises-Fisher, and Brosseau Legendre moments."
+      },
+      "c004": {
+        "math": "Sec. V Eqs. (19)-(25) assert simultaneous 2+2+1+1+1+1 block diagonalization of chi and R(a1, a2) and global optimality of the rank-one-block extremal Choi family over all symmetric phase-independent CPTP maps."
+      },
+      "c005": {
+        "circuit": "Sec. VI Eqs. (27), (29) and Fig. 6 explicitly construct the three-qubit gate sequence U_CNOT^(32) U_CNOT^(21) U_CNOT^(13) U_CH^(32) U_Ry^(3)(2 alpha_+) U_CRy^(13)(2(alpha_- - alpha_+)), its U_CH decomposition, and its five-gate MPCC reduction.",
+        "math": "Sec. VI Eqs. (26)-(29) and Fig. 6 assert that the six-gate unitary circuit with U_CH = A CNOT A implements the exact optimal cloning channel and simplifies to a five-gate circuit for MPCC (alpha_+ = alpha_-)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Sec. II Eqs. (4)-(9) and continuous Bloch-sphere integration against fixed arXiv:1007.0780v3 pp. 2-3; proved corrected Eq. (8) and certified literal cos^2 typo e001."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Secs. II-III Eqs. (10)-(13) against fixed arXiv:1007.0780v3 pp. 3-4; proved interior (|Gamma| <= 1), north-hemisphere (Gamma >= 1), and south-hemisphere (Gamma <= -1) global optima."
+      },
+      "c003": {
+        "errata": [
+          "e002"
+        ],
+        "test": "Verified Sec. IV & Table I against fixed arXiv:1007.0780v3 pp. 4-6; proved UC, equatorial PCC, Table I PCC/MPCC, and continuous belt/vMF/Brosseau integrals, certifying Eq. (15) vMF typo e002."
+      },
+      "c004": {
+        "errata": [
+          "e003"
+        ],
+        "test": "Verified Sec. V Eqs. (19)-(25) against fixed arXiv:1007.0780v3 pp. 6-7; proved global CPTP optimality and certified Eq. (25) non-Hermitian entry typo e003."
+      },
+      "c005": {
+        "errata": [
+          "e004"
+        ],
+        "test": "Verified Sec. VI Eqs. (26)-(29) and Fig. 6 against fixed arXiv:1007.0780v3 p. 7; proved circuit unitarity, U_CH decomposition, channel equivalence, and Fig. 6 MPCC factorization, certifying Eq. (27) ancilla bit-flip e004."
+      }
+    },
+    "contributions": {
+      "Sec. II, Eqs. (4)-(9): two-parameter 1->2 axisymmetric cloning isometry, single-clone reduced state, single-copy fidelity, and continuous Bloch-sphere average fidelity integral": [
+        "c001"
+      ],
+      "Sec. IV & Table I, Eqs. (14)-(18): UC, equatorial PCC, Table I PCC/MPCC formulas, and belt/vMF/Brosseau moment distributions": [
+        "c003"
+      ],
+      "Sec. V, Eqs. (19)-(25): simultaneous 2+2+1+1+1+1 Choi block diagonalization and global optimality over all symmetric phase-independent CPTP cloners": [
+        "c004"
+      ],
+      "Sec. VI & Fig. 6, Eqs. (26)-(29): six-gate three-qubit unitary circuit, U_CH decomposition, channel equivalence, and MPCC circuit factorization": [
+        "c005"
+      ],
+      "Secs. II-III, Eqs. (10)-(13): closed-form interior (|Gamma| <= 1) and north/south Fiurasek PCC boundary optima": [
+        "c002"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "3b9847108f282913a9405e1863a44c2d41eeebfc",
+  "paper_id": "AxisymClone10",
+  "source_sha256": "bc06a5e7c03cb43e34fb0296591850d6979e915d41a0a8b184bbceb6d100804b"
+}
