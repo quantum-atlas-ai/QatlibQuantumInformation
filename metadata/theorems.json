@@ -24245,6 +24245,98 @@
     "statement": "theorem example1_qubit_min_fidelity_sum : ∀ (M : POVM (Fin 2 × Fin 2) (Fin 2)),\n  min\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalFst M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_1))\n            0)\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalFst M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_2))\n            1) +\n      min\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalSnd M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_3))\n            0)\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalSnd M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_4))\n            1) ≤\n    1 + 1 / √2",
     "statement_sha256": "11bffaef4ab650d15463f293949c9eab637542541c02e2d1c7b62008598fcc2d"
   },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_bound_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Erratum e001 Counterexample to Printed Example 2 (p. 7 of arXiv:1104.2096v2)**:\nAt `N = 2` (`ħ = π`), `ρ = |0⟩⟨0|`, `ε₁ = 0`, `ε₂ = 1 / 2`, we have `W_0(ρ^Q) = 0` and\n`W_{1/2}(ρ^P) = 0`, so the printed inequality `(W₁ + 1/N)(W₂ + 1/N) ≥ 2π ħ (1 - ε₁ - ε₂)²`\nevaluates to `1 / 4 < π² / 2` (violated because a factor of `2π` was dropped from `2π / N`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem example2_printed_bound_counterexample : have ρ :=\n  QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n    QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_bound_counterexample._proof_1;\nQatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n      (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric 2)\n      ((QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM 2).measure ρ) 0 =\n    0 ∧\n  QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n        (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric 2)\n        ((QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM 2).measure ρ) (1 / 2) =\n      0 ∧\n    (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n            (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric 2)\n            ((QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM 2).measure ρ) 0 +\n          1 / 2) *\n        (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n            (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric 2)\n            ((QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM 2).measure ρ) (1 / 2) +\n          1 / 2) <\n      2 * Real.pi * (2 * Real.pi / 2) * (1 - 0 - 1 / 2) ^ 2",
+    "statement_sha256": "5244d65bd7c38f186402591e65523fefba420701ab1463159f5f1398374cf375"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_metric_asymmetric": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Erratum e001 (Asymmetry of printed `d_Q` at `N = 3`)**:\nMiyadera's printed formula `d_Q(m, n) = min { (2π/N)(m - n + Nt) | t ∈ ℤ, m - n + Nt ≥ 0 }`\ngives `((1 - 0) mod 3) = 1` vs `((0 - 1) mod 3) = 2`, hence `d_Q(1, 0) ≠ d_Q(0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem example2_printed_metric_asymmetric : 2 * Real.pi / 3 * ↑((1 + 3 - 0) % 3) ≠ 2 * Real.pi / 3 * ↑((0 + 3 - 1) % 3)",
+    "statement_sha256": "c6a7cb5bf779aad6626247968995de521fe563b4460a6ebe7576bfa275d9c501"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example2_torus_localizability_repaired": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Repaired Example 2 (Joint localizability on the discrete torus, `ħ = 2π / N`)**:\n`(W_{ε₁}(ρ^Q) + 2π / N) * (W_{ε₂}(ρ^P) + 2π / N) ≥ 2π ħ (1 - ε₁ - ε₂)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem example2_torus_localizability_repaired : ∀ (N : ℕ) [inst : NeZero N] (ρ : MState (Fin N)) {ε₁ ε₂ : ℝ},\n  0 ≤ ε₁ →\n    0 ≤ ε₂ →\n      ε₁ + ε₂ ≤ 1 →\n        2 * Real.pi * (2 * Real.pi / ↑N) * (1 - ε₁ - ε₂) ^ 2 ≤\n          (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric N)\n                ((QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM N).measure ρ) ε₁ +\n              2 * Real.pi / ↑N) *\n            (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric N)\n                ((QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM N).measure ρ) ε₂ +\n              2 * Real.pi / ↑N)",
+    "statement_sha256": "7808502986ffa7ff5d91d1fdc329a5750cbf5d71b77be929479d7c07eb536d2c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example2_torus_measurability_repaired": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Repaired Example 2 (Joint measurability on the discrete torus, `ħ = 2π / N`)**:\n`(W_{ε₁}(M₁, Q) + 2π / N) * (W_{ε₂}(M₂, P) + 2π / N) ≥ 2π ħ (1 - ε₁ - ε₂)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem example2_torus_measurability_repaired : ∀ (N : ℕ) [inst : NeZero N] (M : POVM (Fin N × Fin N) (Fin N)) {ε₁ ε₂ : ℝ},\n  0 ≤ ε₁ →\n    0 ≤ ε₂ →\n      ε₁ + ε₂ ≤ 1 →\n        2 * Real.pi * (2 * Real.pi / ↑N) * (1 - ε₁ - ε₂) ^ 2 ≤\n          (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric N)\n                (QatlibQuantumInformation.Concepts.POVM.marginalFst M)\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM N) ε₁ +\n              2 * Real.pi / ↑N) *\n            (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric N)\n                (QatlibQuantumInformation.Concepts.POVM.marginalSnd M)\n                (QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM N) ε₂ +\n              2 * Real.pi / ↑N)",
+    "statement_sha256": "3d8e8d8cd886b2ba64f5c3d8abf6e3a63446afc39e49cb9f0df964861b49a4d9"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_localizability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Example 3 (`N`-qubit joint localizability, p. 7 of arXiv:1104.2096v2)**:\nfor any `N ≥ 1`, state `ρ`, and `ε₁, ε₂ ≥ 0` with `ε₁ + ε₂ < 1`, whenever\n`W_{ε₁}(ρ^Z) ≤ 1 / 2` and `W_{ε₂}(ρ^X) ≤ 1 / 2` (in particular `[0, 1/4]`),\n`1 + (2 / N) log₂(1 - ε₁ - ε₂) ≤ h(W_{ε₁}(ρ^Z)) + h(W_{ε₂}(ρ^X))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem example3_nQubit_localizability : ∀ (N : ℕ) [inst : NeZero N] (ρ : MState (Fin N → Fin 2)) {ε₁ ε₂ : ℝ},\n  0 ≤ ε₁ →\n    0 ≤ ε₂ →\n      ε₁ + ε₂ < 1 →\n        QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n              (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n              ((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N).measure ρ) ε₁ ≤\n            1 / 2 →\n          QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                ((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N).measure ρ) ε₂ ≤\n              1 / 2 →\n            1 + 2 / ↑N * Real.logb 2 (1 - ε₁ - ε₂) ≤\n              QatlibQuantumInformation.Papers.JointLocMeas11.binEntropy\n                  (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                    ((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N).measure ρ) ε₁) +\n                QatlibQuantumInformation.Papers.JointLocMeas11.binEntropy\n                  (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                    ((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N).measure ρ) ε₂)",
+    "statement_sha256": "e116b07f3a8cdf155dc92db203da237bb84cc654e421dbba906a9fcb971a5783"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_measurability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "**Example 3 (`N`-qubit joint measurability, p. 7 of arXiv:1104.2096v2)**:\nfor any `N ≥ 1`, approximate joint POVM `M` on `{0,1}^N × {0,1}^N`, and `ε₁, ε₂ ≥ 0` with\n`ε₁ + ε₂ < 1`, whenever `W_{ε₁}(M₁, Z) ≤ 1 / 2` and `W_{ε₂}(M₂, X) ≤ 1 / 2`,\n`1 + (2 / N) log₂(1 - ε₁ - ε₂) ≤ h(W_{ε₁}(M₁, Z)) + h(W_{ε₂}(M₂, X))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem example3_nQubit_measurability : ∀ (N : ℕ) [inst : NeZero N] (M : POVM ((Fin N → Fin 2) × (Fin N → Fin 2)) (Fin N → Fin 2)) {ε₁ ε₂ : ℝ},\n  0 ≤ ε₁ →\n    0 ≤ ε₂ →\n      ε₁ + ε₂ < 1 →\n        QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n              (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n              (QatlibQuantumInformation.Concepts.POVM.marginalFst M)\n              (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N) ε₁ ≤\n            1 / 2 →\n          QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n                (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                (QatlibQuantumInformation.Concepts.POVM.marginalSnd M)\n                (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N) ε₂ ≤\n              1 / 2 →\n            1 + 2 / ↑N * Real.logb 2 (1 - ε₁ - ε₂) ≤\n              QatlibQuantumInformation.Papers.JointLocMeas11.binEntropy\n                  (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                    (QatlibQuantumInformation.Concepts.POVM.marginalFst M)\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N) ε₁) +\n                QatlibQuantumInformation.Papers.JointLocMeas11.binEntropy\n                  (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N)\n                    (QatlibQuantumInformation.Concepts.POVM.marginalSnd M)\n                    (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N) ε₂)",
+    "statement_sha256": "ec8639fad31c931c2928db8cf7690a39c0557b596a09bba3a35c271f1ee54ce3"
+  },
   "QatlibQuantumInformation.Papers.JointLocMeas11.exists_pos_weight_ge": {
     "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
     "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
@@ -24259,6 +24351,22 @@
     ],
     "statement": "theorem exists_pos_weight_ge : ∀ {ι : Type u_1} (s : Finset ι) (w g : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    0 < ∑ i ∈ s, w i →\n      (∀ i ∈ s, w i = 0 → g i = 0) → ∀ {c : ℝ}, c * ∑ i ∈ s, w i ≤ ∑ i ∈ s, g i → ∃ i ∈ s, 0 < w i ∧ c * w i ≤ g i",
     "statement_sha256": "3d1d5bdeb077f752226c9bca29f77bfab612fcb7528093a968298940062588fc"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.hammingBall_card_le_pow_binEntropy": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "Exact Hamming ball volume bound `|O(x, w)| ≤ 2^{N h(w)}` for every `w ∈ [0, 1/2]`\n(covering Miyadera's `w ∈ [0, 1/4]` in Example 3, p. 7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem hammingBall_card_le_pow_binEntropy : ∀ (N : ℕ) [inst : NeZero N] (x : Fin N → Fin 2) {w : ℝ},\n  0 ≤ w →\n    w ≤ 1 / 2 →\n      ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall\n              (QatlibQuantumInformation.Papers.JointLocMeas11.scaledHammingMetric N) x w).card ≤\n        2 ^ (↑N * QatlibQuantumInformation.Papers.JointLocMeas11.binEntropy w)",
+    "statement_sha256": "6bbe12e5eab69dea3170c5ea0a3357f81ca342c44c52d266c56c32616f338587"
   },
   "QatlibQuantumInformation.Papers.JointLocMeas11.hermitian_inner_eq_re_trace": {
     "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
@@ -24396,6 +24504,82 @@
     ],
     "statement": "theorem minLocErr_le_one_sub : ∀ {Ω : Type} [inst : Fintype Ω] [inst_1 : Nonempty Ω] (p : ProbDistribution Ω) (x : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr p ≤ 1 - ↑(p x)",
     "statement_sha256": "3d604cf80320a967d16ad3dce71492f83a46dcb2e08a659f5d1455810ed17fd0"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem nQubitXMat_herm : ∀ (N : ℕ) (x : Fin N → Fin 2), (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXMat N x).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem nQubitXMat_herm : ∀ (N : ℕ) (x : Fin N → Fin 2), (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXMat N x).IsHermitian",
+    "statement_sha256": "de8178fb8b24782cae6230d984ed05479251f5f89667ed59cc9997974dce44e7"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem nQubitXPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem nQubitXPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N)",
+    "statement_sha256": "9f063c04b3c281b61fc1ad11490ce407e8dd7ac67e9167b51c74adbc3123a0fe"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem nQubitZMat_herm : ∀ (N : ℕ) (z : Fin N → Fin 2), (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZMat N z).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem nQubitZMat_herm : ∀ (N : ℕ) (z : Fin N → Fin 2), (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZMat N z).IsHermitian",
+    "statement_sha256": "a97cbbbef06c23076f99c69943e88a2374c4b308962022efc44cd5833b6528e3"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem nQubitZPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem nQubitZPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N)",
+    "statement_sha256": "ca938c2f87c55f02ef1f4948b4e519a47aa2a770abc0b16e186c7ae4bc67dccd"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZX_overlap": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "Exact `N`-qubit `Z`/`X` overlap: `Re Tr(|z⟩⟨z|x⟩⟨x|) = 1 / 2 ^ N` (Miyadera Example 3, p. 7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem nQubitZX_overlap : ∀ (N : ℕ) (z x : Fin N → Fin 2),\n  (↑((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM N).mats z) *\n          ↑((QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM N).mats x)).trace.re =\n    1 / 2 ^ N",
+    "statement_sha256": "780c378fc059755c4cfa16dd9423c70509f81491c18f345cbd6e1f1662e138e1"
   },
   "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidthSet_nonempty": {
     "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
@@ -24691,6 +24875,96 @@
     "statement": "theorem theorem4_linf_joint_measurability : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  [inst_5 : Nonempty ΩA] [inst_6 : Nonempty ΩB] (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d),\n        ∃ ρ,\n          QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr (A.measure ρ) +\n              QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr (B.measure ρ) ≤\n            QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A +\n              QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B",
     "statement_sha256": "107964129e6f835bfef204cc54a4f7bfffea6f10d652f056409e9f828148f05d"
   },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric_ball_card_le": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "Exact ball cardinality upper bound on the discrete torus:\n`|O_{d_T}(m, w)| ≤ w N / (2π) + 1` for every `m ∈ Fin N` and `w ≥ 0` (Miyadera Example 2, p. 7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusMetric_ball_card_le : ∀ (N : ℕ) [inst : NeZero N] (m : Fin N) {w : ℝ},\n  0 ≤ w →\n    ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall\n            (QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric N) m w).card ≤\n      w * ↑N / (2 * Real.pi) + 1",
+    "statement_sha256": "7ae0d2fafbf151d7298d9202e035410146bd242780cda72af4a36158d29b2817"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusPMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem torusPMat_herm : ∀ (N : ℕ) (k : Fin N), (QatlibQuantumInformation.Papers.JointLocMeas11.torusPMat N k).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusPMat_herm : ∀ (N : ℕ) (k : Fin N), (QatlibQuantumInformation.Papers.JointLocMeas11.torusPMat N k).IsHermitian",
+    "statement_sha256": "5177b29e5d2c78e4b2b3ef7cc40db047d81e191372673d98ea7b87d5f225a2a6"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem torusPPVM_isPVM : ∀ (N : ℕ) [inst : NeZero N],\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM N)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusPPVM_isPVM : ∀ (N : ℕ) [inst : NeZero N],\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM N)",
+    "statement_sha256": "ceb5ff885a9bb34aa96b35eac9477b4eedd324ad05164724e25cd7891cd51b41"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusQMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem torusQMat_herm : ∀ (N : ℕ) (n : Fin N), (QatlibQuantumInformation.Papers.JointLocMeas11.torusQMat N n).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusQMat_herm : ∀ (N : ℕ) (n : Fin N), (QatlibQuantumInformation.Papers.JointLocMeas11.torusQMat N n).IsHermitian",
+    "statement_sha256": "0b13ec3b5a047b576f1335aaa3693a7789faea33a44f2a5fe6b5055ff49e9ba4"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "theorem torusQPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM N)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusQPVM_isPVM : ∀ (N : ℕ),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM (QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM N)",
+    "statement_sha256": "3c146e3b9a0e6d7d49d55e0ffbccb2444c290a031a6d81a5f153b1409b5a12dd"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.torusQP_overlap": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "Exact position–momentum overlap on the discrete torus: `Re Tr(|n⟩⟨n|k⟩⟨k|) = 1 / N`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem torusQP_overlap : ∀ (N : ℕ) [inst : NeZero N] (n k : Fin N),\n  (↑((QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM N).mats n) *\n          ↑((QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM N).mats k)).trace.re =\n    1 / ↑N",
+    "statement_sha256": "688d3a2e45ae1882c696d90e4ba9c2aa8c940861404c7e1ea7ac9df47c21c496"
+  },
   "QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist_bddAbove": {
     "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
     "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
@@ -24720,6 +24994,21 @@
     ],
     "statement": "theorem wernerDist_nonneg : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] [Nonempty d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (F₁ F₂ : POVM Ω d),\n  0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist m F₁ F₂",
     "statement_sha256": "163cc0d41314a880fbc1bde5a69916110450720deaf05d41f4e372fbdc70625d"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.weyl_commutation": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
+    "note": "Exact finite Weyl-algebra commutation relation `u v = exp(i ħ) v u` with `ħ = 2π / N`\n(Miyadera Example 2, p. 7).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem weyl_commutation : ∀ (N : ℕ) [inst : NeZero N],\n  QatlibQuantumInformation.Papers.JointLocMeas11.weylU N * QatlibQuantumInformation.Papers.JointLocMeas11.weylV N =\n    QatlibQuantumInformation.Papers.JointLocMeas11.torusOmega N •\n      (QatlibQuantumInformation.Papers.JointLocMeas11.weylV N * QatlibQuantumInformation.Papers.JointLocMeas11.weylU N)",
+    "statement_sha256": "f056631e0dc3053db01b4b31cf99daf40e69b1b130230e0533ce2d9712d99f21"
   },
   "QatlibQuantumInformation.Papers.JointLocMeas11.x0Mat_herm": {
     "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
@@ -27975,6 +28264,22 @@
     "statement": "theorem chainWeight_le_one : ∀ {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Nonempty dA] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[dA])\n  (j : dA), QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j ≤ 1",
     "statement_sha256": "2c2f7bec47cd0674f7fe0946f72e6f03e229aa8657c6d652fd197246f7e0ee7a"
   },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight_le_pairMaxOverlap": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem chainWeight_le_pairMaxOverlap : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[d])\n  (j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j ≤\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem chainWeight_le_pairMaxOverlap : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[d])\n  (j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j ≤\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "statement_sha256": "0e59aa85a6515f91cc2fd18b08745d1137b89e1bcc3cc3ba0e82ef5c6dac94a8"
+  },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight_nonneg": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
     "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR",
@@ -28151,6 +28456,118 @@
     "statement": "theorem dephaseLeft_relEnt_eq : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ σ : MState (dA × dB)),\n  𝐃(QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft\n          ρ‖QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft σ) ≠\n      ⊤ →\n    𝐃(ρ‖QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft σ) ≠ ⊤ ∧\n      𝐃(ρ‖QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft σ).toReal =\n        𝐃(QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft\n                  ρ‖QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft σ).toReal +\n            Sᵥₙ (QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft ρ) -\n          Sᵥₙ ρ",
     "statement_sha256": "de00dafca0b77ce8a43322e154f09f8a9036d6263d3e3e224577014e966716ca"
   },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1_unitary": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17M1_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1Mat ∈ 𝐔[Fin 3]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17M1_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1Mat ∈ 𝐔[Fin 3]",
+    "statement_sha256": "f9683cc27576a9a62fea20aaea6901186d66c40c443d6cb14f70ede3031099ef"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2_unitary": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17M2_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2Mat ∈ 𝐔[Fin 3]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17M2_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2Mat ∈ 𝐔[Fin 3]",
+    "statement_sha256": "1a606afe6894234b79e66a60102a34dd52730664d2bfbe4931e4db95d77a0ba2"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3_unitary": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17M3_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3Mat ∈ 𝐔[Fin 3]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17M3_unitary : QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3Mat ∈ 𝐔[Fin 3]",
+    "statement_sha256": "01f34d642ca53d950e36efe47b20d1ca480ea7da08bcdfb6ebd6ac721a184b36"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_norm_sq_real": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17_norm_sq_real : ∀ (r : ℝ), ‖↑r‖ ^ 2 = r ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17_norm_sq_real : ∀ (r : ℝ), ‖↑r‖ ^ 2 = r ^ 2",
+    "statement_sha256": "36ecd9a52df2fa5718dbd3a0fe44706848a69c062c590c92260aafd92e459b0c"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_overlap_M2_M3": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17_overlap_M2_M3 : QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 0 =\n    1 / 8 ∧\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 0 =\n      3 / 4 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 0 =\n        1 / 8 ∧\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 1 =\n          3 / 8 ∧\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 1 =\n            1 / 4 ∧\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 1 =\n              3 / 8 ∧\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 2 =\n                1 / 2 ∧\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 2 =\n                  0 ∧\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 2 =\n                  1 / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17_overlap_M2_M3 : QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 0 =\n    1 / 8 ∧\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 0 =\n      3 / 4 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 0 =\n        1 / 8 ∧\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 1 =\n          3 / 8 ∧\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 1 =\n            1 / 4 ∧\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 1 =\n              3 / 8 ∧\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 0 2 =\n                1 / 2 ∧\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 1 2 =\n                  0 ∧\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 2 2 =\n                  1 / 2",
+    "statement_sha256": "4bb198117579fb55c50917dac689d6565a50f95ec1a00fbda0ebe1ecf241bb46"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_overlap_M3_M1": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem eq17_overlap_M3_M1 : QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 0 =\n    1 / 4 ∧\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 0 =\n      3 / 4 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 0 =\n        0 ∧\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 1 =\n          3 / 4 ∧\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 1 =\n            1 / 4 ∧\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 1 =\n              0 ∧\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 2 =\n                0 ∧\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 2 =\n                  0 ∧\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 2 =\n                  1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem eq17_overlap_M3_M1 : QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 0 =\n    1 / 4 ∧\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 0 =\n      3 / 4 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 0 =\n        0 ∧\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 1 =\n          3 / 4 ∧\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 1 =\n            1 / 4 ∧\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 1 =\n              0 ∧\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 0 2 =\n                0 ∧\n              QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 1 2 =\n                  0 ∧\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3\n                    QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1 2 2 =\n                  1",
+    "statement_sha256": "25a871ce8ff1f716347d43d58cd04fc73ff04bc19aec7f5c1fd1bedf2323843d"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3_sq": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem halfSqrt3_sq : QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3 * QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3 =\n  3 / 4",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem halfSqrt3_sq : QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3 * QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3 =\n  3 / 4",
+    "statement_sha256": "a5299ca1d73493cdf5fdb81025ebfe5e1044b537675f036a9ccc784423c54ebe"
+  },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.inner_dephaseLeft_eq_of_isBlockDiag": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
     "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR",
@@ -28166,6 +28583,22 @@
     ],
     "statement": "theorem inner_dephaseLeft_eq_of_isBlockDiag : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (L : HermitianMat (dA × dB) ℂ),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.IsBlockDiag ↑L →\n    inner ℝ (↑(QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft ρ)) L = inner ℝ (↑ρ) L",
     "statement_sha256": "71c0b90dfd552a03425c0398f95d32d3233e8ee523e3b389654c6c17a5cb6470"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2_sq": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem invSqrt2_sq : QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2 * QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2 =\n  1 / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem invSqrt2_sq : QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2 * QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2 =\n  1 / 2",
+    "statement_sha256": "33a3f725042e60556dc676425e4ca7ca05c36767d37a8f9f9c8e1cc6a69dd009"
   },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.iterPinchLeft_le_weightedBasisTensor": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
@@ -28327,6 +28760,70 @@
     "statement": "theorem multiOverlapBound_le_one : ∀ {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Nonempty dA] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[dA]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us ≤ 1",
     "statement_sha256": "f0555db9211feccc9d12b548883ca1512302ba06e86d1dbf84eccdf90662e3d7"
   },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_le_pairMaxOverlap_eq16": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "**Eq. (16) of Liu–Mu–Fan (2015)**: For any `N = n + 2 ≥ 2` projective measurements,\n`b(Us) ≤ c(M₁, M₂) = max_{i,j} |⟨u¹_i | u²_j⟩|²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem multiOverlapBound_le_pairMaxOverlap_eq16 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us ≤\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "statement_sha256": "18af37296d4d618a0378db5e790cccd4ef0de64371849e2cf21fe9aaf0a0b4e0"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_pos": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem multiOverlapBound_pos : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[d]),\n  0 < QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem multiOverlapBound_pos : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[d]),\n  0 < QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us",
+    "statement_sha256": "1b9755e6783e870516c48807a91430c3e84aa32cec156dbb95dd7e639c1f8db1"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_qubit_eq_pairMaxOverlap": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "**Sec. II Qubit Remark (p. 3)**: In `d = 2`, `multiOverlapBound Us` collapses identically\nto the two-measurement overlap `pairMaxOverlap (Us 0) (Us 1)` for every `N ≥ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem multiOverlapBound_qubit_eq_pairMaxOverlap : ∀ {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[Fin 2]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us =\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "statement_sha256": "953833e6537636d9a3643d406ddaf862ef06424ab83d516cb7596cecb4955ada"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.neg_log_multiOverlapBound_ge_mu_eq16": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "**Eq. (16) Logarithmic Consequence**: `-log b(Us) ≥ -log c(M₁, M₂)` in both nats and bits,\nshowing that the Theorem 2 multi-measurement bound is always no less than the two-measurement\nMaassen–Uffink bound on `(M₁, M₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem neg_log_multiOverlapBound_ge_mu_eq16 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[d]),\n  -Real.log (QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)) ≤\n      -Real.log (QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us) ∧\n    -Real.log (QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)) / Real.log 2 ≤\n      -Real.log (QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound Us) / Real.log 2",
+    "statement_sha256": "bd7ac21c531c4d09e3fc24ff478e7983960996a45117b3a448a23fdfb816cebb"
+  },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapAbs_le_one": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
     "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR",
@@ -28358,6 +28855,22 @@
     ],
     "statement": "theorem overlapSq_le_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (U V : ↥𝐔[d]) (i j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V i j ≤ 1",
     "statement_sha256": "469e50c45ac264af40a333322da5d9e4f9f043c0f51105784d91c3b100803723"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_le_pairMaxOverlap": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem overlapSq_le_pairMaxOverlap : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]) (i j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V i j ≤\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem overlapSq_le_pairMaxOverlap : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]) (i j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V i j ≤\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V",
+    "statement_sha256": "607fac5b7458b28338c973022cfeb68c332de273952c452d07e93e68dd3a6809"
   },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_nonneg": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
@@ -28422,6 +28935,38 @@
     ],
     "statement": "theorem overlapSq_symm : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (U V : ↥𝐔[d]) (i j : d),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V i j =\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq V U j i",
     "statement_sha256": "d3947a6d202f504e6b1a63dcfe3048122cbc474a7e7e644cb2f05f4a6295fa17"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap_le_one": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem pairMaxOverlap_le_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem pairMaxOverlap_le_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V ≤ 1",
+    "statement_sha256": "c075df06c95918e4a03d3f1512220f90bb0505d7cd2f96f4baf912f24f15fa32"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap_pos": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem pairMaxOverlap_pos : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]),\n  0 < QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem pairMaxOverlap_pos : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U V : ↥𝐔[d]),\n  0 < QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap U V",
+    "statement_sha256": "6e07876be9b39620c3312c294c2efe28de4687c36769a5d4deda90259a6e31c8"
   },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeftCPTP_mono_M": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
@@ -28551,6 +29096,54 @@
     "statement": "theorem qRelativeEnt_ofUnitary : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (V : ↥𝐔[d]) (ρ σ : MState d),\n  𝐃((CPTPMap.ofUnitary V) ρ‖(CPTPMap.ofUnitary V) σ) = 𝐃(ρ‖σ)",
     "statement_sha256": "5cdcb57ed971a5bbccb6a2400a115f4bada7a08da44cc13c07453e5abfea0903"
   },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.qubit_chainWeight_eq_pairMaxOverlap": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem qubit_chainWeight_eq_pairMaxOverlap : ∀ {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[Fin 2]) (j : Fin 2),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j =\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem qubit_chainWeight_eq_pairMaxOverlap : ∀ {n : ℕ} (Us : Fin (n + 2) → ↥𝐔[Fin 2]) (j : Fin 2),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j =\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap (Us 0) (Us 1)",
+    "statement_sha256": "ac7b863340cef4b862b11db204beafe1175b5ec57593813f1ad18650999b347c"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.qubit_overlapSq_diag_eq": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem qubit_overlapSq_diag_eq : ∀ (U V : ↥𝐔[Fin 2]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 0 0 =\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 1 1 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 0 1 =\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 1 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem qubit_overlapSq_diag_eq : ∀ (U V : ↥𝐔[Fin 2]),\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 0 0 =\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 1 1 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 0 1 =\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq U V 1 0",
+    "statement_sha256": "e7baa64ebe80041005c988048a1bce001915a448b5d36e8525756fdea3659708"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.qutrit_eq17_strict_improvement": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "Exact computation of `multiOverlapBound ![eq17M2, eq17M3, eq17M1] = 21/32` and\npairwise maximum overlaps `c(M₁, M₂) = 1`, `c(M₁, M₃) = 1`, `c(M₂, M₃) = 3/4`,\nproving strict improvement `b = 21/32 < 3/4 = min_{i < j} c(M_i, M_j)` in `d = 3` (Eq. 17).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem qutrit_eq17_strict_improvement : QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound\n      ![QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2, QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3,\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1] =\n    21 / 32 ∧\n  QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n        QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 =\n      3 / 4 ∧\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1\n          QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2 =\n        1 ∧\n      QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1\n            QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3 =\n          1 ∧\n        -Real.log\n              (QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2\n                QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3) <\n          -Real.log\n              (QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound\n                ![QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2,\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3,\n                  QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1])",
+    "statement_sha256": "3c3d0f60f7779b355c37d7a1b78d47de934014330d72e3268f4882c0cc1892b7"
+  },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.relabel_prodPUnit_m": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
     "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR",
@@ -28582,6 +29175,22 @@
     ],
     "statement": "theorem star_leftUnitary : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (U : ↥𝐔[dA]),\n  star (QatlibQuantumInformation.Papers.MultiMeasEUR15.leftUnitary U) =\n    QatlibQuantumInformation.Papers.MultiMeasEUR15.leftUnitary (star U)",
     "statement_sha256": "feccf4cd44e4139217c369517677027af776b1a322d737b35833724b82ab2727"
+  },
+  "QatlibQuantumInformation.Papers.MultiMeasEUR15.sum_chainWeight_ge_one": {
+    "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/TwoMeasurementComparison.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison",
+    "note": "theorem sum_chainWeight_ge_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[d]),\n  1 ≤ ∑ j, QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MultiMeasEUR15"
+      }
+    ],
+    "statement": "theorem sum_chainWeight_ge_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] {n : ℕ} (Us : Fin (n + 1) → ↥𝐔[d]),\n  1 ≤ ∑ j, QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight Us j",
+    "statement_sha256": "185d149041a43cf0cb0b6bd87fae53353afbad23325d2c046786889563f9b858"
   },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_minEntropy_multi_eur_eq4": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",
@@ -37282,6 +37891,54 @@
     "statement": "theorem prob_sum_one : ∀ {d : ℕ} {ι : Type u_1} [inst : Fintype ι] (self : QatlibQuantumInformation.Papers.QCAssistUR19.StateEnsemble d ι),\n  ∑ j, self.prob j = 1",
     "statement_sha256": "5721dbb867514ed9653df697115f3695347b623036342635e6e4eb5a629dbf52"
   },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.alphaFig3_norm": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem alphaFig3_norm : ∀ {μ : ℝ}, 2 * μ ^ 2 ≤ 1 → ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaFig3 μ i‖ ^ 2 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem alphaFig3_norm : ∀ {μ : ℝ}, 2 * μ ^ 2 ≤ 1 → ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaFig3 μ i‖ ^ 2 = 1",
+    "statement_sha256": "1f787776be643fa68aaec886d2dab80cb061591929308f7237c9f5feb4b9fa55"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ_norm": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem alphaGHZ_norm : ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ i‖ ^ 2 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem alphaGHZ_norm : ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ i‖ ^ 2 = 1",
+    "statement_sha256": "56f3294e7b644fd287172f6d35c1adc80e752704a0d154cbc2810d55ae5a0db1"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd_norm": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem alphaProd_norm : ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd i‖ ^ 2 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem alphaProd_norm : ∑ i, ‖QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd i‖ ^ 2 = 1",
+    "statement_sha256": "05262db0929afe1e3281098e04dc3e2c8d579b26db644391e3c64c40005eed87"
+  },
   "QatlibQuantumInformation.Papers.QCAssistUR19.bell_maximal_prediction_zero_condVar": {
     "file": "QatlibQuantumInformation/Papers/QCAssistUR19/QuantumControlUR.lean",
     "module": "QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR",
@@ -37346,6 +38003,166 @@
     "statement": "theorem expVal_sum_smul : ∀ {d : ℕ} {ι : Type u_1} [inst : Fintype ι] (p : ι → ℝ) (ρs : ι → Matrix (Fin d) (Fin d) ℂ)\n  (Q : Matrix (Fin d) (Fin d) ℂ),\n  QatlibQuantumInformation.Papers.QCAssistUR19.expVal (∑ j, ↑(p j) • ρs j) Q =\n    ∑ j, p j * QatlibQuantumInformation.Papers.QCAssistUR19.expVal (ρs j) Q",
     "statement_sha256": "ca18a9fd5c0d51865fcd7609550ef6049b0e65413fdec5e2246c718b9c033911"
   },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2U_diagonalizes": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "Verify that the rows of `fig2U k` (conjugated) are exact eigenvectors of `fig2Obs k`:\n`U_k * Q_k * U_kᴴ` is diagonal for every `k ∈ {0, 1, 2, 3}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2U_diagonalizes : ∀ (k : Fin 4) (i j : Fin 2),\n  i ≠ j →\n    (QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k * QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs k *\n          (QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k).conjTranspose)\n        i j =\n      0",
+    "statement_sha256": "08f7c1c9bfd1fcab6063cc89f6e0a4470ffdf051a1cbc5a19195c734284ac5d8"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2U_unitary": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem fig2U_unitary : ∀ (k : Fin 4),\n  (QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k).conjTranspose *\n      QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2U_unitary : ∀ (k : Fin 4),\n  (QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k).conjTranspose *\n      QatlibQuantumInformation.Papers.QCAssistUR19.fig2U k =\n    1",
+    "statement_sha256": "a984e2a59815dd46d0cb1f1f5c70790ab632456b1afde5ca2963ae39994f9e97"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi2_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 2 (2-separable `|φ⟩_2 = (|000⟩+|111⟩)/√2 ⊗ |0⟩`)**: exactly 3 split MERLs:\n`L_0 = 6 > L_1 = 14 / 3 > L_2 = L_3 = 3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2_phi2_merls : have F :=\n  QatlibQuantumInformation.Papers.QCAssistUR19.fig2Filtration 3 QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ\n    QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ_norm;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 0 = 6 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 1 =\n      14 / 3 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 2 = 3 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 3 =\n          3 ∧\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 2 <\n            QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n              1 ∧\n          QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n              1 <\n            QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n              0",
+    "statement_sha256": "7f08d9b75c861d7899c5e658365f9b9d519536cfeb21d95a0cc88d1bbcb62aa6"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi3_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 2 (3-separable `|φ⟩_3 = (|00⟩+|11⟩)/√2 ⊗ |00⟩`)**: exactly 2 split MERLs:\n`L_0 = 6 > L_1 = L_2 = L_3 = 8 / 3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2_phi3_merls : have F :=\n  QatlibQuantumInformation.Papers.QCAssistUR19.fig2Filtration 2 QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ\n    QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ_norm;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 0 = 6 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 1 =\n      8 / 3 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 2 =\n        8 / 3 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 3 =\n          8 / 3 ∧\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 1 <\n          QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 0",
+    "statement_sha256": "b6cc56d0f85a2553b24e04177024f7bc87e4b0d6c5bcb023413847cf8f9ccb66"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi4_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 2 (4-separable `|φ⟩_4 = |0000⟩`)**: all 4 MERLs collapse to `4`:\n`L_0 = L_1 = L_2 = L_3 = 4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2_phi4_merls : have F :=\n  QatlibQuantumInformation.Papers.QCAssistUR19.fig2Filtration 1 QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd\n    QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd_norm;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 0 = 4 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 1 = 4 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 2 = 4 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 3 = 4",
+    "statement_sha256": "5cbdbb270d46efe311c14dd8d84ed814c95cf684572ffe07c25deeaec2aa5eb1"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phie_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 2 (genuinely multipartite entangled `|φ⟩_e = (|0000⟩+|1111⟩)/√2`)**: all 4 MERLs\nstrictly split: `L_0 = 6 > L_1 = 14 / 3 > L_2 = 9 / 2 > L_3` (certified `L_3 ≤ 5 / 2 ≤ 3`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig2_phie_merls : have F :=\n  QatlibQuantumInformation.Papers.QCAssistUR19.fig2Filtration 4 QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ\n    QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ_norm;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 0 = 6 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 1 =\n      14 / 3 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 2 =\n        9 / 2 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 3 ≤\n          3 ∧\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0 3 <\n            QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n              2 ∧\n          QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n                2 <\n              QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs\n                L0 1 ∧\n            QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs L0\n                1 <\n              QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig2Obs\n                L0 0",
+    "statement_sha256": "5c3c05745f7a3ef9059259ea96e7d4ee8da0d5730c7c3dcc768c1ae16a4b698c"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig3U_unitary": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem fig3U_unitary : ∀ (k : Fin 4),\n  (QatlibQuantumInformation.Papers.QCAssistUR19.fig3U k).conjTranspose *\n      QatlibQuantumInformation.Papers.QCAssistUR19.fig3U k =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig3U_unitary : ∀ (k : Fin 4),\n  (QatlibQuantumInformation.Papers.QCAssistUR19.fig3U k).conjTranspose *\n      QatlibQuantumInformation.Papers.QCAssistUR19.fig3U k =\n    1",
+    "statement_sha256": "5c344bb2def3f8f020258a8f82cee1c152ef30e0e4a9406c27418e1affb1d087"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_ghz_333_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 3 (`μ = 1 / √3`, ideal `(3,3,3)` qutrit GHZ state)**: with ONLY `K = 4` incompatible\nobservables (`J_x, J_y, J_z, J_x + J_y + J_z`), all 3 MERLs strictly split:\n`L_0 = 4 > L_1 = 28 / 9 > L_2` (certified step-2 drop `L_1 - L_2 ≥ 1 / 54 > 0` via outcome `![0, 2]` of `J_4`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig3_ghz_333_merls : let μ := 1 / QatlibQuantumInformation.Papers.QCAssistUR19.s3R;\nhave hμ := QatlibQuantumInformation.Papers.QCAssistUR19.fig3_ghz_333_merls._proof_1;\nhave F := QatlibQuantumInformation.Papers.QCAssistUR19.fig3Filtration hμ;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 0 = 4 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 =\n      28 / 9 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 2 ≤\n        28 / 9 - 1 / 54 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 2 <\n          QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0\n            1 ∧\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 <\n          QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 0",
+    "statement_sha256": "d21990d1e2cf64dbe2457289292aff7b0c510df226ca29cf3f0245003502971f"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_rank2_332_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 3 (`μ = 1 / √2`, `(3,3,2)`-type entangled rank-2 qutrit GHZ boundary `(|000⟩ - |-1,-1,-1⟩)/√2`)**:\nwith ONLY `K = 4` incompatible observables, all 3 MERLs strictly split:\n`L_0 = 7 / 2 > L_1 > L_2` (certifying genuine multipartite entanglement on the `(3,3,2)`-type\nsubspace without tomographic reconstruction!).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig3_rank2_332_merls : let μ := 1 / √2;\nhave hμ := QatlibQuantumInformation.Papers.QCAssistUR19.fig3_rank2_332_merls._proof_1;\nhave F := QatlibQuantumInformation.Papers.QCAssistUR19.fig3Filtration hμ;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 0 = 7 / 2 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 ≤\n      7 / 2 - 1 / 4 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 2 <\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 ∧\n      QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 <\n        QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 0",
+    "statement_sha256": "4372171a0c8129d4ccfe43095fc890a3b9fd698b20d3c9b3dfc76032e05ff359"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_separable_mu0_merls": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Fig. 3 (`μ = 0`, separable state `|+1,+1,+1⟩`)**: all 3 MERLs collapse to `2`\n(`L_0 = L_1 = L_2 = 2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem fig3_separable_mu0_merls : have hμ := QatlibQuantumInformation.Papers.QCAssistUR19.fig3_separable_mu0_merls._proof_1;\nhave F := QatlibQuantumInformation.Papers.QCAssistUR19.fig3Filtration hμ 1;\nhave L0 :=\n  ∑ k,\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0\n      (QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs k);\nQatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 0 = 2 ∧\n  QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 1 = 2 ∧\n    QatlibQuantumInformation.Papers.QCAssistUR19.merl F QatlibQuantumInformation.Papers.QCAssistUR19.fig3Obs L0 2 = 2",
+    "statement_sha256": "3a4e0812a88dd675fc1040f83ba20897e14f543cc227bbc923346504ec99e37d"
+  },
   "QatlibQuantumInformation.Papers.QCAssistUR19.filtStepGain_nonneg": {
     "file": "QatlibQuantumInformation/Papers/QCAssistUR19/QuantumControlUR.lean",
     "module": "QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR",
@@ -37393,6 +38210,38 @@
     ],
     "statement": "theorem filt_telescoping_variance : ∀ {d N : ℕ} (F : QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration d N) (Q : Matrix (Fin d) (Fin d) ℂ)\n  (m : Fin (N + 1)),\n  QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar F m Q =\n    QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar F 0 Q -\n      ∑ n with ↑n < ↑m, QatlibQuantumInformation.Papers.QCAssistUR19.filtStepGain F n Q",
     "statement_sha256": "a178f93ac4ac415612736c58721a419c73279eef8492bceb3a1dbe141aad872f"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.ghzProb_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem ghzProb_nonneg : ∀ {d : ℕ} [inst : NeZero d] (k_ent : ℕ) (α : Fin d → ℂ) (U : Matrix (Fin d) (Fin d) ℂ) (m : ℕ) (ω : Fin m → Fin d),\n  0 ≤ QatlibQuantumInformation.Papers.QCAssistUR19.ghzProb k_ent α U m ω",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem ghzProb_nonneg : ∀ {d : ℕ} [inst : NeZero d] (k_ent : ℕ) (α : Fin d → ℂ) (U : Matrix (Fin d) (Fin d) ℂ) (m : ℕ) (ω : Fin m → Fin d),\n  0 ≤ QatlibQuantumInformation.Papers.QCAssistUR19.ghzProb k_ent α U m ω",
+    "statement_sha256": "a5d4c66b30ba8543c99234c8d981eb95e1e41e0e652323064f5515b252344689"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.ghzProdWt_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "theorem ghzProdWt_nonneg : ∀ {d : ℕ} [inst : NeZero d] (k_ent : ℕ) (U : Matrix (Fin d) (Fin d) ℂ) (m : ℕ) (ω : Fin m → Fin d),\n  0 ≤ QatlibQuantumInformation.Papers.QCAssistUR19.ghzProdWt k_ent U m ω",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem ghzProdWt_nonneg : ∀ {d : ℕ} [inst : NeZero d] (k_ent : ℕ) (U : Matrix (Fin d) (Fin d) ℂ) (m : ℕ) (ω : Fin m → Fin d),\n  0 ≤ QatlibQuantumInformation.Papers.QCAssistUR19.ghzProdWt k_ent U m ω",
+    "statement_sha256": "c2b0c3cfa2bb20aacb66ed183eb923ce0512db14a8168586fbdea52fc62aba41"
   },
   "QatlibQuantumInformation.Papers.QCAssistUR19.law_of_total_variance": {
     "file": "QatlibQuantumInformation/Papers/QCAssistUR19/QuantumControlUR.lean",
@@ -37521,6 +38370,22 @@
     ],
     "statement": "theorem quantum_control_ur_eq5 : ∀ {d N K : ℕ} (F : Fin K → QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration d N)\n  (Q : Fin K → Matrix (Fin d) (Fin d) ℂ) {L_tra : ℝ},\n  L_tra ≤ ∑ k, QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) 0 (Q k) →\n    L_tra - ∑ k, ∑ n, QatlibQuantumInformation.Papers.QCAssistUR19.filtStepGain (F k) n (Q k) ≤\n      ∑ k, QatlibQuantumInformation.Papers.QCAssistUR19.filtCondVar (F k) (Fin.last N) (Q k)",
     "statement_sha256": "4f9b23cf2da1a49e3925ce38f759450f14229cfa30f75c1a633a4ec22f463f5a"
+  },
+  "QatlibQuantumInformation.Papers.QCAssistUR19.schmidtGHZ_independent_tail": {
+    "file": "QatlibQuantumInformation/Papers/QCAssistUR19/GHZResolutionWitness.lean",
+    "module": "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
+    "note": "**Exact Collapse of Unentangled Controls**: whenever `n ≥ k_ent - 1` (control `C_{n+1}` is\nin a product state `|0⟩` with the preceding parties), every positive-probability outcome preserves\nthe conditional reduced state on `S_1`, hence `L_{n+1} = L_n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QCAssistUR19"
+      }
+    ],
+    "statement": "theorem schmidtGHZ_independent_tail : ∀ {d : ℕ} [inst : NeZero d] (N k_ent : ℕ) (α : Fin d → ℂ),\n  ∑ i, ‖α i‖ ^ 2 = 1 →\n    ∀ (U : Matrix (Fin d) (Fin d) ℂ),\n      U.conjTranspose * U = 1 →\n        ∀ (n : Fin N),\n          k_ent - 1 ≤ ↑n →\n            ∀ (ω' : Fin (↑n + 1) → Fin d),\n              0 < QatlibQuantumInformation.Papers.QCAssistUR19.ghzProb k_ent α U (↑n + 1) ω' →\n                QatlibQuantumInformation.Papers.QCAssistUR19.ghzNormState k_ent α U (↑n + 1) ω' =\n                  QatlibQuantumInformation.Papers.QCAssistUR19.ghzNormState k_ent α U ↑n fun j => ω' j.castSucc",
+    "statement_sha256": "4b19b17bc9beb6cb099ffda93f08350bb3bbb9cca1ad1adb7f50b93dceb3315a"
   },
   "QatlibQuantumInformation.Papers.QCAssistUR19.sum_outcomeProb_eq_one": {
     "file": "QatlibQuantumInformation/Papers/QCAssistUR19/QuantumControlUR.lean",

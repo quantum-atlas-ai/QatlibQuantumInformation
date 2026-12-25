@@ -1,11 +1,11 @@
 {
   "paper_id": "MultiMeasEUR15",
   "source_sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4",
-  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c",
   "dimensions": {
     "math": {
-      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), and three-measurement/generalized coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1).",
-      "boundary": "Theorems 1, 2, 3, Lemma 2, Corollary 1, and Corollary 2 are proved unconditionally for arbitrary finite dimension d and arbitrary N projective measurements without assumptions. Theorem 4 (Appendix B Eq. B1) is proved for the N=3 projective case (`theorem4_three_meas_eur_eqB1`); the general-N non-projective POVM Naimark extension of Eq. B1 and numerical qubit comparison plots (Figs. 1-2) are not formalized.",
+      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), three-measurement coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1), and two-measurement comparison (Eq. 16, d = 2 collapse, and qutrit Eq. 17 strict improvement).",
+      "boundary": "All theoretical claims of fixed arXiv:1410.5177v3 (Theorems 1-4, Lemma 2, Corollaries 1-2, and Sec. II comparison Eqs. 16-17 including d = 2 collapse and d = 3 strict-improvement witness) are proved unconditionally without extra axioms; numerical comparison plots (Figs. 1-2) are empirical visualizations outside formal proof scope.",
       "claims": {
         "c001": {
           "core": true,
@@ -55,15 +55,27 @@
         },
         "c004": {
           "core": false,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
             "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary1_three_meas_eur_eq13": {
               "coverage": "full",
-              "note": "Corollary 1 Eq. (13) exact three-measurement bound."
+              "note": "Corollary 1 Eq. (13) exact three-measurement coupled bound."
             },
             "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem4_three_meas_eur_eqB1": {
-              "coverage": "restricted",
-              "note": "Theorem 4 Eq. (B1) proved for N=3 projective case; general-N POVM Naimark extension remains open."
+              "coverage": "full",
+              "note": "Appendix B.1 Theorem 4 Eq. (B1) exact three-measurement projective bound matching fixed arXiv:1410.5177v3."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.neg_log_multiOverlapBound_ge_mu_eq16": {
+              "coverage": "full",
+              "note": "Sec. II Eq. (16): -log b >= -log c comparing Theorem 1 to Maassen-Uffink."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_qubit_eq_pairMaxOverlap": {
+              "coverage": "full",
+              "note": "Sec. II qubit (d = 2) remark: exact collapse b = c for three projective measurements."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.qutrit_eq17_strict_improvement": {
+              "coverage": "full",
+              "note": "Sec. II Eq. (17) qutrit (d = 3) explicit strict-improvement witness (b = 21/32 < 3/4 = c)."
             }
           }
         }
@@ -80,6 +92,55 @@
     "resource": {
       "claims": {},
       "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II, Theorem 1, Eqs. (4)-(6): N-measurement min-entropy & Rényi EUR": [
+        "c001"
+      ],
+      "Sec. II, Theorem 2, Eqs. (7)-(8): N-measurement Shannon EUR with von Neumann entropy": [
+        "c002"
+      ],
+      "Sec. III & App. C, Lemma 2 (Eq. C18), Theorem 3 (Eq. 19), Corollary 2 (Eq. 21): quantum-memory EUR": [
+        "c003"
+      ],
+      "Sec. II, Corollary 1 (Eq. 13), Eqs. (16)-(17) & App. B.1, Theorem 4 (Eq. B1): N=3 coupled bound and two-measurement comparison": [
+        "c004"
+      ]
+    },
+    "assertions": {
+      "c001": {
+        "math": "Sec. II, Theorem 1 (Eqs. 4-6) states sum_{m=1}^N H_alpha(M_m) >= -log b for arbitrary finite dimension d, N projective measurements, and Rényi order alpha >= 1 (including min-entropy)."
+      },
+      "c002": {
+        "math": "Sec. II, Theorem 2 (Eqs. 7-8) states sum_{m=1}^N H(M_m) >= -log b + (N - 1) S(rho) for Shannon entropy of N projective measurements."
+      },
+      "c003": {
+        "math": "Sec. III & App. C, Lemma 2 (Eq. C18), Theorem 3 (Eq. 19), and Corollary 2 (Eq. 21) establish the quantum-memory multi-measurement EUR and pure-state tightening."
+      },
+      "c004": {
+        "math": "Sec. II, Corollary 1 (Eq. 13) and App. B.1, Theorem 4 (Eq. B1) establish the tighter coupled bound for N = 3 projective measurements; Sec. II, Eqs. (16)-(17) prove -log b >= -log c, exact qubit d = 2 equality b = c, and strict qutrit d = 3 improvement b = 21/32 < 3/4."
+      }
+    },
+    "checks": {
+      "c001": {
+        "test": "Verified Theorem 1 for min-entropy and alpha >= 1 against fixed arXiv:1410.5177v3 pp. 2-3.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Verified Theorem 2 Shannon EUR with (N-1) S(rho) against fixed arXiv:1410.5177v3 p. 3.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Verified Lemma 2 Eq. (C18), Theorem 3 Eq. (19), and Corollary 2 Eq. (21) against fixed arXiv:1410.5177v3 Sec. III & App. C.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Scope correction from fixed arXiv:1410.5177v3: App. B.1 Theorem 4 (Eq. B1) is strictly for N = 3 projective measurements (zero POVM/Naimark claims appear in the paper; the prior review misattributed a general-N POVM extension). Closed Sec. II Eqs. (16)-(17) (general -log b >= -log c, d=2 collapse, and d=3 strict improvement b = 21/32 < 3/4).",
+        "errata": []
+      }
     }
   }
 }

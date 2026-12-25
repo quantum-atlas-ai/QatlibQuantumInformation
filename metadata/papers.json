@@ -745,10 +745,11 @@
     "file": "metadata/papers/JointLocMeas11.json",
     "modules": [
       "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+      "QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples",
       "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge"
     ],
-    "supplemental_results": 2,
-    "theorems": 54,
+    "supplemental_results": 3,
+    "theorems": 73,
     "title": "Uncertainty Relations for Joint Localizability and Joint Measurability in Finite-Dimensional Systems",
     "year": "2011"
   },
@@ -962,10 +963,11 @@
     "doi": "10.1103/physreva.91.042133",
     "file": "metadata/papers/MultiMeasEUR15.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR"
+      "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR",
+      "QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison"
     ],
     "supplemental_results": 0,
-    "theorems": 49,
+    "theorems": 69,
     "title": "Entropic uncertainty relations for multiple measurements",
     "year": "2015"
   },
@@ -1274,10 +1276,11 @@
     "doi": "10.1002/andp.202100014",
     "file": "metadata/papers/QCAssistUR19.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness",
       "QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR"
     ],
     "supplemental_results": 0,
-    "theorems": 25,
+    "theorems": 41,
     "title": "Multiparticle Entanglement Resolution Analyzer based on Quantum-Control-Assisted Uncertainty Relation",
     "year": "2019"
   },

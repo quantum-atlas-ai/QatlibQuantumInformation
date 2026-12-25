@@ -1,11 +1,11 @@
 {
   "paper_id": "JointLocMeas11",
   "source_sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8",
-  "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c",
   "dimensions": {
     "math": {
       "target": "Remote-state-preparation bridge between error bar width and overall width (Theorem 1), Landau-Pollak ball-cardinality bounds and examples (Theorem 2, Examples 1-3), Werner geometric distance bounds (Proposition 1, Theorem 3), l_infinity-distance bounds (Theorem 4, Corollary 1), and the C^3 joint-localizability-without-joint-measurability counterexample (Sec. V).",
-      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2 (both joint localizability and joint measurability ball-cardinality bounds), Example 1 (qubit Z/X min-fidelity sum <= 1 + 1/sqrt(2)), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample without extra axioms. Explicit instantiations of Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j systems) remain outside current coverage.",
+      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2, Example 1 (qubit Z/X), Example 3 (N-qubit Z/X Hamming-entropy localizability and measurability bounds), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample unconditionally. Claim c002 remains Grade B (substantial) due to confirmed counterexample erratum e001 on the literal printed Example 2 torus metric and 4 W_1 W_2 / N bound; the repaired Example 2 bound (2 W_1 + 1)(2 W_2 + 1) / N is proved separately in supplemental result s003.",
       "claims": {
         "c001": {
           "core": true,
@@ -42,12 +42,24 @@
               "note": "Proves Theorem 2(ii) ball-cardinality bound for joint measurability."
             },
             "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum": {
-              "coverage": "restricted",
-              "note": "Instantiates Theorem 2 on qubit Z/X (Example 1); Examples 2 and 3 (Weyl-Heisenberg and spin-j) are not individually instantiated."
+              "coverage": "full",
+              "note": "Instantiates Theorem 2 on qubit Z/X (Example 1)."
             },
             "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZX_overlap": {
               "coverage": "partial_support",
               "note": "Computes the qubit Z/X overlap 1/2 in Example 1."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_localizability": {
+              "coverage": "full",
+              "note": "Instantiates Theorem 2 on N-qubit Z/X under Hamming metric (Example 3, localizability)."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_measurability": {
+              "coverage": "full",
+              "note": "Instantiates Theorem 2 on N-qubit Z/X under Hamming metric (Example 3, measurability)."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.hammingBall_card_le_pow_binEntropy": {
+              "coverage": "partial_support",
+              "note": "Proves Hamming ball binary-entropy upper bound used in Example 3."
             }
           }
         },
@@ -102,6 +114,67 @@
     "resource": {
       "claims": {},
       "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II-III, Theorem 1, Eqs. (4)-(10): remote-state-preparation width bridge": [
+        "c001"
+      ],
+      "Sec. III, Theorem 2 & Examples 1-3: Landau-Pollak ball-cardinality bounds on qubit, discrete torus, and N-qubit systems": [
+        "c002"
+      ],
+      "Sec. IV.A, Proposition 1 & Theorem 3: Werner geometric-distance joint-measurability bounds": [
+        "c003"
+      ],
+      "Sec. IV.B, Theorem 4 & Corollary 1: l_infinity-distance joint-measurability bounds": [
+        "c004"
+      ],
+      "Sec. V: C^3 converse counterexample (jointly localizable but not jointly measurable)": [
+        "c005"
+      ]
+    },
+    "assertions": {
+      "c001": {
+        "math": "Sec. II-III, Theorem 1 (Eqs. 4-10) bridges error bar widths W_{eps_1}(M_1, A), W_{eps_2}(M_2, B) to overall widths W_{eps_1+eps_2}(rho^A), W_{eps_1+eps_2}(rho^B)."
+      },
+      "c002": {
+        "math": "Sec. III, Theorem 2 proves Landau-Pollak ball-cardinality uncertainty bounds for joint localizability and measurability, instantiated in Example 1 (qubit Z/X), Example 2 (discrete torus Z_N Weyl-Heisenberg; erratum e001 refutes printed formula), and Example 3 (N-qubit Z/X Hamming-entropy bound)."
+      },
+      "c003": {
+        "math": "Sec. IV.A, Proposition 1 & Theorem 3 lower-bound Werner geometric distances D_W(M_1, A), D_W(M_2, B) via overall widths."
+      },
+      "c004": {
+        "math": "Sec. IV.B, Theorem 4 & Corollary 1 lower-bound l_infinity distances via localization error and overlap 1 - c."
+      },
+      "c005": {
+        "math": "Sec. V constructs two 3-outcome PVMs on C^3 sharing sharp eigenstate |0> that admit no joint POVM."
+      }
+    },
+    "checks": {
+      "c001": {
+        "test": "Verified Theorem 1 Eq. (8) witness and width bridge against fixed arXiv:1104.2096v2 pp. 2-4.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Corrected c002 statement (Example 3 in fixed PDF p. 5 is N-qubit Hamming distance, not spin-j) and proved Example 3 unconditionally. Auditing Example 2 (p. 5) revealed confirmed counterexample erratum e001 (asymmetric printed metric and missing +1 ball-center term causing 4 W_1 W_2 / N = 0 < (1 - eps_1 - eps_2)^2); proved both counterexamples and the repaired bound (2 W_1 + 1)(2 W_2 + 1) / N in s003.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c003": {
+        "test": "Verified Proposition 1 and Theorem 3 against fixed arXiv:1104.2096v2 Sec. IV.A.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Verified Theorem 4 and Corollary 1 against fixed arXiv:1104.2096v2 Sec. IV.B.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Verified Sec. V C^3 converse counterexample against fixed arXiv:1104.2096v2 pp. 8-9.",
+        "errata": []
+      }
     }
   }
 }

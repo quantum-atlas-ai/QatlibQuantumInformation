@@ -9,7 +9,7 @@
   "arxiv_id": "1104.2096",
   "doi": "10.1063/1.3614503",
   "venue": "J. Math. Phys. 52, 072105",
-  "summary": "Connects joint localizability (Busch-Pearson overall width W_epsilon(rho^A)) and approximate joint measurability (error bar width W_epsilon(M_1, A)) for arbitrary pairs of finite-dimensional projection-valued measures on finite metric spaces. Proves Theorem 1 via remote state preparation and weighted averaging, derives Landau-Pollak ball-cardinality uncertainty bounds for both joint localizability and joint measurability (Theorem 2, instantiated on qubit Z/X in Example 1), proves Werner geometric-distance bounds (Proposition 1 and Theorem 3) and l_infinity-distance bounds (Theorem 4 and Corollary 1), and constructs a 3-dimensional counterexample (Sec. V) of two PVMs that are jointly sharply localizable yet not jointly measurable.",
+  "summary": "Connects joint localizability (Busch-Pearson overall width W_epsilon(rho^A)) and approximate joint measurability (error bar width W_epsilon(M_1, A)) for arbitrary pairs of finite-dimensional projection-valued measures on finite metric spaces. Proves Theorem 1 via remote state preparation and weighted averaging, derives Landau-Pollak ball-cardinality uncertainty bounds for both joint localizability and joint measurability (Theorem 2, instantiated on qubit Z/X in Example 1 and N-qubit Z/X under Hamming distance with binary-entropy ball volume bounds in Example 3), proves repaired discrete-torus Weyl-Heisenberg bounds while certifying erratum e001 on the printed Example 2 metric formula and vanishing 4 W_1 W_2 / N bound, proves Werner geometric-distance bounds (Proposition 1 and Theorem 3) and l_infinity-distance bounds (Theorem 4 and Corollary 1), and constructs the 3-dimensional converse counterexample (Sec. V).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/1104.2096v2",
@@ -28,7 +28,7 @@
     {
       "id": "c002",
       "locator": "Sec. III, Theorem 2 & Examples 1-3, Eqs. (11)-(16), pp. 4-6",
-      "statement": "Via the Landau-Pollak inequality for projections, for any pair of PVMs A, B with uniform overlap bound c >= Tr(A_x B_y), both overall widths (joint localizability) and error bar widths (joint measurability) satisfy (1 - epsilon_1 - epsilon_2)^2 <= c * |O(x, w_1)| * |O(y, w_2)|, instantiated on qubit Z/X (Example 1, yielding min_z Tr(|z><z| M_{1,z}) + min_x Tr(|x><x| M_{2,x}) <= 1 + 1/sqrt(2)), discrete Weyl-Heisenberg bases (Example 2), and spin-j observables (Example 3).",
+      "statement": "Via the Landau-Pollak inequality for projections, for any pair of PVMs A, B with uniform overlap bound c >= Tr(A_x B_y), both overall widths (joint localizability) and error bar widths (joint measurability) satisfy (1 - epsilon_1 - epsilon_2)^2 <= c * |O(x, w_1)| * |O(y, w_2)|, instantiated on qubit Z/X (Example 1, yielding min_z Tr(|z><z| M_{1,z}) + min_x Tr(|x><x| M_{2,x}) <= 1 + 1/sqrt(2)), discrete torus Z_N Weyl-Heisenberg bases (Example 2, where erratum e001 refutes the printed asymmetric metric and vanishing 4 W_1 W_2 / N bound; repaired in s003 to (2 W_1 + 1)(2 W_2 + 1) / N), and N-qubit Z/X bases under Hamming distance (Example 3).",
       "aspects": [
         "math"
       ]
@@ -395,6 +395,124 @@
       "claims": [],
       "supplemental": "s002",
       "note": "Hermiticity witness for C^3 projector |-_{12}><-_{12}|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_localizability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Example 3 (Sec. III, p. 5) N-qubit Z/X joint localizability Hamming-entropy uncertainty bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_measurability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Example 3 (Sec. III, p. 5) N-qubit Z/X joint measurability Hamming-entropy uncertainty bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.hammingBall_card_le_pow_binEntropy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the binary-entropy upper bound |B_H(x, r)| <= 2^{N h(r/N)} for Hamming balls (r <= N/2) used in Example 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZX_overlap",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes exact N-qubit Z/X PVM overlap Re Tr(Z_x X_y) = 2^{-N} in Example 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZMat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for N-qubit computational basis projector."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitZPVM_isPVM",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Verifies that nQubitZPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXMat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for N-qubit Hadamard basis projector."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.nQubitXPVM_isPVM",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Verifies that nQubitXPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_bound_counterexample",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Certifies erratum e001: printed Example 2 bound 4 W_1 W_2 / N vanishes at w = 0 while (1 - eps_1 - eps_2)^2 > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_metric_asymmetric",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Certifies erratum e001: printed Example 2 metric d(x, y) = min{|x-y|, N - x + y} is asymmetric at N = 4, x = 0, y = 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_torus_localizability_repaired",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Proves the repaired Example 2 discrete-torus localizability bound (1 - eps_1 - eps_2)^2 <= (2 W_1 + 1)(2 W_2 + 1) / N."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_torus_measurability_repaired",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Proves the repaired Example 2 discrete-torus measurability bound (1 - eps_1 - eps_2)^2 <= (2 W_1 + 1)(2 W_2 + 1) / N."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusMetric_ball_card_le",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Closed torus metric ball cardinality bound |O(x, w)| <= 2 w + 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusQP_overlap",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Computes exact discrete-torus Weyl Q/P overlap Re Tr(Q_x P_y) = 1/N."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusQMat_herm",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Hermiticity witness for discrete-torus position projector Q_x."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusQPVM_isPVM",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Verifies that torusQPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusPMat_herm",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Hermiticity witness for discrete-torus momentum projector P_y."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.torusPPVM_isPVM",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Verifies that torusPPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.weyl_commutation",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Proves the discrete Weyl commutation relation U V = exp(2 pi i / N) V U on C^N."
     }
   ],
   "supplemental_results": [
@@ -407,13 +525,52 @@
     },
     {
       "id": "s002",
-      "statement": "Explicit qubit (C^2) and qutrit (C^3) Hermiticity and PVM verification lemmas backing Example 1 and the Section V converse counterexample.",
+      "statement": "Explicit qubit (C^2), qutrit (C^3), and N-qubit ((Fin N -> Bool)) Hermiticity and PVM verification lemmas backing Example 1, Example 3, and the Section V converse counterexample.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Discrete torus Z_N Weyl-Heisenberg commutation, repaired Example 2 localizability and measurability bounds (1 - eps_1 - eps_2)^2 <= (2 W_1 + 1)(2 W_2 + 1) / N, and Lean counterexample witnesses certifying erratum e001 (asymmetric printed metric and vanishing 4 W_1 W_2 / N bound at w = 0).",
       "aspects": [
         "math"
       ]
     }
   ],
-  "errata": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "In Sec. III Example 2 (p. 5), the printed discrete-torus distance min{|x - y|, N - x + y} is asymmetric whenever x != y (e.g. N = 4, x = 0, y = 3 gives d(0,3) = 3 vs d(3,0) = 1), and the printed uncertainty bounds (1 - epsilon_1 - epsilon_2)^2 <= (4 / N) W_{epsilon_1} W_{epsilon_2} drop the '+1' center term from the closed ball cardinality 2*floor(w) + 1: for any sharp eigenstate (W_{epsilon_1} = 0) with epsilon_1 + epsilon_2 < 1, the RHS vanishes while the LHS is strictly positive. The repaired bound (proved in s003) is (1 - epsilon_1 - epsilon_2)^2 <= (2 W_{epsilon_1} + 1)(2 W_{epsilon_2} + 1) / N.",
+      "source": {
+        "locator": "Sec. III, Example 2, p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1104.2096v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At N = 4, d_printed(0, 3) = min(3, 7) = 3 != 1 = min(3, 1) = d_printed(3, 0); for any N >= 2, pure position eigenstate |0><0| with epsilon_1 = epsilon_2 = 0 has W_0(rho^Q) = 0, making (4/N) W_0(rho^Q) W_0(rho^P) = 0 < 1 = (1 - 0 - 0)^2."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_bound_counterexample",
+          "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example2_printed_metric_asymmetric",
+          "file": "QatlibQuantumInformation/Papers/JointLocMeas11/TorusAndNQubitExamples.lean"
+        }
+      ]
+    }
+  ],
   "relations": [
     {
       "target": "POVM",
@@ -426,7 +583,7 @@
     "math": {
       "rank": "B",
       "target": "Remote-state-preparation bridge between error bar width and overall width (Theorem 1), Landau-Pollak ball-cardinality bounds and examples (Theorem 2, Examples 1-3), Werner geometric distance bounds (Proposition 1, Theorem 3), l_infinity-distance bounds (Theorem 4, Corollary 1), and the C^3 joint-localizability-without-joint-measurability counterexample (Sec. V).",
-      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2 (both joint localizability and joint measurability ball-cardinality bounds), Example 1 (qubit Z/X min-fidelity sum <= 1 + 1/sqrt(2)), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample without extra axioms. Explicit instantiations of Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j systems) remain outside current coverage.",
+      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2, Example 1 (qubit Z/X), Example 3 (N-qubit Z/X Hamming-entropy localizability and measurability bounds), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample unconditionally. Claim c002 remains Grade B (substantial) due to confirmed counterexample erratum e001 on the literal printed Example 2 torus metric and 4 W_1 W_2 / N bound; the repaired Example 2 bound (2 W_1 + 1)(2 W_2 + 1) / N is proved separately in supplemental result s003.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.corollary1_linf_overlap_bound",
@@ -435,8 +592,23 @@
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum",
-          "coverage": "restricted",
-          "note": "Instantiates Theorem 2 on qubit Z/X (Example 1); Examples 2 and 3 (Weyl-Heisenberg and spin-j) are not individually instantiated."
+          "coverage": "full",
+          "note": "Instantiates Theorem 2 on qubit Z/X (Example 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_localizability",
+          "coverage": "full",
+          "note": "Instantiates Theorem 2 on N-qubit Z/X under Hamming metric (Example 3, localizability)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example3_nQubit_measurability",
+          "coverage": "full",
+          "note": "Instantiates Theorem 2 on N-qubit Z/X under Hamming metric (Example 3, measurability)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.hammingBall_card_le_pow_binEntropy",
+          "coverage": "partial_support",
+          "note": "Proves Hamming ball binary-entropy upper bound used in Example 3."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_general",
@@ -510,7 +682,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
-    "note": "Theorems 1, 2, 3, 4, Proposition 1, Corollary 1, Example 1, and the Sec. V C^3 converse counterexample of arXiv:1104.2096v2 are formally proved on finite metric spaces without extra axioms; Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j) remain outside coverage."
+    "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c"
   }
 }

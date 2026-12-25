@@ -11,7 +11,7 @@
   "arxiv_id": "1410.5177",
   "doi": "10.1103/physreva.91.042133",
   "venue": "Physical Review A 91, 042133 (2015); arXiv:1410.5177v3",
-  "summary": "Unconditionally proves entropic uncertainty relations for arbitrary N projective measurements both without and with quantum memory: Theorem 1 (Eq. 4) for min-entropy and Rényi entropies via the mixed-state pair overlap bound (Eq. 6), Lemma 2 (Eq. C18) establishing the bipartite relative-entropy pinching chain via complete positivity of basis dephasing and monotonicity of quantum relative entropy, Theorem 3 (Eq. 19) for N measurements with quantum memory, Theorem 2 (Eqs. 7-8) for N-measurement Shannon entropy including eigenstate mixing entropy, Corollary 2 (Eq. 21) pure-state Stinespring tightening, and Corollary 1 (Eq. 13) / Theorem 4 (Eq. B1) for N=3 measurements.",
+  "summary": "Unconditionally proves entropic uncertainty relations for arbitrary N projective measurements both without and with quantum memory: Theorem 1 (Eq. 4) for min-entropy and Rényi entropies via the mixed-state pair overlap bound (Eq. 6), Lemma 2 (Eq. C18) establishing the bipartite relative-entropy pinching chain via complete positivity of basis dephasing and monotonicity of quantum relative entropy, Theorem 3 (Eq. 19) for N measurements with quantum memory, Theorem 2 (Eqs. 7-8) for N-measurement Shannon entropy including eigenstate mixing entropy, Corollary 2 (Eq. 21) pure-state Stinespring tightening, Corollary 1 (Eq. 13) and Theorem 4 (Eq. B1) for N = 3 projective measurements, and the Sec. II two-measurement comparison proving -log b >= -log c (Eq. 16), qubit d = 2 equality with Maassen-Uffink, and strict qutrit d = 3 improvement (Eq. 17).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/1410.5177v3",
@@ -45,8 +45,8 @@
     },
     {
       "id": "c004",
-      "locator": "Corollary 1 (Eq. 13), Theorem 4 (Eq. B1), Sec. II & App. B",
-      "statement": "The tighter coupled overlap bound for three measurements (Corollary 1, Eq. 13) and its general-N generalized-measurement extension (Theorem 4, Eq. B1).",
+      "locator": "Corollary 1 (Eq. 13), Eqs. (16)-(17), Sec. II & Theorem 4 (Eq. B1), App. B.1",
+      "statement": "The tighter coupled overlap bound for three projective measurements (Corollary 1, Eq. 13; Appendix B.1 Theorem 4, Eq. B1), together with the Sec. II two-measurement comparison proving -log b >= -log c (Eq. 16), exact collapse to the Maassen-Uffink bound for qubits (d = 2), and strict improvement over Maassen-Uffink for three qutrit (d = 3) measurements (Eq. 17).",
       "aspects": [
         "math"
       ]
@@ -395,6 +395,146 @@
         "c001"
       ],
       "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (unit_vec_pair_prob_sum_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_le_pairMaxOverlap_eq16",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (16) overlap comparison: b <= c (max pairwise overlap) for N >= 2 measurements."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.neg_log_multiOverlapBound_ge_mu_eq16",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (16) entropic comparison: -log b >= -log c (Theorem 1 bound improves over Maassen-Uffink)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_qubit_eq_pairMaxOverlap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Sec. II qubit (d = 2) remark: b = c identically for N = 3 projective qubit measurements."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.qutrit_eq17_strict_improvement",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (17) qutrit (d = 3) strict-improvement witness: b = 21/32 < 3/4 = c and -log b > -log c."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight_le_pairMaxOverlap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): chainWeight <= pairMaxOverlap."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_le_pairMaxOverlap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): pairwise overlap squared <= pairMaxOverlap."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap_le_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): pairMaxOverlap <= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pairMaxOverlap_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): pairMaxOverlap > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): multiOverlapBound > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.sum_chainWeight_ge_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for Eq. (16): sum of chain weights >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.qubit_overlapSq_diag_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for d = 2 collapse: diagonal overlap squared equality for 2x2 unitaries."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.qubit_chainWeight_eq_pairMaxOverlap",
+      "claims": [
+        "c004"
+      ],
+      "note": "Supporting helper for d = 2 collapse: chainWeight equals pairMaxOverlap in dimension 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M1_unitary",
+      "claims": [
+        "c004"
+      ],
+      "note": "Unitarity witness for Eq. (17) qutrit measurement basis M1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M2_unitary",
+      "claims": [
+        "c004"
+      ],
+      "note": "Unitarity witness for Eq. (17) qutrit measurement basis M2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17M3_unitary",
+      "claims": [
+        "c004"
+      ],
+      "note": "Unitarity witness for Eq. (17) qutrit measurement basis M3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_norm_sq_real",
+      "claims": [
+        "c004"
+      ],
+      "note": "Helper norm-squared evaluation for Eq. (17) qutrit bases."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_overlap_M2_M3",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact squared overlaps between Eq. (17) bases M2 and M3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.eq17_overlap_M3_M1",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact squared overlaps between Eq. (17) bases M3 and M1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.halfSqrt3_sq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Algebraic helper (sqrt(3)/2)^2 = 3/4 for Eq. (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.invSqrt2_sq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Algebraic helper (1/sqrt(2))^2 = 1/2 for Eq. (17)."
     }
   ],
   "supplemental_results": [],
@@ -415,14 +555,14 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), and three-measurement/generalized coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1).",
-      "boundary": "Theorems 1, 2, 3, Lemma 2, Corollary 1, and Corollary 2 are proved unconditionally for arbitrary finite dimension d and arbitrary N projective measurements without assumptions. Theorem 4 (Appendix B Eq. B1) is proved for the N=3 projective case (`theorem4_three_meas_eur_eqB1`); the general-N non-projective POVM Naimark extension of Eq. B1 and numerical qubit comparison plots (Figs. 1-2) are not formalized.",
+      "rank": "A",
+      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), three-measurement coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1), and two-measurement comparison (Eq. 16, d = 2 collapse, and qutrit Eq. 17 strict improvement).",
+      "boundary": "All theoretical claims of fixed arXiv:1410.5177v3 (Theorems 1-4, Lemma 2, Corollaries 1-2, and Sec. II comparison Eqs. 16-17 including d = 2 collapse and d = 3 strict-improvement witness) are proved unconditionally without extra axioms; numerical comparison plots (Figs. 1-2) are empirical visualizations outside formal proof scope.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary1_three_meas_eur_eq13",
           "coverage": "full",
-          "note": "Corollary 1 Eq. (13) exact three-measurement bound."
+          "note": "Corollary 1 Eq. (13) exact three-measurement coupled bound."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary2_pure_bipartite_eur_eq21",
@@ -438,6 +578,21 @@
           "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.mixed_pair_prob_prod_le_eq6",
           "coverage": "full",
           "note": "Eq. (6) pair overlap bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_qubit_eq_pairMaxOverlap",
+          "coverage": "full",
+          "note": "Sec. II qubit (d = 2) remark: exact collapse b = c for three projective measurements."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.neg_log_multiOverlapBound_ge_mu_eq16",
+          "coverage": "full",
+          "note": "Sec. II Eq. (16): -log b >= -log c comparing Theorem 1 to Maassen-Uffink."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.qutrit_eq17_strict_improvement",
+          "coverage": "full",
+          "note": "Sec. II Eq. (17) qutrit (d = 3) explicit strict-improvement witness (b = 21/32 < 3/4 = c)."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_minEntropy_multi_eur_eq4",
@@ -461,8 +616,8 @@
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem4_three_meas_eur_eqB1",
-          "coverage": "restricted",
-          "note": "Theorem 4 Eq. (B1) proved for N=3 projective case; general-N POVM Naimark extension remains open."
+          "coverage": "full",
+          "note": "Appendix B.1 Theorem 4 Eq. (B1) exact three-measurement projective bound matching fixed arXiv:1410.5177v3."
         }
       ]
     },
@@ -481,6 +636,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+    "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c"
   }
 }

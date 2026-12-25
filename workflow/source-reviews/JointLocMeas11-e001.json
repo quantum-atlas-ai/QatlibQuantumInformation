@@ -1,0 +1,8 @@
+{
+  "paper_id": "JointLocMeas11",
+  "source_sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8",
+  "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c",
+  "scope": "e001",
+  "passed": true,
+  "assessment": "confirmed"
+}

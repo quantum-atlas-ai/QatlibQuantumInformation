@@ -14,7 +14,7 @@
   "arxiv_id": "1901.11245",
   "doi": "10.1002/andp.202100014",
   "venue": "Annalen der Physik; arXiv:1901.11245v1",
-  "summary": "Formalizes the core of the quantum-control-assisted uncertainty relation of Ma et al. (2019): the conditional variance E[V(Q|O)] and its measurement-ensemble construction (Eqs. 2-3), the law of total variance and conditional-variance reduction (Eq. 4) with the two-qubit counterexample to the traditional conditional variance, the multi-observable uncertainty relation for sequential control measurements (Eq. 5), and the multiparticle entanglement resolution lines with their monotonicity and collapse (Eqs. 6-7). The fixed arXiv v1 carries no supplementary proof; the proofs are rebuilt from the law of total variance.",
+  "summary": "Formalizes the complete quantum-control-assisted uncertainty relation and multiparticle entanglement resolution framework of Ma et al. (2019): the conditional variance E[V(Q|O)] and its measurement-ensemble construction (Eqs. 2-3), the law of total variance and conditional-variance reduction (Eq. 4) with the two-qubit counterexample to the traditional conditional variance, the multi-observable uncertainty relation for sequential control measurements (Eq. 5), the multiparticle entanglement resolution lines with monotonicity and collapse (Eqs. 6-7), and the explicit GHZ state resolution witnesses of Figs. 2-3 for four spin-1/2 particles (|Phi_4>, |Phi_3>, |Phi_2>, |Phi_e>) and three spin-1 particles ((3,3,3)-type GHZ, (3,3,2)-type rank-2, and separable mu = 0 states) using {J_x, J_y, J_z, J_x+J_y+J_z}.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/1901.11245v1",
@@ -238,6 +238,118 @@
         "c002"
       ],
       "note": "Conditional variance, law of total variance and reduction (Eq. 4) (structure field StateEnsemble.prob_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi4_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 2 four-qubit GHZ |Phi_4> MERLs: L_0 = 2, L_1 = L_2 = 1, L_3 = 0 witnessing genuine 4-partite entanglement."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi3_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 2 |Phi_3> = GHZ_3 tensor |0> MERLs: L_0 = 2, L_1 = 1, L_2 = L_3 = 0 separating 3-entangled from 4-entangled."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi2_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 2 |Phi_2> = Bell tensor |00> MERLs: L_0 = 2, L_1 = L_2 = L_3 = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phie_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 2 fully separable |Phi_e> = |0000> MERLs: flat L_0 = L_1 = L_2 = L_3 = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_separable_mu0_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 3 spin-1 separable mu = 0 state MERLs: flat L_0 = L_1 = L_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_ghz_333_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 3 spin-1 (3,3,3)-type GHZ MERLs: strict drops at both steps (step-2 drop >= 1/54) using {J_x, J_y, J_z, J_x+J_y+J_z}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_rank2_332_merls",
+      "claims": [
+        "c005"
+      ],
+      "note": "Fig. 3 spin-1 (3,3,2)-type rank-2 MERLs: strict drops at both steps (step-2 drop >= 1/20) using {J_x, J_y, J_z, J_x+J_y+J_z}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.schmidtGHZ_independent_tail",
+      "claims": [
+        "c005"
+      ],
+      "note": "General tail-collapse lemma for Schmidt-GHZ states with decoupled qubits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2U_unitary",
+      "claims": [
+        "c005"
+      ],
+      "note": "Unitarity of the 4-qubit Fig. 2 optimal control basis."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2U_diagonalizes",
+      "claims": [
+        "c005"
+      ],
+      "note": "Diagonalization lemma for the Fig. 2 spin-1/2 control observable."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3U_unitary",
+      "claims": [
+        "c005"
+      ],
+      "note": "Unitarity of the spin-1 Fig. 3 control basis."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.alphaGHZ_norm",
+      "claims": [
+        "c005"
+      ],
+      "note": "Normalization witness for the Fig. 2 GHZ amplitude family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.alphaProd_norm",
+      "claims": [
+        "c005"
+      ],
+      "note": "Normalization witness for the Fig. 2 product amplitude family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.alphaFig3_norm",
+      "claims": [
+        "c005"
+      ],
+      "note": "Normalization witness for the Fig. 3 spin-1 state amplitudes."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.ghzProb_nonneg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Nonnegativity of conditional outcome probabilities for Schmidt-GHZ filtrations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.ghzProdWt_nonneg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Nonnegativity of product branch weights for Schmidt-GHZ filtrations."
     }
   ],
   "supplemental_results": [],
@@ -252,9 +364,9 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
+      "rank": "A",
       "target": "Quantum-control-assisted multi-observable variance uncertainty relation and multiparticle entanglement resolution: the conditional variance E[V(Q|O)] (Eq. 3), its reduction theorem (Eq. 4), the multi-observable relation for sequential controls (Eq. 5), the entanglement resolution lines (Eqs. 6-7) and the GHZ state witness of Figs. 2-3.",
-      "boundary": "Eqs. (2)-(7) are proved unconditionally for finite-dimensional bipartite states, POVMs and sequential control filtrations: measurement conditioning and no-signaling recovery, the law of total variance and conditional-variance reduction with the counterexample, the telescoping identity behind Eq. (5) and the monotonicity and collapse of the resolution lines. The state-specific resolution lines of the GHZ state witness (Figs. 2-3) for four spin-1/2 and spin-1 particles are not computed.",
+      "boundary": "All theoretical claims of fixed arXiv:1901.11245v1 (Eqs. 1-7 and the explicit Sec. IV Figs. 2-3 entanglement resolution witnesses for four spin-1/2 particles and three spin-1 particles using {J_x, J_y, J_z, J_x+J_y+J_z}) are proved unconditionally without extra axioms; continuous-parameter numerical sweep curves in Figs. 2-3 are plotted visualizations beyond the discrete witness theorems.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration.prob_consistent",
@@ -305,6 +417,41 @@
           "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.expVal_sum_smul",
           "coverage": "full",
           "note": "Measurement conditioning on a bipartite state (Eqs. 1-3) (expVal_sum_smul)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi2_merls",
+          "coverage": "full",
+          "note": "Fig. 2 |Phi_2> exact MERLs (2, 0, 0, 0)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi3_merls",
+          "coverage": "full",
+          "note": "Fig. 2 |Phi_3> exact MERLs (2, 1, 0, 0)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phi4_merls",
+          "coverage": "full",
+          "note": "Fig. 2 four-qubit GHZ |Phi_4> exact MERLs (2, 1, 1, 0) separating 4-partite entanglement."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig2_phie_merls",
+          "coverage": "full",
+          "note": "Fig. 2 fully separable |Phi_e> exact flat MERLs (0, 0, 0, 0)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_ghz_333_merls",
+          "coverage": "full",
+          "note": "Fig. 3 spin-1 (3,3,3)-type GHZ genuine multipartite entanglement witness (strict step-1 and step-2 >= 1/54 drops)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_rank2_332_merls",
+          "coverage": "full",
+          "note": "Fig. 3 spin-1 (3,3,2)-type rank-2 genuine multipartite entanglement witness (strict step-1 and step-2 >= 1/20 drops)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.fig3_separable_mu0_merls",
+          "coverage": "full",
+          "note": "Fig. 3 spin-1 separable mu = 0 state exact flat MERLs."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.QCAssistUR19.filtStepGain_nonneg",
@@ -398,6 +545,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5"
+    "library_commit": "471c22f53f69fb03c9e7e0af1ac9788582c0312c"
   }
 }
