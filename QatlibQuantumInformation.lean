@@ -45,6 +45,7 @@ public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementU
 public import QatlibQuantumInformation.Papers.DiscordRobust09.ChannelDynamics
 public import QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples
 public import QatlibQuantumInformation.Papers.DiscordRobust09.DephasingDiscordAndRobustness
+public import QatlibQuantumInformation.Papers.DiscordSudden09.CrossIndexKrausErratum
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
@@ -179,6 +180,9 @@ public import QatlibQuantumInformation.Papers.SkewInfoUR24.GeneralizedSkewAndWea
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
 public import QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyUR
+public import QatlibQuantumInformation.Papers.SourceD09N33.Errata
+public import QatlibQuantumInformation.Papers.SourceD09N35.Errata
+public import QatlibQuantumInformation.Papers.SourceD09N42.Errata
 public import QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR
 public import QatlibQuantumInformation.Papers.StateIndepUR18.StateIndependentUR
 public import QatlibQuantumInformation.Papers.StatePolyUR24.StatePolynomialUR
