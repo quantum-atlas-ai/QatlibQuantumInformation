@@ -1,0 +1,45 @@
+{
+  "paper_id": "MetricSkewUR23",
+  "source_sha256": "e334c4bc83447dcad95f814173aac1b11fd8dbe32dbabc8f194859c0d19407e2",
+  "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004"
+  ],
+  "passed": true
+}

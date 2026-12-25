@@ -12,7 +12,7 @@
   "year": "2023",
   "arxiv_id": "2203.01109",
   "venue": "Quantum Inf. Process. 22, 115 (2023)",
-  "summary": "Formalizes Zhang, Wu, Ma, and Fei (2023) on metric-adjusted skew information uncertainty relations: instantiates Hansen's metric-adjusted skew information in the spectral basis (specializing to WYD, QFI, and Frobenius variance), proves the core norm inequalities and Theorem 1 with strict dominance over Ren et al. (Eqs. 15-24), and proves Theorem 2 for quantum channels (with Kraus permutation invariance) and Corollary 5 for unitary operators.",
+  "summary": "Formalizes Zhang, Wu, Ma, and Fei (2023) on metric-adjusted skew information uncertainty relations: instantiates Hansen's metric-adjusted skew information in the spectral basis (specializing to WYD, QFI, and Frobenius variance), proves the core norm inequalities and Theorem 1 with strict dominance over Ren et al. (Eqs. 15-24), proves Theorem 2 for quantum channels (with Kraus permutation invariance) and Corollary 5 for unitary operators, and proves exact analytical evaluations and bound instantiations for all three paper examples (Sec. III Example 1 Pauli observables on Bloch states with strict beat over Ren et al., Sec. IV Example 2 amplitude-damping/phase-damping/bit-flip CPTP channels, and Sec. IV Example 3 pi/4 Pauli rotation unitaries).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2203.01109v2",
@@ -46,8 +46,8 @@
     },
     {
       "id": "c004",
-      "locator": "Secs. III-IV numerical Examples 1-3 and Figs. 1-4",
-      "statement": "Low-dimensional numerical plots comparing bounds on spin-1/2 and spin-1 examples (Figs. 1-4).",
+      "locator": "Secs. III-IV Examples 1-3 and Figs. 1-3, pp. 5-10",
+      "statement": "On equatorial Bloch qubit states rho(r, theta), the WYD skew information evaluates analytically for Pauli observables (Example 1: I_rho^{1/3}(sigma_x) = kappa sin^2 theta, I_rho^{1/3}(sigma_y) = kappa cos^2 theta, I_rho^{1/3}(sigma_z) = kappa, constant sum 2 kappa, with Theorem 1 strictly beating Ren et al. at theta = 0), for the three CPTP qubit channels of Example 2 (amplitude damping, phase damping, bit flip under Theorem 2), and for the three Pauli-rotation unitaries U_1, U_2, U_3 of Example 3 (exact sum 2 kappa sin^2(pi/8) under Corollary 5).",
       "aspects": [
         "math"
       ]
@@ -312,6 +312,48 @@
         "c001"
       ],
       "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (structure field MetricSkewKernel.weight_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_herm",
+      "claims": [
+        "c004"
+      ],
+      "note": "Hermiticity of the equatorial qubit Bloch density matrix rho(r, theta) (Examples 1-3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_posSemidef",
+      "claims": [
+        "c004"
+      ],
+      "note": "Positive semidefiniteness of the equatorial qubit Bloch density matrix rho(r, theta) (Examples 1-3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBloch_wyd_exact",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact closed-form WYD skew information formula on equatorial Bloch states rho(r, theta) (Examples 1-3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1",
+      "claims": [
+        "c004"
+      ],
+      "note": "Example 1 (Sec. III, Fig. 1): exact WYD skew information for Pauli observables (constant sum 2 kappa) and strict dominance of Theorem 1 over Ren et al. at theta = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example2_three_channels_cptp_and_theorem2",
+      "claims": [
+        "c004"
+      ],
+      "note": "Example 2 (Sec. IV, Fig. 2): CPTP Kraus completeness for amplitude-damping, phase-damping, and bit-flip channels and Theorem 2 instantiation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5",
+      "claims": [
+        "c004"
+      ],
+      "note": "Example 3 (Sec. IV, Fig. 3): unitarity of U_1, U_2, U_3, exact WYD sum 2 kappa sin^2(pi/8), and Corollary 5 instantiation."
     }
   ],
   "supplemental_results": [],
@@ -338,9 +380,9 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Spectral-basis inner-product instantiation of Hansen's metric-adjusted skew information I_rho^c(A) specializing to WYD skew information (Eqs. 9-11, 27), QFI SLD form (Eqs. 12-14), and Frobenius variance; inner-product norm inequalities including Eq. (16) strictly tighter than Eq. (23) with explicit witness; complete proofs of Theorem 1 (Eq. 15), strict dominance over Ren et al. (Eq. 24), Corollaries 1-4 (Eqs. 18-20, 22), Theorem 2 for quantum channels (Eqs. 29-32, with Kraus permutation invariance), and Corollary 5 for unitary operators (Eq. 36).",
-      "boundary": "All general theorems and corollaries (Theorems 1-2, Corollaries 1-5, WYD/QFI spectral identities, Eq. 24 dominance over Ren et al., Kraus permutation invariance, and strict tightness witness) are proved unconditionally for arbitrary finite-dimensional density matrices and nonnegative kernels; numerical plot examples (Figs. 1-4) remain open.",
+      "rank": "A",
+      "target": "Spectral-basis inner-product instantiation of Hansen's metric-adjusted skew information I_rho^c(A) specializing to WYD skew information (Eqs. 9-11, 27), QFI SLD form (Eqs. 12-14), and Frobenius variance; inner-product norm inequalities including Eq. (16) strictly tighter than Eq. (23); complete proofs of Theorem 1 (Eq. 15), strict dominance over Ren et al. (Eq. 24), Corollaries 1-4 (Eqs. 18-20, 22), Theorem 2 for quantum channels (Eqs. 29-32), Corollary 5 for unitary operators (Eq. 36), and exact analytical evaluations of Examples 1-3.",
+      "boundary": "All theorems, corollaries, strict-tightness comparisons, and Secs. III-IV Examples 1-3 (c001-c004) are proved unconditionally with standard axioms only.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewKernel.weight_nonneg",
@@ -386,6 +428,36 @@
           "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eq16_strictly_tighter_eq23_witness",
           "coverage": "full",
           "note": "Explicit witness showing Eq. (16) is strictly tighter than Eq. (23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_herm",
+          "coverage": "full",
+          "note": "Hermiticity of equatorial Bloch state rho(r, theta)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_posSemidef",
+          "coverage": "full",
+          "note": "Positive semidefiniteness of equatorial Bloch state rho(r, theta)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBloch_wyd_exact",
+          "coverage": "full",
+          "note": "Exact closed-form WYD skew information on equatorial Bloch states."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1",
+          "coverage": "full",
+          "note": "Example 1 (Sec. III, Fig. 1): exact Pauli WYD values, constant sum 2 kappa, and strict dominance over Ren et al. at theta = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example2_three_channels_cptp_and_theorem2",
+          "coverage": "full",
+          "note": "Example 2 (Sec. IV, Fig. 2): CPTP verification for amplitude-damping, phase-damping, and bit-flip channels with Theorem 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5",
+          "coverage": "full",
+          "note": "Example 3 (Sec. IV, Fig. 3): unitarity of Pauli rotations U_1, U_2, U_3, exact sum 2 kappa sin^2(pi/8), and Corollary 5."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.frobVar_eq_sq_frobStdDev",
@@ -544,6 +616,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
+    "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c"
   }
 }

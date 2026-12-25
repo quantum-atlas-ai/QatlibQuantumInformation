@@ -10,7 +10,7 @@
   "year": "2026",
   "arxiv_id": "2406.11974",
   "venue": "arXiv preprint arXiv:2406.11974v3 (SciPost Physics Core submission)",
-  "summary": "Constructs Hermitian operators representing thermodynamic work-rate, heat-flow, and internal-energy-rate currents for Hamiltonian system-environment models and Lindblad open quantum dynamics, and derives Robertson-Schrodinger uncertainty relations among thermodynamic currents and quantum battery energy-power observables. Proves unconditionally the arbitrary-dimension mixed-state Robertson-Schrodinger inequality (Eq. 8) and Appendix B sum-variance bounds (Eqs. B.3-B.7), Hermiticity of all energy-flow operators and the heat-flow Liouville-von Neumann expectation identity (Eqs. 11-13), adjoint Lindblad dissipator duality and Hermiticity (Eqs. 14-15), general energy-flow uncertainty relations (Eqs. 21-24), the exact two-interacting-spin model (Eqs. 17-18, 25-27), and closed/open Lindblad quantum battery energy-power uncertainty relations (Eqs. 30-32, 38-41).",
+  "summary": "Constructs Hermitian operators representing thermodynamic work-rate, heat-flow, and internal-energy-rate currents for Hamiltonian system-environment models and Lindblad open quantum dynamics, and derives Robertson-Schrodinger uncertainty relations among thermodynamic currents, quantum battery energy-power observables, and projective dephasing/coherence bounds (Sec. 5.3). Proves unconditionally in arbitrary finite dimension: mixed-state Robertson-Schrodinger (Eq. 8) and Appendix B sum-variance bounds (Eqs. B.3-B.7), Hermiticity and Liouville-von Neumann identities for Hamiltonian and Lindblad flow operators (Eqs. 11-15), general energy-flow uncertainty relations and the exact two-interacting-spin model (Eqs. 17-18, 21-27), closed and open Lindblad quantum battery energy-power uncertainty relations (Eqs. 30-32, 38-41), and Sec. 5.3 projective dephasing/coherence Frobenius commutator bounds for quantum batteries and heat flows (Eqs. 43-52).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2406.11974v3",
@@ -44,8 +44,8 @@
     },
     {
       "id": "c004",
-      "locator": "Sec. 5, Eqs. (30)-(32), (38)-(41), pp. 10-15",
-      "statement": "For both closed Hamiltonian quantum batteries and open Lindblad quantum batteries, the battery Hamiltonian H_B and instantaneous power operator P_B (including dissipative power L^dag(H_B)) are Hermitian and satisfy explicit energy-power uncertainty relations Eqs. (30)-(32) and (38)-(41).",
+      "locator": "Sec. 5, Eqs. (30)-(32), (38)-(41), and Sec. 5.3 Eqs. (43)-(52), pp. 10-16",
+      "statement": "For closed Hamiltonian and open Lindblad quantum batteries, the battery Hamiltonian H_B and instantaneous power operator P_B (including dissipative power L^dag(H_B)) are Hermitian and satisfy explicit energy-power uncertainty relations Eqs. (30)-(32) and (38)-(41); furthermore, under projective dephasing D_* and coherence C_* (Sec. 5.3, Eqs. 43-52), commutator flows vanish on dephased states (Eq. 46), satisfy Frobenius l_2-coherence bounds (Eqs. 48-50), and yield closed-battery power (Eqs. 51a-51b) and open-system heat-flow (Eq. 52) coherence bounds.",
       "aspects": [
         "math"
       ]
@@ -120,6 +120,48 @@
       "claims": [],
       "supplemental": "s001",
       "note": "Hermiticity of -(i/hbar)[A, B] for Hermitian A, B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.herm",
+      "claims": [
+        "c004"
+      ],
+      "note": "Hermiticity field of projective spectral resolution (Sec. 5.3, Eqs. 43-50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.idem",
+      "claims": [
+        "c004"
+      ],
+      "note": "Idempotence field of projective spectral resolution (Sec. 5.3, Eqs. 43-50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.orth",
+      "claims": [
+        "c004"
+      ],
+      "note": "Mutual orthogonality field of projective spectral resolution (Sec. 5.3, Eqs. 43-50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.complete",
+      "claims": [
+        "c004"
+      ],
+      "note": "Completeness field of projective spectral resolution (Sec. 5.3, Eqs. 43-50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq43_to_eq50_decoherence_bounds",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Sec. 5.3 projective dephasing/coherence identities and Frobenius commutator bounds Eqs. (43)-(50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq51_eq52_battery_and_heat_coherence_bounds",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Sec. 5.3 closed quantum battery power coherence bounds Eqs. (51a)-(51b) and open heat-flow coherence bound Eq. (52)."
     }
   ],
   "supplemental_results": [
@@ -135,15 +177,34 @@
   "relations": [],
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
-    "note": "Unconditionally proves all main mathematical theorems in finite dimension: mixed-state Robertson-Schrodinger inequality (Eq. 8) and Appendix B sum-variance bounds, Hermitian flow operators and Eq. (13) expectation identity, Lindblad adjoint duality and Hermiticity (Eqs. 14-15), general energy-flow uncertainty relations (Eqs. 21-24), the exact two-spin model (Eqs. 17-18, 25-27), and closed/open quantum battery energy-power uncertainty relations (Eqs. 30-32, 38-41). Numerical time-evolution plots and projective-measurement disturbance simulations in Sec. 5.3 are outside scope."
+    "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c"
   },
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Mixed-state Robertson-Schrodinger and Appendix B bounds, Hermitian thermodynamic flow operators for Hamiltonian and Lindblad dynamics (Eqs. 11-15), general energy-flow uncertainty relations and two-spin model (Eqs. 17-27), and closed/open quantum battery energy-power uncertainty relations (Eqs. 30-41).",
-      "boundary": "All general analytical theorems and the two-spin and closed/open quantum battery analytical derivations are unconditionally proved in arbitrary finite dimension; only numerical time-evolution plots and Sec. 5.3 measurement-disturbance simulations are omitted.",
+      "rank": "A",
+      "target": "Mixed-state Robertson-Schrodinger and Appendix B bounds (Eq. 8, Eqs. B.3-B.7), Hermitian thermodynamic flow operators for Hamiltonian and Lindblad dynamics (Eqs. 11-15), general energy-flow uncertainty relations and two-spin model (Eqs. 17-27), and Sec. 5 closed/open quantum battery energy-power uncertainty relations together with Sec. 5.3 projective dephasing and coherence commutator bounds for batteries and heat flows (Eqs. 30-32, 38-41, 43-52).",
+      "boundary": "All analytical mathematical claims across Secs. 2-5 and Appendix B (Eqs. 8, 11-15, 17-18, 21-27, 30-32, 38-41, 43-52, and B.3-B.7) are proved unconditionally in arbitrary finite dimension over C with standard axioms only.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.complete",
+          "coverage": "full",
+          "note": "Projective resolution completeness (Sec. 5.3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.herm",
+          "coverage": "full",
+          "note": "Projective resolution Hermiticity (Sec. 5.3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.idem",
+          "coverage": "full",
+          "note": "Projective resolution idempotence (Sec. 5.3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.orth",
+          "coverage": "full",
+          "note": "Projective resolution orthogonality (Sec. 5.3)."
+        },
         {
           "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds",
           "coverage": "full",
@@ -178,6 +239,16 @@
           "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.robertson_schrodinger_mixed",
           "coverage": "full",
           "note": "Exact mixed-state Robertson-Schrodinger inequality Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq43_to_eq50_decoherence_bounds",
+          "coverage": "full",
+          "note": "Sec. 5.3 projective dephasing/coherence identities and Frobenius commutator bounds Eqs. (43)-(50)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq51_eq52_battery_and_heat_coherence_bounds",
+          "coverage": "full",
+          "note": "Sec. 5.3 closed battery power coherence bounds Eqs. (51a)-(51b) and heat-flow coherence bound Eq. (52)."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.section4_energy_flow_uncertainty_relations",

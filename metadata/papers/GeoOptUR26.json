@@ -9,7 +9,7 @@
   "year": "2026",
   "arxiv_id": "2602.00595",
   "venue": "arXiv:2602.00595v3 [quant-ph] (2026)",
-  "summary": "Formalizes the geometric optimization framework over quantum state spaces of Yang and Qiao (2026): proves convexity of the measurement-induced Bloch space and the spectral support-function identity with certified cutting-plane bounds (Eqs. 4, 9-16), the concave augmented-MIBS representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), and the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42); the numerical tightness of Algorithm 1 is not formalized.",
+  "summary": "Formalizes the geometric optimization framework over quantum state spaces of Yang and Qiao (2026): proves convexity of the measurement-induced Bloch space and the spectral support-function identity with certified cutting-plane bounds (Eqs. 4, 9-16), the concave augmented-MIBS representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42), and the complete soundness, cut validity, monotonic tightening, epsilon-termination certificate, and exact Pauli variance benchmarks of End Matter Algorithm 1.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2602.00595v3",
@@ -59,8 +59,8 @@
     },
     {
       "id": "c006",
-      "locator": "Algorithm 1 and Sec. IV examples",
-      "statement": "Algorithm 1 (cutting-plane outer approximation with vertex lower bounds and physical-state upper bounds) computes increasingly tight certified bounds for variance-based and entropic uncertainty relations and resource-certification problems, reproducing the tight bounds of the paper's examples.",
+      "locator": "End Matter Algorithm 1 (p. 7) and Sec. IV examples",
+      "statement": "Algorithm 1 (cutting-plane outer approximation over polytopes Z_k with vertex concave lower bounds f_lo, spectral ground-state upper bounds f_up, and half-space cuts from lambda_min(Omega(g))) maintains valid nested outer approximations Z <= Z_{k+1} <= Z_k, strictly cuts off infeasible optimal vertices, yields monotonically tightening running certified bounds f_lo <= f* <= f_up with an epsilon-termination certificate, and reproduces exact tight Pauli variance uncertainty bounds.",
       "aspects": [
         "math"
       ],
@@ -466,6 +466,27 @@
         "c005"
       ],
       "note": "Equivalence of the MIBS and QPS optimization problems (Eq. S42)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_step_soundness_and_cut_validity",
+      "claims": [
+        "c006"
+      ],
+      "note": "Proves Algorithm 1 Steps 1-3 soundness: vertex lower bound, spectral ground-state upper bound, half-space cut validity, and strict vertex separation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_iteration_monotonicity_and_termination_certificate",
+      "claims": [
+        "c006"
+      ],
+      "note": "Proves Algorithm 1 nested polytope invariance Z <= Z_{k+1} <= Z_k, monotonic running bounds, gap tightening, and epsilon-termination certificate."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_exact_pauli_variance_benchmark",
+      "claims": [
+        "c006"
+      ],
+      "note": "Proves exact zero-gap Algorithm 1 Pauli variance uncertainty benchmarks for 2 and 3 Pauli observables."
     }
   ],
   "supplemental_results": [],
@@ -480,14 +501,29 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Convexity of the measurement-induced Bloch space (MIBS) and the spectral support-function identity with certified bounds (Eqs. 4, 9-16), the concave quadratic representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), and the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42).",
-      "boundary": "All theorem-level objectives are proved unconditionally for finite-dimensional POVMs and density matrices: MIBS convexity, the support-function identity and certified bounds (Eqs. 4, 9-16), the concave variance objective (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon relations (Eqs. 17-19, S1-S17), KL-divergence convexity with the tetrahedral POVM (Eqs. 22-24, S22-S25) and the affine isomorphism of Lemma 1 (Eqs. S30-S42). The numerical convergence and tightness of Algorithm 1 (no theorem in the paper) are not formalized.",
+      "rank": "A",
+      "target": "Convexity of the measurement-induced Bloch space (MIBS) and the spectral support-function identity with certified bounds (Eqs. 4, 9-16), the concave quadratic representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42), and End Matter Algorithm 1 cutting-plane soundness, monotonic tightening, termination certificate, and exact Pauli variance benchmarks.",
+      "boundary": "All analytical claims and End Matter Algorithm 1 guarantees (c001-c006) are proved unconditionally for finite-dimensional POVMs, density matrices, and cutting-plane iterates with standard axioms only.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix.isHermitian",
           "coverage": "full",
           "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (IsDensityMatrix.isHermitian)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_exact_pauli_variance_benchmark",
+          "coverage": "full",
+          "note": "Exact zero-gap Algorithm 1 benchmarks for qubit Pauli variance uncertainty relations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_iteration_monotonicity_and_termination_certificate",
+          "coverage": "full",
+          "note": "Algorithm 1 nested outer polytopes Z <= Z_{k+1} <= Z_k, monotonic running bounds, gap tightening, and epsilon-termination certificate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_step_soundness_and_cut_validity",
+          "coverage": "full",
+          "note": "Algorithm 1 Steps 1-3: vertex concave lower bound, spectral ground-state upper bound, valid half-space cut, and strict vertex separation."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.GeoOptUR26.bornProb_effectivePOVM_eq_concatDist",
@@ -786,6 +822,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5"
+    "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c"
   }
 }

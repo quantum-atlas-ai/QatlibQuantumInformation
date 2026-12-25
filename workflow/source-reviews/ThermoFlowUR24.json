@@ -1,11 +1,11 @@
 {
   "paper_id": "ThermoFlowUR24",
   "source_sha256": "42cec9d964497727bb5917e3a8fa94dc5b4c8b42ed65001c81de8a84500e06d4",
-  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c",
   "dimensions": {
     "math": {
-      "target": "Mixed-state Robertson-Schrodinger and Appendix B bounds, Hermitian thermodynamic flow operators for Hamiltonian and Lindblad dynamics (Eqs. 11-15), general energy-flow uncertainty relations and two-spin model (Eqs. 17-27), and closed/open quantum battery energy-power uncertainty relations (Eqs. 30-41).",
-      "boundary": "All general analytical theorems and the two-spin and closed/open quantum battery analytical derivations are unconditionally proved in arbitrary finite dimension; only numerical time-evolution plots and Sec. 5.3 measurement-disturbance simulations are omitted.",
+      "target": "Mixed-state Robertson-Schrodinger and Appendix B bounds (Eq. 8, Eqs. B.3-B.7), Hermitian thermodynamic flow operators for Hamiltonian and Lindblad dynamics (Eqs. 11-15), general energy-flow uncertainty relations and two-spin model (Eqs. 17-27), and Sec. 5 closed/open quantum battery energy-power uncertainty relations together with Sec. 5.3 projective dephasing and coherence commutator bounds for batteries and heat flows (Eqs. 30-32, 38-41, 43-52).",
+      "boundary": "All analytical mathematical claims across Secs. 2-5 and Appendix B (Eqs. 8, 11-15, 17-18, 21-27, 30-32, 38-41, 43-52, and B.3-B.7) are proved unconditionally in arbitrary finite dimension over C with standard axioms only.",
       "claims": {
         "c001": {
           "core": true,
@@ -55,7 +55,7 @@
         },
         "c004": {
           "core": true,
-          "extent": "substantial",
+          "extent": "full",
           "evidence": {
             "QatlibQuantumInformation.Papers.ThermoFlowUR24.closed_battery_energy_power_ur": {
               "coverage": "full",
@@ -64,6 +64,30 @@
             "QatlibQuantumInformation.Papers.ThermoFlowUR24.open_lindblad_battery_eq41_and_ur": {
               "coverage": "full",
               "note": "Open Lindblad battery power identity and uncertainty relation Eqs. (38)-(41)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.herm": {
+              "coverage": "full",
+              "note": "Projective resolution Hermiticity (Sec. 5.3)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.idem": {
+              "coverage": "full",
+              "note": "Projective resolution idempotence (Sec. 5.3)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.orth": {
+              "coverage": "full",
+              "note": "Projective resolution orthogonality (Sec. 5.3)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.complete": {
+              "coverage": "full",
+              "note": "Projective resolution completeness (Sec. 5.3)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq43_to_eq50_decoherence_bounds": {
+              "coverage": "full",
+              "note": "Sec. 5.3 projective dephasing/coherence identities and Frobenius commutator bounds Eqs. (43)-(50)."
+            },
+            "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq51_eq52_battery_and_heat_coherence_bounds": {
+              "coverage": "full",
+              "note": "Sec. 5.3 closed battery power coherence bounds Eqs. (51a)-(51b) and heat-flow coherence bound Eq. (52)."
             }
           }
         }
@@ -80,6 +104,55 @@
     "resource": {
       "claims": {},
       "reason": "The paper studies physical thermodynamic energy and power fluctuations rather than quantum computational resource complexity."
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. 2 & App. B, Eq. (8) & Eqs. (B.3)-(B.7): mixed-state Robertson-Schrodinger and sum-variance bounds": [
+        "c001"
+      ],
+      "Sec. 3, Eqs. (10)-(15): Hamiltonian & Lindblad Hermitian thermodynamic flow operators and LvN duality": [
+        "c002"
+      ],
+      "Sec. 4, Eqs. (17)-(18), (21)-(27): energy-flow uncertainty relations and exact two-spin model": [
+        "c003"
+      ],
+      "Sec. 5 & Sec. 5.3, Eqs. (30)-(32), (38)-(41), (43)-(52): closed/open quantum battery UR and projective dephasing/coherence commutator bounds": [
+        "c004"
+      ]
+    },
+    "assertions": {
+      "c001": {
+        "math": "Sec. 2 Eq. (8) and App. B Eqs. (B.3)-(B.7) assert the mixed-state Robertson-Schrodinger product inequality and sum-variance bounds."
+      },
+      "c002": {
+        "math": "Sec. 3 Eqs. (10)-(15) assert Hermiticity of work/heat/internal-energy flow operators, Eq. (13) heat-flow expectation identity, and Lindblad adjoint duality."
+      },
+      "c003": {
+        "math": "Sec. 4 Eqs. (17)-(18), (21)-(27) assert work/heat/internal-energy uncertainty relations and their closed-form realization on two interacting spins."
+      },
+      "c004": {
+        "math": "Sec. 5 Eqs. (30)-(32), (38)-(41) and Sec. 5.3 Eqs. (43)-(52) assert closed/open battery energy-power URs, vanishing commutator expectations under dephasing (Eq. 46), l_2-coherence identity (Eq. 49), and Frobenius coherence bounds for power and heat flows (Eqs. 50-52)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "test": "Checked against arXiv:2406.11974v3 pp. 3, 18-19; mixed-state Cauchy-Schwarz proof holds unconditionally.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Checked against arXiv:2406.11974v3 pp. 4-6; Hermiticity and cyclicity identities match verbatim.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Checked against arXiv:2406.11974v3 pp. 6-10; two-spin operators and Eq. (27) match verbatim.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Checked Sec. 5.3 Eqs. (43)-(52) on pp. 15-16 of arXiv:2406.11974v3; Eq. (49) factor 1/2, Eq. (50) factor 4, and Eqs. (51a)-(52) all verified algebraically with zero discrepancies.",
+        "errata": []
+      }
     }
   }
 }

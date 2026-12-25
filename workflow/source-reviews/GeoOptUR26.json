@@ -1,11 +1,11 @@
 {
   "paper_id": "GeoOptUR26",
   "source_sha256": "906b5ed35c3ac48aa64334582c933052f73c38c2c00bd5ee6c66ccc3e2f74ba8",
-  "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5",
+  "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c",
   "dimensions": {
     "math": {
-      "target": "Convexity of the measurement-induced Bloch space (MIBS) and the spectral support-function identity with certified bounds (Eqs. 4, 9-16), the concave quadratic representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), and the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42).",
-      "boundary": "All theorem-level objectives are proved unconditionally for finite-dimensional POVMs and density matrices: MIBS convexity, the support-function identity and certified bounds (Eqs. 4, 9-16), the concave variance objective (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon relations (Eqs. 17-19, S1-S17), KL-divergence convexity with the tetrahedral POVM (Eqs. 22-24, S22-S25) and the affine isomorphism of Lemma 1 (Eqs. S30-S42). The numerical convergence and tightness of Algorithm 1 (no theorem in the paper) are not formalized.",
+      "target": "Convexity of the measurement-induced Bloch space (MIBS) and the spectral support-function identity with certified bounds (Eqs. 4, 9-16), the concave quadratic representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42), and End Matter Algorithm 1 cutting-plane soundness, monotonic tightening, termination certificate, and exact Pauli variance benchmarks.",
+      "boundary": "All analytical claims and End Matter Algorithm 1 guarantees (c001-c006) are proved unconditionally for finite-dimensional POVMs, density matrices, and cutting-plane iterates with standard axioms only.",
       "claims": {
         "c001": {
           "core": true,
@@ -266,9 +266,22 @@
           }
         },
         "c006": {
-          "core": false,
-          "extent": "open",
-          "evidence": {}
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_step_soundness_and_cut_validity": {
+              "coverage": "full",
+              "note": "Algorithm 1 Steps 1-3: vertex concave lower bound, spectral ground-state upper bound, valid half-space cut, and strict vertex separation."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_iteration_monotonicity_and_termination_certificate": {
+              "coverage": "full",
+              "note": "Algorithm 1 nested outer polytopes Z <= Z_{k+1} <= Z_k, monotonic running bounds, gap tightening, and epsilon-termination certificate."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_exact_pauli_variance_benchmark": {
+              "coverage": "full",
+              "note": "Exact zero-gap Algorithm 1 benchmarks for qubit Pauli variance uncertainty relations."
+            }
+          }
         }
       }
     },
@@ -283,6 +296,75 @@
     "resource": {
       "claims": {},
       "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Secs. II-III, Eqs. (4), (9)-(16): MIBS convexity, spectral support function, and certified cutting-plane bounds": [
+        "c001"
+      ],
+      "End Matter, Eqs. (26)-(28): concave quadratic representation of sum-of-variances on augmented MIBS": [
+        "c002"
+      ],
+      "Eqs. (17)-(19), (S1)-(S17): effective-POVM Tsallis, Renyi, and Shannon multi-measurement EURs": [
+        "c003"
+      ],
+      "Eqs. (22)-(24), (S22)-(S25): KL-divergence concavity on MIBS and tetrahedral POVM athermality certification": [
+        "c004"
+      ],
+      "Lemma 1, Eqs. (S30)-(S42): affine isomorphism between MIBS and QPS and optimization equivalence": [
+        "c005"
+      ],
+      "End Matter Algorithm 1 (p. 7) & Sec. IV: cutting-plane algorithm soundness, cut validity, monotonic bounds, termination certificate, and Pauli benchmarks": [
+        "c006"
+      ]
+    },
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (4), (9)-(16) assert MIBS convexity, support function sigma_C(u) = lambda_max(Omega(u)), box bounds, vertex lower bounds, physical upper bounds, and cut validity."
+      },
+      "c002": {
+        "math": "Eqs. (26)-(28) assert exact concave quadratic form of sum-of-variances on augmented MIBS."
+      },
+      "c003": {
+        "math": "Eqs. (17)-(19) and (S1)-(S17) assert the scaled concatenated effective POVM and exact Tsallis/Renyi/Shannon multi-measurement EUR transfer."
+      },
+      "c004": {
+        "math": "Eqs. (22)-(24) and (S22)-(S25) assert Gibbs inequality, KL convexity/negative concavity on MIBS, and validity of the tetrahedral 4-outcome POVM."
+      },
+      "c005": {
+        "math": "Lemma 1 and Eqs. (S30)-(S42) assert the explicit POVM construction and affine bijection between MIBS and QPS for kappa != 0."
+      },
+      "c006": {
+        "math": "End Matter Algorithm 1 (p. 7) asserts vertex lower bounds, spectral ground-state upper bounds, half-space cut validity, nested outer approximations with monotonic gap tightening, epsilon-termination certification, and tight Pauli benchmarks."
+      }
+    },
+    "checks": {
+      "c001": {
+        "test": "Verified Eqs. (4), (9)-(16) on arXiv:2602.00595v3; all spectral identities hold in arbitrary finite dimension.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Verified Eqs. (26)-(28) on arXiv:2602.00595v3; exact quadratic identity and concavity hold.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Verified Eqs. (17)-(19), (S1)-(S17) on arXiv:2602.00595v3; effective-POVM decomposition matches verbatim.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Verified Eqs. (22)-(24), (S22)-(S25) on arXiv:2602.00595v3; tetrahedral POVM completeness holds.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Verified Lemma 1 and Eqs. (S30)-(S42) on arXiv:2602.00595v3; affine bijection and kappa=0 criterion match.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Verified Algorithm 1 on p. 7 of arXiv:2602.00595v3; cut -(g^T Q) z <= -lambda_min(Omega(g)) + g^T s equals sigma_MIBS(-g) half-space and achieves zero gap on Pauli benchmarks.",
+        "errata": []
+      }
     }
   }
 }

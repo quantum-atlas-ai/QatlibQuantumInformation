@@ -1,11 +1,11 @@
 {
   "paper_id": "MetricSkewUR23",
   "source_sha256": "e334c4bc83447dcad95f814173aac1b11fd8dbe32dbabc8f194859c0d19407e2",
-  "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5",
+  "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c",
   "dimensions": {
     "math": {
-      "target": "Spectral-basis inner-product instantiation of Hansen's metric-adjusted skew information I_rho^c(A) specializing to WYD skew information (Eqs. 9-11, 27), QFI SLD form (Eqs. 12-14), and Frobenius variance; inner-product norm inequalities including Eq. (16) strictly tighter than Eq. (23) with explicit witness; complete proofs of Theorem 1 (Eq. 15), strict dominance over Ren et al. (Eq. 24), Corollaries 1-4 (Eqs. 18-20, 22), Theorem 2 for quantum channels (Eqs. 29-32, with Kraus permutation invariance), and Corollary 5 for unitary operators (Eq. 36).",
-      "boundary": "All general theorems and corollaries (Theorems 1-2, Corollaries 1-5, WYD/QFI spectral identities, Eq. 24 dominance over Ren et al., Kraus permutation invariance, and strict tightness witness) are proved unconditionally for arbitrary finite-dimensional density matrices and nonnegative kernels; numerical plot examples (Figs. 1-4) remain open.",
+      "target": "Spectral-basis inner-product instantiation of Hansen's metric-adjusted skew information I_rho^c(A) specializing to WYD skew information (Eqs. 9-11, 27), QFI SLD form (Eqs. 12-14), and Frobenius variance; inner-product norm inequalities including Eq. (16) strictly tighter than Eq. (23); complete proofs of Theorem 1 (Eq. 15), strict dominance over Ren et al. (Eq. 24), Corollaries 1-4 (Eqs. 18-20, 22), Theorem 2 for quantum channels (Eqs. 29-32), Corollary 5 for unitary operators (Eq. 36), and exact analytical evaluations of Examples 1-3.",
+      "boundary": "All theorems, corollaries, strict-tightness comparisons, and Secs. III-IV Examples 1-3 (c001-c004) are proved unconditionally with standard axioms only.",
       "claims": {
         "c001": {
           "core": true,
@@ -174,9 +174,34 @@
           }
         },
         "c004": {
-          "core": false,
-          "extent": "open",
-          "evidence": {}
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_herm": {
+              "coverage": "full",
+              "note": "Hermiticity of equatorial Bloch state rho(r, theta)."
+            },
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_posSemidef": {
+              "coverage": "full",
+              "note": "Positive semidefiniteness of equatorial Bloch state rho(r, theta)."
+            },
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBloch_wyd_exact": {
+              "coverage": "full",
+              "note": "Exact closed-form WYD skew information on equatorial Bloch states."
+            },
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1": {
+              "coverage": "full",
+              "note": "Example 1 (Sec. III, Fig. 1): exact Pauli WYD values, constant sum 2 kappa, and strict dominance over Ren et al. at theta = 0."
+            },
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.example2_three_channels_cptp_and_theorem2": {
+              "coverage": "full",
+              "note": "Example 2 (Sec. IV, Fig. 2): CPTP verification for amplitude-damping, phase-damping, and bit-flip channels with Theorem 2."
+            },
+            "QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5": {
+              "coverage": "full",
+              "note": "Example 3 (Sec. IV, Fig. 3): unitarity of Pauli rotations U_1, U_2, U_3, exact sum 2 kappa sin^2(pi/8), and Corollary 5."
+            }
+          }
         }
       }
     },
@@ -191,6 +216,55 @@
     "resource": {
       "claims": {},
       "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. II, Eqs. (9)-(14), (27): spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations": [
+        "c001"
+      ],
+      "Sec. III, Theorem 1 (Eq. 15), Corollaries 1-4 (Eqs. 18-20, 22), Eq. (24): multi-observable metric-adjusted skew information URs and strict dominance over Ren et al.": [
+        "c002"
+      ],
+      "Sec. IV, Theorem 2 (Eqs. 29-32) and Corollary 5 (Eq. 36): quantum-channel and unitary-operator skew information URs with Kraus permutation invariance": [
+        "c003"
+      ],
+      "Secs. III-IV Examples 1-3 & Figs. 1-3: exact analytical Bloch-state evaluations for Pauli observables, three CPTP qubit channels, and Pauli-rotation unitaries": [
+        "c004"
+      ]
+    },
+    "assertions": {
+      "c001": {
+        "math": "Sec. II Eqs. (9)-(14), (27) assert nonnegativity of Hansen's metric-adjusted skew information and its exact WYD and SLD-QFI specializations."
+      },
+      "c002": {
+        "math": "Sec. III Theorem 1, Corollaries 1-4, and Eq. (24) assert multi-observable skew-information lower bounds and strict dominance of Eq. (16) over Eq. (23) and Ren et al."
+      },
+      "c003": {
+        "math": "Sec. IV Theorem 2 and Corollary 5 assert Kraus-permutation-invariant channel skew information lower bounds and their specialization to unitary operators."
+      },
+      "c004": {
+        "math": "Secs. III-IV Examples 1-3 assert exact Bloch-state evaluations for Pauli observables (beating Ren et al.), amplitude/phase-damping and bit-flip CPTP channels, and pi/4 Pauli-rotation unitaries."
+      }
+    },
+    "checks": {
+      "c001": {
+        "test": "Verified against arXiv:2203.01109v2 Sec. II; WYD and SLD-QFI identities match verbatim.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Verified against arXiv:2203.01109v2 Sec. III; norm inequalities and strict dominance witness hold.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Verified against arXiv:2203.01109v2 Sec. IV; channel and unitary bounds hold unconditionally.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Verified Examples 1-3 on arXiv:2203.01109v2 pp. 5-10; at theta = 0 in Example 1, Theorem 1 beats Ren et al. by exactly (1/18) kappa (3 - 2 sqrt(2)) > 0.",
+        "errata": []
+      }
     }
   }
 }

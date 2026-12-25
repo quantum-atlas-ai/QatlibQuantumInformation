@@ -12,7 +12,7 @@
   "year": "2025",
   "arxiv_id": "2507.15619",
   "venue": "arXiv:2507.15619v1 (2025)",
-  "summary": "Formulates and proves the general finite-dimensional quantum-control-assisted reverse uncertainty relation (Eq. 11) via steered bipartite conditional states, the quantum law of total expectation (Eqs. 12, 16), and the quantum law of total variance (Eq. 17), instantiates it with both two- and N-observable reverse uncertainty bounds from RevMultiUR23 (Eqs. 8-10), and verifies an explicit maximally entangled Bell-state witness strictly breaking the unconditional variance-sum bound.",
+  "summary": "Formulates and proves the general finite-dimensional quantum-control-assisted reverse uncertainty relation (Eq. 11) via steered bipartite conditional states, the quantum law of total expectation (Eqs. 12, 16), and the quantum law of total variance (Eq. 17), instantiates it with both two- and N-observable reverse uncertainty bounds from RevMultiUR23 (Eqs. 8-10), verifies an explicit Bell-state witness strictly breaking the unconditional bound, and analyzes the two-qubit Heisenberg-DM thermal equilibrium model (Sec. III, Eqs. 18-23: exact spectral diagonalization, Gibbs X-state rho(T), linear-entropy mixedness gamma, Wootters concurrence C, performance indicator W, and tightness ratio U = W/L), while certifying three source printing typos in Eqs. (18)-(20) (e001-e003).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2507.15619v1",
@@ -46,8 +46,8 @@
     },
     {
       "id": "c004",
-      "locator": "Secs. III-IV, pp. 4-9",
-      "statement": "Dynamical evolution of the quantum-control-assisted reverse uncertainty bound under specific noisy/open two-qubit channels (amplitude damping, depolarizing, phase damping) and optimization over control angles.",
+      "locator": "Sec. III, Eqs. (18)-(23), pp. 5-6",
+      "statement": "For the two-qubit Heisenberg spin chain with Dzyaloshinskii-Moriya (DM) interaction H_DM (Eq. 18), the thermal equilibrium state rho(T) = e^{-beta H_DM} / Z (Eq. 19) admits an exact X-state representation with exact linear-entropy mixedness gamma = 1 - Tr(rho^2) (Eq. 21) and Wootters concurrence C (Eq. 20), and the reverse uncertainty performance indicator W = U_tra - sum_k V(E[Q_k|O_k]) (Eq. 22) and tightness ratio U = W / L (Eq. 23) satisfy L <= W <= U_tra and U >= 1 with U = 1 iff U_tra = sum_k V(Q_k).",
       "aspects": [
         "math"
       ]
@@ -130,10 +130,153 @@
         "c001"
       ],
       "note": "Steered control probability/variance helper (variance_eq_expVal_sq_sub_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq18_eq19_heisenberg_dm_thermal_state",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves exact 4x4 Heisenberg-DM Hamiltonian H_DM, ladder decomposition, unitary diagonalization, and valid thermal X-state rho(T) = e^{-beta H_DM}/Z (Eqs. 18-19)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq20_eq21_concurrence_and_mixedness",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves exact Eq. (21) linear-entropy mixedness gamma = 1 - Tr(rho^2) in [0, 3/4] with gamma(0) = 3/4 and exact Eq. (20) Wootters concurrence C in [0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq22_eq23_performance_W_and_tightness_U",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Eq. (22) performance indicator W satisfying L <= W <= U_tra and Eq. (23) tightness ratio U = W/L >= 1 with U = 1 iff U_tra = sum_k V(Q_k)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e001_eq18_missing_zz_term",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Lean witness for Eq. (18) line-2 missing +(J/2) sigma_1z sigma_2z printing typo (e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e002_eq19_rho22_exponent_sign",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Lean witness for Eq. (19) rho_22/rho_33 exponent-sign printing typo (e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e003_eq20_concurrence_exponent_sign",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Lean witness for Eq. (20) concurrence exponent-sign printing typo (e003)."
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Certified witness for Eq. (18) line-2 printing typo (e001): omitting +(J/2) sigma_1z sigma_2z changes H_DM at J = 1, D = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Certified witness for Eq. (19) rho_22/rho_33 exponent-sign typo (e002): printing 1 + e^{-beta delta} instead of 1 + e^{beta delta} makes the diagonal trace strictly smaller than Z at beta = 1, J = 1, D = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Certified witness for Eq. (20) concurrence exponent-sign typo (e003): printing -e^{beta J / 2} instead of -e^{-beta J / 2} strictly underestimates Wootters concurrence at beta = 1, J = 1, D = 0.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. III Eq. (18) line 2 (p. 5), the ladder-operator rewriting of the two-qubit Heisenberg-DM Hamiltonian drops the Ising term +(J/2) sigma_1z sigma_2z, omitting the diagonal +/- J/2 entries that are used in the matrix representation and thermal state Eq. (19).",
+      "source": {
+        "locator": "Sec. III, Eq. (18) line 2, p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2507.15619v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Proved in erratum_e001_eq18_missing_zz_term: at J = 1, D = 0, the printed ladder expression differs from H_DM at entry (0, 0) (0 vs 1/2), whereas adding +(J/2) sigma_1z sigma_2z recovers H_DM identically (eq18_eq19_heisenberg_dm_thermal_state)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e001_eq18_missing_zz_term",
+          "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. III Eq. (19) (p. 5), the unnormalized diagonal entries rho_22 = rho_33 are printed with factor (1 + e^{-beta delta}) instead of (1 + e^{beta delta}), violating Tr(rho) = 1 against the partition function Z = 2 e^{-beta J/2}(1 + e^{beta J} cosh(beta delta/2)).",
+      "source": {
+        "locator": "Sec. III, Eq. (19), p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2507.15619v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Proved in erratum_e002_eq19_rho22_exponent_sign: at beta = 1, J = 1, D = 0 (delta = 2), the printed diagonal sum is strictly less than Z, whereas restoring (1 + e^{beta delta}) gives exact trace Z and Eq. (21) mixedness verbatim."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e002_eq19_rho22_exponent_sign",
+          "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. III Eq. (20) (p. 5), the Wootters concurrence formula prints -e^{beta J/2} instead of -e^{-beta J/2} (the geometric mean sqrt(rho_11 rho_44) = e^{-beta J/2}), strictly underestimating concurrence for positive beta J.",
+      "source": {
+        "locator": "Sec. III, Eq. (20), p. 5",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2507.15619v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Proved in erratum_e003_eq20_concurrence_exponent_sign: at beta = 1, J = 1, D = 0, e^{-1/2} < e^{1/2}, so the printed formula yields a strictly smaller value than the exact Wootters concurrence (2/Z) max(|(e^{-beta H_DM})_{12}| - e^{-beta J/2}, 0)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e003_eq20_concurrence_exponent_sign",
+          "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean"
+        }
+      ]
+    }
+  ],
   "relations": [
     {
       "target": "RevMultiUR23",
@@ -144,9 +287,9 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Quantum law of total expectation (Eqs. 12, 16) and total variance (Eq. 17) on steered bipartite states, general quantum-control-assisted reverse uncertainty relation Eq. (11) instantiated with RevMultiUR23 two- and N-observable bounds (Eqs. 8-10), explicit entanglement witness breaking the unconditional reverse bound, and open-system noisy channel dynamical evaluations (Secs. III-IV).",
-      "boundary": "Formally proves the entire finite-dimensional analytical framework (Eqs. 8-17) for arbitrary bipartite density matrices, control POVMs, and observables, together with the maximally entangled Bell-state witness. Specific time-dependent open-system master-equation channel trajectories and numerical angle-optimization curves in Secs. III-IV (claim c004) are not formalized.",
+      "rank": "A",
+      "target": "Quantum law of total expectation (Eqs. 12, 16) and total variance (Eq. 17) on steered bipartite states, general quantum-control-assisted reverse uncertainty relation Eq. (11) instantiated with RevMultiUR23 two- and N-observable bounds (Eqs. 8-10), explicit Bell-state entanglement witness breaking the unconditional reverse bound, and the Sec. III two-qubit Heisenberg-DM thermal model (Eqs. 18-23: exact thermal state, mixedness gamma, Wootters concurrence C, performance indicator W, and tightness ratio U).",
+      "boundary": "All analytical claims across Secs. I-III (Eqs. 8-23) are proved unconditionally in finite dimension with standard axioms only. Note: the legacy c004 description mistakenly attributed open noisy channels to Secs. III-IV; visual inspection of fixed-edition arXiv:2507.15619v1 pp. 5-6 confirms Sec. III is the two-qubit Heisenberg-DM thermal state (Eqs. 18-23), and three printing typos in Eqs. (18)-(20) are certified independently as errata e001-e003.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.bell_state_control_breaks_reverse_bound",
@@ -177,6 +320,21 @@
           "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq17_law_of_total_variance",
           "coverage": "full",
           "note": "Quantum law of total variance Eq. (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq18_eq19_heisenberg_dm_thermal_state",
+          "coverage": "full",
+          "note": "Exact 4x4 Heisenberg-DM Hamiltonian, ladder form, unitary diagonalization, and valid Gibbs thermal X-state rho(T) (Eqs. 18-19)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq20_eq21_concurrence_and_mixedness",
+          "coverage": "full",
+          "note": "Exact Eq. (21) linear-entropy mixedness gamma in [0, 3/4] (gamma(0) = 3/4) and Eq. (20) Wootters concurrence C in [0, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq22_eq23_performance_W_and_tightness_U",
+          "coverage": "full",
+          "note": "Exact Eq. (22) performance indicator L <= W <= U_tra and Eq. (23) tightness ratio U = W/L >= 1 with U = 1 iff U_tra = sum_k V(Q_k)."
         }
       ]
     },
@@ -195,6 +353,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+    "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c"
   }
 }

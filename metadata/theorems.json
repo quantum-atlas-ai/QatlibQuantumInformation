@@ -9335,6 +9335,99 @@
     "statement": "theorem eq17_law_of_total_variance : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ),\n  QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight Q =\n    QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ O Q +\n      QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ O Q",
     "statement_sha256": "07503df12716f96775c48f6fc7b77556a5497d958905a149a33676f05ee9a552"
   },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq18_eq19_heisenberg_dm_thermal_state": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Theorem 1 (Eqs. 18–19 — Exact Heisenberg–DM Hamiltonian, Ladder Decomposition,\nSpectral Diagonalization, and Thermal Equilibrium Density Matrix `ρ(T)`)**:\nFor all `β J D : ℝ`, letting `δ = 2 J √(1 + D²)` and `Z = 2 e^{-βJ/2}(1 + e^{βJ} cosh(βδ/2))`:\n(i) `H_DM` is Hermitian, equals `(J/2) σ_{1z}σ_{2z} + J[(1+iD)σ_{1+}σ_{2-} + (1-iD)σ_{1-}σ_{2+}]`,\n    and is diagonalized by `dmEigenUnitary D` with eigenvalues `(J/2, -J/2 + δ/2, -J/2 - δ/2, J/2)`;\n(ii) The unnormalized Gibbs operator `e^{-β H_DM}` has the exact X-state entries\n     `ρ₁₁ = ρ₄₄ = e^{-βJ/2}`, `ρ₂₂ = ρ₃₃ = e^{β(J-δ)/2}(1 + e^{βδ})/2`,\n     `ρ₂₃ = e^{iθ} e^{β(J-δ)/2}(1 - e^{βδ})/2`, `ρ₃₂ = e^{-iθ} e^{β(J-δ)/2}(1 - e^{βδ})/2`,\n     and trace `Z > 0`;\n(iii) `dmThermalState β J D = e^{-β H_DM} / Z` is a valid quantum density matrix (Hermitian,\n      positive semidefinite, and trace `1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq18_eq19_heisenberg_dm_thermal_state : ∀ (β J D : ℝ),\n  have δ := QatlibQuantumInformation.Papers.ControlRevUR25.dmDelta J D;\n  have H := QatlibQuantumInformation.Papers.ControlRevUR25.heisenbergDMHamiltonian J D;\n  have U := QatlibQuantumInformation.Papers.ControlRevUR25.dmEigenUnitary D;\n  have R := QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalUnnorm β J D;\n  have ρ := QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalState β J D;\n  (H.IsHermitian ∧\n      H =\n          ↑(J / 2) •\n              QatlibQuantumInformation.Papers.ControlRevUR25.dmKron4\n                QatlibQuantumInformation.Papers.ControlRevUR25.dmPauliZ\n                QatlibQuantumInformation.Papers.ControlRevUR25.dmPauliZ +\n            ↑J •\n              ((1 + Complex.I * ↑D) •\n                  QatlibQuantumInformation.Papers.ControlRevUR25.dmKron4\n                    QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaPlus\n                    QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaMinus +\n                (1 - Complex.I * ↑D) •\n                  QatlibQuantumInformation.Papers.ControlRevUR25.dmKron4\n                    QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaMinus\n                    QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaPlus) ∧\n        H = U * Matrix.diagonal ![↑(J / 2), ↑(-J / 2 + δ / 2), ↑(-J / 2 - δ / 2), ↑(J / 2)] * U.conjTranspose) ∧\n    (R 0 0 = ↑(Real.exp (-β * J / 2)) ∧\n        R 3 3 = ↑(Real.exp (-β * J / 2)) ∧\n          R 1 1 = ↑(Real.exp (β * (J - δ) / 2) * (1 + Real.exp (β * δ)) / 2) ∧\n            R 2 2 = ↑(Real.exp (β * (J - δ) / 2) * (1 + Real.exp (β * δ)) / 2) ∧\n              R 1 2 =\n                  QatlibQuantumInformation.Papers.ControlRevUR25.dmPhase D *\n                    ↑(Real.exp (β * (J - δ) / 2) * (1 - Real.exp (β * δ)) / 2) ∧\n                R 2 1 =\n                    (starRingEnd ℂ) (QatlibQuantumInformation.Papers.ControlRevUR25.dmPhase D) *\n                      ↑(Real.exp (β * (J - δ) / 2) * (1 - Real.exp (β * δ)) / 2) ∧\n                  R 0 1 = 0 ∧\n                    R 0 2 = 0 ∧\n                      R 0 3 = 0 ∧ R 1 0 = 0 ∧ R 1 3 = 0 ∧ R 2 0 = 0 ∧ R 2 3 = 0 ∧ R 3 0 = 0 ∧ R 3 1 = 0 ∧ R 3 2 = 0) ∧\n      0 < QatlibQuantumInformation.Papers.ControlRevUR25.dmPartitionZ β J D ∧\n        R.trace = ↑(QatlibQuantumInformation.Papers.ControlRevUR25.dmPartitionZ β J D) ∧\n          ρ.IsHermitian ∧ ρ.PosSemidef ∧ ρ.trace = 1",
+    "statement_sha256": "91b5f6441528618f5dfabcf9ca25c20c9ec637baf923f943c0e7da39fc2376e2"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq20_eq21_concurrence_and_mixedness": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Theorem 2 (Eqs. 20–21 — Exact Mixedness `γ = 1 - Tr(ρ²)` and Wootters Concurrence `C`)**:\nFor all `β J D : ℝ` with `δ = 2 J √(1 + D²)`:\n(i) **Eq. (21) exact identity**: the linear-entropy mixedness `γ = 1 - Tr(ρ(T)²)` equals\n    `4 e^{β(J+δ)} [cosh(βJ) + 2 cosh(βδ/2)] / [e^{β(J+δ)} + e^{βJ} + 2 e^{βδ/2}]²`,\n    satisfies `0 ≤ γ ≤ 3/4`, and attains the maximal 2-qubit mixedness `3/4` at `β = 0`;\n(ii) **Eq. (20) Wootters X-state concurrence**: `dmConcurrence β J D` equals\n     `(2/Z) max(‖(e^{-β H_DM})₁₂‖ - √((e^{-β H_DM})₀₀ (e^{-β H_DM})₃₃), 0)` and satisfies\n     `0 ≤ dmConcurrence β J D ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq20_eq21_concurrence_and_mixedness : ∀ (β J D : ℝ),\n  have δ := QatlibQuantumInformation.Papers.ControlRevUR25.dmDelta J D;\n  have ρ := QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalState β J D;\n  have γ := 1 - (ρ * ρ).trace.re;\n  (γ =\n        4 * Real.exp (β * (J + δ)) * (Real.cosh (β * J) + 2 * Real.cosh (β * δ / 2)) /\n          (Real.exp (β * (J + δ)) + Real.exp (β * J) + 2 * Real.exp (β * δ / 2)) ^ 2 ∧\n      0 ≤ γ ∧ γ ≤ 3 / 4) ∧\n    1 -\n          (QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalState 0 J D *\n                QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalState 0 J D).trace.re =\n        3 / 4 ∧\n      QatlibQuantumInformation.Papers.ControlRevUR25.dmConcurrence β J D =\n          2 / QatlibQuantumInformation.Papers.ControlRevUR25.dmPartitionZ β J D *\n            max\n              (‖QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalUnnorm β J D 1 2‖ -\n                √((QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalUnnorm β J D 0 0).re *\n                    (QatlibQuantumInformation.Papers.ControlRevUR25.dmThermalUnnorm β J D 3 3).re))\n              0 ∧\n        0 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.dmConcurrence β J D ∧\n          QatlibQuantumInformation.Papers.ControlRevUR25.dmConcurrence β J D ≤ 1",
+    "statement_sha256": "89342abc1759b2cfeb9eb2b10f81702bc041c2ce9fc843ba54c9e4e8fb1066c0"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq22_eq23_performance_W_and_tightness_U": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Theorem 3 (Eqs. 22–23 — Performance `W` and Tightness `U` of the Conditional Reverse UR)**:\nFor any bipartite state `ρ`, observables `Q`, control POVMs `O`, and traditional reverse bound\n`U_tra ≥ ∑_k V(Q_k)`:\n(i) `L ≤ W ≤ U_tra`;\n(ii) Whenever `0 < L`, `1 ≤ U = W / L`, with optimal tightness `U = 1 ↔ W = L ↔ U_tra = ∑_k V(Q_k)`\n     (verifying the p. 7 observation that `U` is identically `1` whenever `U_tra` is tight).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq22_eq23_performance_W_and_tightness_U : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] {K : ℕ} (ρ : MState (dA × dC)) (Q : Fin K → HermitianMat dA ℂ)\n  (O : Fin K → POVM Λ dC) (U_tra : ℝ),\n  ∑ k, QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight (Q k) ≤ U_tra →\n    QatlibQuantumInformation.Papers.ControlRevUR25.condVarSumL ρ Q O ≤\n        QatlibQuantumInformation.Papers.ControlRevUR25.perfW U_tra ρ Q O ∧\n      QatlibQuantumInformation.Papers.ControlRevUR25.perfW U_tra ρ Q O ≤ U_tra ∧\n        (0 < QatlibQuantumInformation.Papers.ControlRevUR25.condVarSumL ρ Q O →\n          1 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.tightnessU U_tra ρ Q O ∧\n            (QatlibQuantumInformation.Papers.ControlRevUR25.tightnessU U_tra ρ Q O = 1 ↔\n              U_tra = ∑ k, QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight (Q k)))",
+    "statement_sha256": "eaaaeed627ebd4d6dc5ba3e2bdee9c57465379e1b098686f609039e5d77e6ba6"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e001_eq18_missing_zz_term": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Erratum `e001` (p. 5, Eq. 18 line 2)**:\nOmitting `+(J/2) σ_{1z}σ_{2z}` from the ladder form in Eq. (18) line 2 yields a matrix strictly\ndifferent from Eq. (18) line 1 for every `J ≠ 0` (differing on entry `(0, 0)` by `J / 2 ≠ 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ControlRevUR25",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_e001_eq18_missing_zz_term : ∀ (J D : ℝ),\n  J ≠ 0 →\n    QatlibQuantumInformation.Papers.ControlRevUR25.heisenbergDMHamiltonian J D ≠\n      ↑J •\n        ((1 + Complex.I * ↑D) •\n            QatlibQuantumInformation.Papers.ControlRevUR25.dmKron4\n              QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaPlus\n              QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaMinus +\n          (1 - Complex.I * ↑D) •\n            QatlibQuantumInformation.Papers.ControlRevUR25.dmKron4\n              QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaMinus\n              QatlibQuantumInformation.Papers.ControlRevUR25.dmSigmaPlus)",
+    "statement_sha256": "5200b078b00ec1c9271ece95cdd7e7f3a727a392666b90db2c2fcedd91d73183"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e002_eq19_rho22_exponent_sign": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Erratum `e002` (p. 5, Eq. 19)**:\nPrinting `ρ₂₂ = ρ₃₃ = e^{β(J-δ)/2}(1 + e^{-βδ})/2` instead of `1 + e^{βδ}` violates\n`Tr(ρ) = 1` at `β = 1, J = 1, D = 0` (`δ = 2`): the printed diagonal sum is strictly smaller\nthan the partition function `Z = 2 e^{-1/2}(1 + e cosh 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ControlRevUR25",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_e002_eq19_rho22_exponent_sign : have β := 1;\nhave J := 1;\nhave D := 0;\nhave δ := QatlibQuantumInformation.Papers.ControlRevUR25.dmDelta J D;\nhave printedDiagSum := 2 * Real.exp (-β * J / 2) + Real.exp (β * (J - δ) / 2) * (1 + Real.exp (-β * δ));\nprintedDiagSum < QatlibQuantumInformation.Papers.ControlRevUR25.dmPartitionZ β J D",
+    "statement_sha256": "b8942249cc6fb431eb6d50b2a53748919fc97988a1be4dcca5553c5155e1f2cb"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.erratum_e003_eq20_concurrence_exponent_sign": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/HeisenbergDMThermal.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.HeisenbergDMThermal",
+    "note": "**Erratum `e003` (p. 5, Eq. 20)**:\nPrinting `- e^{βJ/2}` instead of `- e^{-βJ/2}` inside Eq. (20) strictly underestimates Wootters\nconcurrence at `β = 1, J = 1, D = 0` (`e^{-1/2} < e^{1/2}`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "ControlRevUR25",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_e003_eq20_concurrence_exponent_sign : have β := 1;\nhave J := 1;\nhave D := 0;\nhave δ := QatlibQuantumInformation.Papers.ControlRevUR25.dmDelta J D;\nhave printedC :=\n  2 / QatlibQuantumInformation.Papers.ControlRevUR25.dmPartitionZ β J D *\n    max (1 / 2 * |Real.exp (β * (J - δ) / 2) * (1 - Real.exp (β * δ))| - Real.exp (β * J / 2)) 0;\nprintedC < QatlibQuantumInformation.Papers.ControlRevUR25.dmConcurrence β J D",
+    "statement_sha256": "3cca2d945e94a1f52ee1fcfe9f63f4c5cd93f6e36bac3913f2f8829a87be3412"
+  },
   "QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp_nonneg": {
     "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
     "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
@@ -15002,6 +15095,37 @@
     "statement": "theorem eq17_erratum_and_strict_k4 : ∀ (c : ℝ),\n  0 < c →\n    c < 2 →\n      have β₂ := 2 * Real.pi / 3;\n      have β₃ := 4 * Real.pi / 3;\n      have β₄ := 2 * Real.pi;\n      have H₁ := !![1, ↑c; ↑c, 1];\n      2 * (↑c * Complex.exp (-(↑β₂ * Complex.I))).im + 2 * (↑c * Complex.exp (-(↑β₃ * Complex.I))).im +\n            2 * (↑c * Complex.exp (-(↑β₄ * Complex.I))).im =\n          0 ∧\n        QatlibQuantumInformation.Papers.FourObsUR25.obsVar QatlibQuantumInformation.Papers.FourObsUR25.ket0State H₁ <\n          1 / √3 *\n            (‖QatlibQuantumInformation.Papers.FourObsUR25.expVal QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                    (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                      (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₂))‖ +\n                ‖QatlibQuantumInformation.Papers.FourObsUR25.expVal\n                    QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                    (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                      (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₃))‖ +\n              ‖QatlibQuantumInformation.Papers.FourObsUR25.expVal QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                  (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                    (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₄))‖)",
     "statement_sha256": "41af2bf93e4b90504e9f308079ececdc4bdba8dc4c3af51fa831a1a41ebc9d30"
   },
+  "QatlibQuantumInformation.Papers.FourObsUR25.eq17_strict_k4_lt_inv_sqrt3": {
+    "file": "QatlibQuantumInformation/Papers/FourObsUR25/ComparisonAndPauliDecomp.lean",
+    "module": "QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp",
+    "note": "Positive proof of Eq. (17) strict inequality `k₄ < 1 / √3` for `0 < c < 2` (Sec. IV p. 3).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "FourObsUR25"
+      }
+    ],
+    "statement": "theorem eq17_strict_k4_lt_inv_sqrt3 : ∀ (c : ℝ),\n  0 < c →\n    c < 2 →\n      have β₂ := 2 * Real.pi / 3;\n      have β₃ := 4 * Real.pi / 3;\n      have β₄ := 2 * Real.pi;\n      have H₁ := !![1, ↑c; ↑c, 1];\n      QatlibQuantumInformation.Papers.FourObsUR25.obsVar QatlibQuantumInformation.Papers.FourObsUR25.ket0State H₁ <\n        1 / √3 *\n          (‖QatlibQuantumInformation.Papers.FourObsUR25.expVal QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                  (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                    (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₂))‖ +\n              ‖QatlibQuantumInformation.Papers.FourObsUR25.expVal QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                  (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                    (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₃))‖ +\n            ‖QatlibQuantumInformation.Papers.FourObsUR25.expVal QatlibQuantumInformation.Papers.FourObsUR25.ket0State\n                (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁\n                  (QatlibQuantumInformation.Papers.FourObsUR25.tightObs β₄))‖)",
+    "statement_sha256": "91bc64c04c7b2f6212c989db300a847f79ffc0e995011946baea9401d0958e25"
+  },
+  "QatlibQuantumInformation.Papers.FourObsUR25.erratum_e001_p3_unabsoluted_sum_vanishes": {
+    "file": "QatlibQuantumInformation/Papers/FourObsUR25/ComparisonAndPauliDecomp.lean",
+    "module": "QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp",
+    "note": "Dedicated Lean evidence for erratum `e001` (Sec. IV p. 3): the un-absoluted intermediate sum\n`∑_{j=2}^4 2 Im(c e^{-i β_j})` vanishes identically for `β_j = 2π/3, 4π/3, 2π`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "FourObsUR25",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_e001_p3_unabsoluted_sum_vanishes : ∀ (c : ℝ),\n  0 < c →\n    c < 2 →\n      have β₂ := 2 * Real.pi / 3;\n      have β₃ := 4 * Real.pi / 3;\n      have β₄ := 2 * Real.pi;\n      2 * (↑c * Complex.exp (-(↑β₂ * Complex.I))).im + 2 * (↑c * Complex.exp (-(↑β₃ * Complex.I))).im +\n          2 * (↑c * Complex.exp (-(↑β₄ * Complex.I))).im =\n        0",
+    "statement_sha256": "87ec2d8696fdfa328cfd21c7de707f7b4d3fc5adb8b2bb27340ad02c46ce986a"
+  },
   "QatlibQuantumInformation.Papers.FourObsUR25.expVal_comm_re_zero": {
     "file": "QatlibQuantumInformation/Papers/FourObsUR25/FourObservableUR.lean",
     "module": "QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR",
@@ -15209,6 +15333,38 @@
     ],
     "statement": "theorem robertson_from_four_obs_eq14 : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (ν : MState d) {H₁ H₂ : Matrix d d ℂ},\n  H₁.IsHermitian →\n    H₂.IsHermitian →\n      1 / 2 *\n          ‖QatlibQuantumInformation.Papers.FourObsUR25.expVal ν\n              (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁ H₂)‖ ≤\n        √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν H₁) *\n          √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν H₂)",
     "statement_sha256": "3b601365677f1f15e386458de1756fa4db152c0559f01245f8fc22be8d7519f7"
+  },
+  "QatlibQuantumInformation.Papers.FourObsUR25.sec4_fig1_comparison_with_refs12_and_14": {
+    "file": "QatlibQuantumInformation/Papers/FourObsUR25/ComparisonAndPauliDecomp.lean",
+    "module": "QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp",
+    "note": "**Theorem 1 (Sec. IV Fig. 1 — Exact Analytical Comparison with Refs. [12] and [14])**:\nFor every `0 ≤ t ≤ 1` on `ν(t) = diag(1 - t, t)` with `H₁ = σ_z` and\n`H₂, H₃, H₄ = tightObs (2π/3, 4π/3, 2π)`:\n(i) Exact pairwise variances: `obsVar ν (H₁ + H_j) = 1 + 4t - 4t²` (`j = 2, 3, 4`) and\n    `obsVar ν (H_i + H_j) = 1` (`2 ≤ i < j ≤ 4`), so Ref. [14]'s bound evaluates to\n    `2 + 4t - 4t² - √(1 + 4t - 4t²)`;\n(ii) Exact total sum `H₂ + H₃ + H₄ = 3 I₂`, `obsVar ν (H₁ + H₂ + H₃ + H₄) = 4t(1 - t)`, and\n     the `4 × 4` correlation matrix `fig1CorrMatrix t` has exact eigenvalues `{1, 3 - 3t, 3t, 0}`\n     with maximum `max (3 - 3t) (3t) > 0`, giving Ref. [12]'s Eq. (18) bound\n     `4t(1 - t) / max (3 - 3t) (3t)`;\n(iii) For all `t ∈ [0, 1/5]` and `t ∈ [4/5, 1]` (including exact saturation `3 = 3` at `t = 0, 1`),\n      Eq. (11)'s bound `3 |1 - 2t|` strictly exceeds BOTH Ref. [12]'s and Ref. [14]'s bounds.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "FourObsUR25"
+      }
+    ],
+    "statement": "theorem sec4_fig1_comparison_with_refs12_and_14 : ∀ (t : ℝ) (ht0 : 0 ≤ t) (ht1 : t ≤ 1),\n  have ν := QatlibQuantumInformation.Papers.FourObsUR25.diagQubitState t ht0 ht1;\n  have H₁ := !![1, 0; 0, -1];\n  have H₂ := QatlibQuantumInformation.Papers.FourObsUR25.tightObs (2 * Real.pi / 3);\n  have H₃ := QatlibQuantumInformation.Papers.FourObsUR25.tightObs (4 * Real.pi / 3);\n  have H₄ := QatlibQuantumInformation.Papers.FourObsUR25.tightObs (2 * Real.pi);\n  have B14 :=\n    1 / (4 - 2) *\n      (QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₂) +\n                  QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₃) +\n                QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₄) +\n              QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₃) +\n            QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₄) +\n          QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₃ + H₄) -\n        1 / (4 - 1) ^ 2 *\n          (√(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₂)) +\n                      √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₃)) +\n                    √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₄)) +\n                  √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₃)) +\n                √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₄)) +\n              √(QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₃ + H₄))) ^\n            2);\n  have lamMaxM := max (3 - 3 * t) (3 * t);\n  have B12 := QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₂ + H₃ + H₄) / lamMaxM;\n  (QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₂) = 1 + 4 * t - 4 * t ^ 2 ∧\n      QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₃) = 1 + 4 * t - 4 * t ^ 2 ∧\n        QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₄) = 1 + 4 * t - 4 * t ^ 2 ∧\n          QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₃) = 1 ∧\n            QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₂ + H₄) = 1 ∧\n              QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₃ + H₄) = 1 ∧\n                B14 = 2 + 4 * t - 4 * t ^ 2 - √(1 + 4 * t - 4 * t ^ 2)) ∧\n    (H₂ + H₃ + H₄ = 3 • 1 ∧\n        QatlibQuantumInformation.Papers.FourObsUR25.obsVar ν (H₁ + H₂ + H₃ + H₄) = 4 * t * (1 - t) ∧\n          (∃ v1 v2 v3 v4,\n              v1 ≠ 0 ∧\n                v2 ≠ 0 ∧\n                  v3 ≠ 0 ∧\n                    v4 ≠ 0 ∧\n                      (QatlibQuantumInformation.Papers.FourObsUR25.fig1CorrMatrix t).mulVec v1 = 1 • v1 ∧\n                        (QatlibQuantumInformation.Papers.FourObsUR25.fig1CorrMatrix t).mulVec v2 = ↑(3 - 3 * t) • v2 ∧\n                          (QatlibQuantumInformation.Papers.FourObsUR25.fig1CorrMatrix t).mulVec v3 = ↑(3 * t) • v3 ∧\n                            (QatlibQuantumInformation.Papers.FourObsUR25.fig1CorrMatrix t).mulVec v4 = 0 • v4) ∧\n            1 ≤ lamMaxM ∧ B12 = 4 * t * (1 - t) / lamMaxM) ∧\n      (t ≤ 1 / 5 ∨ 4 / 5 ≤ t → B14 < 3 * |1 - 2 * t| ∧ B12 < 3 * |1 - 2 * t|)",
+    "statement_sha256": "57da9470ef9ce4d7d682fce7530af88d62b43bf461ec0b67e1e4f9f2af2d42d3"
+  },
+  "QatlibQuantumInformation.Papers.FourObsUR25.sec5_blockR_pauli_kronecker_decomposition": {
+    "file": "QatlibQuantumInformation/Papers/FourObsUR25/ComparisonAndPauliDecomp.lean",
+    "module": "QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp",
+    "note": "**Theorem 2 (Sec. V p. 4 — Pauli Kronecker Decompositions of `R` and `R R†`)**:\n(i) For any finite dimension `d` and matrices `H₁, H₂, H₃, H₄ : Matrix d d ℂ`, the Eq. (4) block\n    operator `blockR` satisfies the exact Pauli Kronecker expansion\n    `blockR H₁ H₂ H₃ H₄ = I₂ ⊗ H₁ + (i σ₃) ⊗ H₂ + (i σ₁) ⊗ H₃ + (i σ₂) ⊗ H₄`;\n(ii) For Hermitian `H₁, H₂, H₃` with `H₄ = 0`, the 3-observable product `R R†` expands as\n     `I₂ ⊗ (H₁² + H₂² + H₃²) - (i σ₃) ⊗ [H₁, H₂] - (i σ₁) ⊗ [H₁, H₃] + (i σ₂) ⊗ [H₂, H₃]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "FourObsUR25"
+      }
+    ],
+    "statement": "theorem sec5_blockR_pauli_kronecker_decomposition : ∀ {d : Type u_1} [inst : Fintype d] [DecidableEq d] (H₁ H₂ H₃ H₄ : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.FourObsUR25.blockR H₁ H₂ H₃ H₄ =\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 H₁ +\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma3)\n              H₂ +\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma1)\n            H₃ +\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma2)\n          H₄ ∧\n    (H₁.IsHermitian →\n      H₂.IsHermitian →\n        H₃.IsHermitian →\n          QatlibQuantumInformation.Papers.FourObsUR25.blockR H₁ H₂ H₃ 0 *\n              (QatlibQuantumInformation.Papers.FourObsUR25.blockR H₁ H₂ H₃ 0).conjTranspose =\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (H₁ * H₁ + H₂ * H₂ + H₃ * H₃) -\n                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n                    (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma3)\n                    (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁ H₂) -\n                Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n                  (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma1)\n                  (QatlibQuantumInformation.Papers.FourObsUR25.comm H₁ H₃) +\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n                (Complex.I • QatlibQuantumInformation.Papers.FourObsUR25.pSigma2)\n                (QatlibQuantumInformation.Papers.FourObsUR25.comm H₂ H₃))",
+    "statement_sha256": "4959cb834a2d3b02d87358228ccf46d0b6236c82a8708e89e3d911b3f2cbd689"
   },
   "QatlibQuantumInformation.Papers.FourObsUR25.three_obs_prod_eq2": {
     "file": "QatlibQuantumInformation/Papers/FourObsUR25/FourObservableUR.lean",
@@ -19138,6 +19294,54 @@
     ],
     "statement": "theorem isHermitian : ∀ {d : ℕ} {ρ : Matrix (Fin d) (Fin d) ℂ}, QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix ρ → ρ.IsHermitian",
     "statement_sha256": "1068954f6210b1804c90c42f020af37d04960c63ed28c99ced69adaeaeafe0f4"
+  },
+  "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_exact_pauli_variance_benchmark": {
+    "file": "QatlibQuantumInformation/Papers/GeoOptUR26/CuttingPlaneAlgorithm.lean",
+    "module": "QatlibQuantumInformation.Papers.GeoOptUR26.CuttingPlaneAlgorithm",
+    "note": "**Theorem 3 (Exact Zero-Gap Algorithm 1 Benchmark Certification on Qubit Pauli Observables)**:\nOn the qubit Pauli-`Z` variance objective `F(z) = 1 - z²` over `MIBS(σ_z) = [-1, 1]` and the\ntwo-observable `(σ_x, σ_z)` variance sum `G(α_x, α_z) = 2 - α_x² - α_z²` over `MIBS(σ_x, σ_z)`:\n(i) For `σ_z`, the box vertices `V_0 = {-1, 1}` achieve `f_- = 0` while ground state `|0⟩⟨0|`\n    achieves `f_+ = 0`, giving exact zero-gap termination `δ = 0 ≤ ε` on iteration `k = 0`;\n(ii) For `(σ_x, σ_z)`, every `α ∈ MIBS(σ_x, σ_z)` satisfies `α_0² + α_1² ≤ 1` (hence\n     `1 ≤ 2 - α_0² - α_1²`), and `|0⟩⟨0|` attains `2 - 0² - 1² = 1`, certifying the exact\n     tight bound `sInf = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GeoOptUR26"
+      }
+    ],
+    "statement": "theorem alg1_exact_pauli_variance_benchmark : have σx := !![0, 1; 1, 0];\nhave σz := !![1, 0; 0, -1];\nhave A1 := ![σz];\nhave A2 := ![σx, σz];\nhave F1 := fun α => 1 - α 0 ^ 2;\nhave F2 := fun α => 2 - α 0 ^ 2 - α 1 ^ 2;\n(∀ α ∈ QatlibQuantumInformation.Papers.GeoOptUR26.mibs A1, 0 ≤ F1 α) ∧\n  (∃ ρ,\n      QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix ρ ∧\n        F1 (QatlibQuantumInformation.Papers.GeoOptUR26.expVec A1 ρ) = 0) ∧\n    (∀ α ∈ QatlibQuantumInformation.Papers.GeoOptUR26.mibs A2, 1 ≤ F2 α) ∧\n      ∃ ρ,\n        QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix ρ ∧\n          F2 (QatlibQuantumInformation.Papers.GeoOptUR26.expVec A2 ρ) = 1",
+    "statement_sha256": "93bae52a9515ca5c531d7403f7a85a983f95f4cbc27d93967b85cc615e709f76"
+  },
+  "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_iteration_monotonicity_and_termination_certificate": {
+    "file": "QatlibQuantumInformation/Papers/GeoOptUR26/CuttingPlaneAlgorithm.lean",
+    "module": "QatlibQuantumInformation.Papers.GeoOptUR26.CuttingPlaneAlgorithm",
+    "note": "**Theorem 2 (Multi-Iteration Invariant, Monotonic Tightening, and `ε`-Termination Certificate\n— Algorithm 1, Lines 4–20)**:\nFor any valid initial outer polytope `Z_0 ⊇ Z`, cut directions `gSeq`, and certified per-iteration\nbounds `fLo j ≤ F_opt ≤ fHi j`:\n(i) **Polytope nesting invariant**: `Z ⊆ Z_k` and `Z_{k+1} ⊆ Z_k` for all `k : ℕ`;\n(ii) **Monotonic bound and gap tightening**: for all `k : ℕ`,\n     `bestLowerBound fLo k ≤ bestLowerBound fLo (k + 1)`,\n     `bestUpperBound fHi (k + 1) ≤ bestUpperBound fHi k`, and\n     `δ(k + 1) ≤ δ(k)` where `δ(k) = bestUpperBound fHi k - bestLowerBound fLo k`;\n(iii) **Exact `ε`-termination certificate (Lines 12–15, 20)**: whenever `δ(k) ≤ ε`, the returned\n      bracket `[f_-, f_+]` guarantees `f_- ≤ F_opt ≤ f_+`, `0 ≤ f_+ - F_opt ≤ ε`, and\n      `0 ≤ F_opt - f_- ≤ ε`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GeoOptUR26"
+      }
+    ],
+    "statement": "theorem alg1_iteration_monotonicity_and_termination_certificate : ∀ {d m r : ℕ} (hd : 0 < d) {A : Fin m → Matrix (Fin d) (Fin d) ℂ} (hA : ∀ (i : Fin m), (A i).IsHermitian)\n  (s : Fin m → ℝ) (Q : Matrix (Fin m) (Fin r) ℝ) (Z0 : Set (Fin r → ℝ)),\n  QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q ⊆ Z0 →\n    ∀ (gSeq : ℕ → Fin m → ℝ) (F_opt : ℝ) (fLo fHi : ℕ → ℝ),\n      (∀ (j : ℕ), fLo j ≤ F_opt ∧ F_opt ≤ fHi j) →\n        (∀ (k : ℕ),\n            QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q ⊆\n                QatlibQuantumInformation.Papers.GeoOptUR26.alg1PolytopeSeq hd hA s Q Z0 gSeq k ∧\n              QatlibQuantumInformation.Papers.GeoOptUR26.alg1PolytopeSeq hd hA s Q Z0 gSeq (k + 1) ⊆\n                QatlibQuantumInformation.Papers.GeoOptUR26.alg1PolytopeSeq hd hA s Q Z0 gSeq k) ∧\n          (∀ (k : ℕ),\n              QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo k ≤\n                  QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo (k + 1) ∧\n                QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi (k + 1) ≤\n                    QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi k ∧\n                  QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi (k + 1) -\n                      QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo (k + 1) ≤\n                    QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi k -\n                      QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo k) ∧\n            ∀ (k : ℕ) (ε : ℝ),\n              QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi k -\n                    QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo k ≤\n                  ε →\n                QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo k ≤ F_opt ∧\n                  F_opt ≤ QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi k ∧\n                    QatlibQuantumInformation.Papers.GeoOptUR26.bestUpperBound fHi k - F_opt ≤ ε ∧\n                      F_opt - QatlibQuantumInformation.Papers.GeoOptUR26.bestLowerBound fLo k ≤ ε",
+    "statement_sha256": "31ad4111daacc6f483a50688e9f34b75d017a34da358c5f6cc2857fe60528765"
+  },
+  "QatlibQuantumInformation.Papers.GeoOptUR26.alg1_step_soundness_and_cut_validity": {
+    "file": "QatlibQuantumInformation/Papers/GeoOptUR26/CuttingPlaneAlgorithm.lean",
+    "module": "QatlibQuantumInformation.Papers.GeoOptUR26.CuttingPlaneAlgorithm",
+    "note": "**Theorem 1 (Algorithm 1 Step Soundness, Spectral Upper Bound, Cut Validity, and Strict\nVertex Separation — End Matter, p. 7)**:\nAt iteration `k` of Algorithm 1 with concave `F` on `S`, outer polytope `Z_k ⊇ Z` contained in the\nconvex hull of finite vertex set `V_k` (`affineMap s Q '' V_k ⊆ S`), and gradient/direction `g`:\n(i) **Step 1 (Lines 5–7)**: `f_- := min_{v ∈ V_k} F(s + Q v)` satisfies `f_- ≤ F(s + Q z)` for\n    every `z ∈ Z`, and hence `f_- ≤ inf_{z ∈ Z} F(s + Q z)` whenever `Z` is nonempty;\n(ii) **Step 2 (Lines 8–11)**: there exists a pure ground-state density matrix `ρ_min` of `Ω(g)`\n     attaining `Tr(ρ_min Ω(g)) = λ_min(Ω(g))` with `expVec A ρ_min ∈ MIBS(A)`, and for any\n     `z_real ∈ Z` with `s + Q z_real = expVec A ρ_min`, `f_+ := F(s + Q z_real)` satisfies\n     `inf_{z ∈ Z} F(s + Q z) ≤ f_+` and `f_- ≤ f_+`;\n(iii) **Step 3 (Lines 16–17)**: the cut constant satisfies `-λ_min(Ω(g)) = σ_{MIBS(A)}(-g)` and\n      `Z ⊆ Z_k ∩ H(g) ⊆ Z_k`;\n(iv) **Strict separation**: any vertex `z^*` with `gᵀ (s + Q z^*) < λ_min(Ω(g))` is strictly cut\n     off (`z^* ∉ Z_k ∩ H(g)`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GeoOptUR26"
+      }
+    ],
+    "statement": "theorem alg1_step_soundness_and_cut_validity : ∀ {d m r : ℕ} (hd : 0 < d) {A : Fin m → Matrix (Fin d) (Fin d) ℂ} (hA : ∀ (i : Fin m), (A i).IsHermitian)\n  (s : Fin m → ℝ) (Q : Matrix (Fin m) (Fin r) ℝ) {S : Set (Fin m → ℝ)} {F : (Fin m → ℝ) → ℝ},\n  ConcaveOn ℝ S F →\n    ∀ {Zk : Set (Fin r → ℝ)},\n      QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q ⊆ Zk →\n        ∀ {Vk : Finset (Fin r → ℝ)} (hVk_ne : Vk.Nonempty),\n          Zk ⊆ (convexHull ℝ) ↑Vk →\n            (∀ v ∈ Vk, QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q v ∈ S) →\n              ∀ (g : Fin m → ℝ),\n                have fLo := Vk.inf' hVk_ne fun v => F (QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q v);\n                have optSet :=\n                  F ''\n                    QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q ''\n                      QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q;\n                (∀ z ∈ QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q,\n                    fLo ≤ F (QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q z)) ∧\n                  ((QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q).Nonempty → fLo ≤ sInf optSet) ∧\n                    (∃ ρ_min,\n                        QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix ρ_min ∧\n                          QatlibQuantumInformation.Papers.GeoOptUR26.expVal ρ_min\n                                (QatlibQuantumInformation.Papers.GeoOptUR26.effObs A g) =\n                              QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMin hd ⋯ ∧\n                            QatlibQuantumInformation.Papers.GeoOptUR26.expVec A ρ_min ∈\n                                QatlibQuantumInformation.Papers.GeoOptUR26.mibs A ∧\n                              ∀ z_real ∈ QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q,\n                                QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q z_real =\n                                    QatlibQuantumInformation.Papers.GeoOptUR26.expVec A ρ_min →\n                                  sInf optSet ≤ F (QatlibQuantumInformation.Papers.GeoOptUR26.expVec A ρ_min) ∧\n                                    fLo ≤ F (QatlibQuantumInformation.Papers.GeoOptUR26.expVec A ρ_min)) ∧\n                      (-QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMin hd ⋯ =\n                            QatlibQuantumInformation.Papers.GeoOptUR26.supportFunction\n                              (QatlibQuantumInformation.Papers.GeoOptUR26.mibs A) (-g) ∧\n                          QatlibQuantumInformation.Papers.GeoOptUR26.feasibleZ A s Q ⊆\n                              Zk ∩ QatlibQuantumInformation.Papers.GeoOptUR26.alg1CutHalfSpace hd hA s Q g ∧\n                            Zk ∩ QatlibQuantumInformation.Papers.GeoOptUR26.alg1CutHalfSpace hd hA s Q g ⊆ Zk) ∧\n                        ∀ (z_star : Fin r → ℝ),\n                          QatlibQuantumInformation.Papers.GeoOptUR26.realDot g\n                                (QatlibQuantumInformation.Papers.GeoOptUR26.affineMap s Q z_star) <\n                              QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMin hd ⋯ →\n                            z_star ∉ Zk ∩ QatlibQuantumInformation.Papers.GeoOptUR26.alg1CutHalfSpace hd hA s Q g",
+    "statement_sha256": "11435840066126767433eaa6d5c099d7c0eb425949f202ae7f59229c5c9c67ce"
   },
   "QatlibQuantumInformation.Papers.GeoOptUR26.bornProb_effectivePOVM_eq_concatDist": {
     "file": "QatlibQuantumInformation/Papers/GeoOptUR26/GeometricOptUR.lean",
@@ -26112,6 +26316,102 @@
     ],
     "statement": "theorem eq16_strictly_tighter_eq23_witness : ∃ a,\n  1 / 3 *\n      (‖∑ i, a i‖ ^ 2 +\n        2 / (3 * (3 - 1)) * (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3, ‖a p.1 - a p.2‖) ^ 2) <\n    1 / (2 * 3 - 2) *\n      (2 / (3 * (3 - 1)) * (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3, ‖a p.1 - a p.2‖) ^ 2 +\n        ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3, ‖a p.1 + a p.2‖ ^ 2)",
     "statement_sha256": "386753d52b09496fe9d12389b5da5d264208672931b7272210dac24d5f1d8586"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "theorem eqBlochMat_herm : ∀ (r θ : ℝ),\n  (QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ).conjTranspose =\n    QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem eqBlochMat_herm : ∀ (r θ : ℝ),\n  (QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ).conjTranspose =\n    QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ",
+    "statement_sha256": "dcc113baa4531eeee3d49c353b05da9f8cdd951142db986c3b0cb401a1dd994c"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "theorem eqBlochMat_posSemidef : ∀ {r : ℝ}, 0 ≤ r → r ≤ 1 → ∀ (θ : ℝ), (QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem eqBlochMat_posSemidef : ∀ {r : ℝ}, 0 ≤ r → r ≤ 1 → ∀ (θ : ℝ), (QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ).PosSemidef",
+    "statement_sha256": "91fa845c321287cfdc3372febf715278f4b092ecbbae81cc432746f2aea1d331"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.eqBloch_wyd_exact": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "Exact closed-form WYD skew information on equatorial Bloch states `ρ(r, θ)` for ANY `2×2`\noperator `A`: `I_ρ^α(A) = -(1/2) ((p^α - q^α)(p^{1-α} - q^{1-α}) / r²) Re Tr([ρ, A†][ρ, A])`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem eqBloch_wyd_exact : ∀ {r : ℝ} (hr0 : 0 < r) (hr1 : r ≤ 1) (θ : ℝ) {α : ℝ} (hα0 : 0 < α) (hα1 : α < 1) (A : Matrix (Fin 2) (Fin 2) ℂ),\n  have ρ := QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochState r θ ⋯ hr1;\n  have p := (1 + r) / 2;\n  have q := (1 - r) / 2;\n  QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo\n      (QatlibQuantumInformation.Papers.MetricSkewUR23.wydKernel α hα0 hα1) ρ A =\n    -(1 / 2) * ((p ^ α - q ^ α) * (p ^ (1 - α) - q ^ (1 - α)) / r ^ 2) *\n      ((QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ * A.conjTranspose -\n              A.conjTranspose * QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ) *\n            (QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ * A -\n              A * QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochMat r θ)).trace.re",
+    "statement_sha256": "57a5bcc0b66744a188f864dc51128ab1649509200217f548f9f8a0b8366dd833"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "**Theorem 1 (Example 1, Sec. III & Fig. 1 — Pauli Observables on `ρ(√3/2, θ)` with `α = 1/3`)**:\nFor `r = √3 / 2`, `α = 1/3`, and `A = ![σ_x, σ_y, σ_z]`:\n(i) Exact closed-form WYD skew information:\n    `I_ρ^{1/3}(σ_x) = κ sin² θ`, `I_ρ^{1/3}(σ_y) = κ cos² θ`, `I_ρ^{1/3}(σ_z) = κ`,\n    giving constant sum `I_ρ^{1/3}(σ_x) + I_ρ^{1/3}(σ_y) + I_ρ^{1/3}(σ_z) = 2 κ` independent of `θ`;\n(ii) Theorem 1 / Corollary 1 holds for all `θ : ℝ`;\n(iii) At `θ = 0`, Theorem 1's `x = 1` bound strictly exceeds Ren et al.'s bound (Eq. 21/24)\n      by `(1/18) κ (3 - 2√2) > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem example1_pauli_wyd_exact_and_theorem1 : ∀ (θ : ℝ),\n  let r := √3 / 2;\n  have hr0 := QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_1;\n  have hr1 := QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_2;\n  have ρ := QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochState r θ ⋯ hr1;\n  have ρ0 := QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochState r 0 ⋯ hr1;\n  let α := 1 / 3;\n  have hα0 := QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_3;\n  have hα1 := QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_4;\n  have K := QatlibQuantumInformation.Papers.MetricSkewUR23.wydKernel α hα0 hα1;\n  have p := (1 + r) / 2;\n  have q := (1 - r) / 2;\n  have κ := (p ^ α - q ^ α) * (p ^ (1 - α) - q ^ (1 - α));\n  have A :=\n    ![QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliX, QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliY,\n      QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliZ];\n  (QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n          QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliX =\n        κ * Real.sin θ ^ 2 ∧\n      QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n            QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliY =\n          κ * Real.cos θ ^ 2 ∧\n        QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n              QatlibQuantumInformation.Papers.MetricSkewUR23.exPauliZ =\n            κ ∧\n          ∑ i, QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (A i) = 2 * κ) ∧\n    0 < κ ∧\n      1 / 3 *\n          (QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ0 (∑ i, A i) +\n            1 / 3 *\n              (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                  √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ0 (A p.1 - A p.2))) ^\n                2) <\n        1 / 4 *\n          (1 / 3 *\n              (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                  √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ0 (A p.1 - A p.2))) ^\n                2 +\n            ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n              QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ0 (A p.1 + A p.2))",
+    "statement_sha256": "e8fbaf838370deda5233c8397f9096e4657f6cea05615e847c836badb51615d9"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.example2_three_channels_cptp_and_theorem2": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "**Theorem 2 (Example 2, Sec. IV & Fig. 2 — CPTP Completeness and Theorem 2 Instantiation\nfor Amplitude Damping, Phase Damping, and Bit-Flip Channels)**:\nFor every `0 ≤ q < 1`, `θ : ℝ`, and `α = 1/3` on `ρ = eqBlochState (√3/2) θ`:\n(i) All three Kraus families `(ℰ, φ, Λ)` are exact trace-preserving quantum channels\n    (`∑_i K_i† K_i = I₂`);\n(ii) Theorem 2 (Eqs. 29–32) holds for the channel triple `(ℰ, φ, Λ)` under any Kraus permutations\n     `π : Fin 3 → Equiv.Perm (Fin 2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem example2_three_channels_cptp_and_theorem2 : ∀ (q θ : ℝ),\n  0 ≤ q →\n    q < 1 →\n      ∀ (π : Fin 3 → Equiv.Perm (Fin 2)),\n        let r := √3 / 2;\n        have hr0 := QatlibQuantumInformation.Papers.MetricSkewUR23.example2_three_channels_cptp_and_theorem2._proof_1;\n        have hr1 := QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_2;\n        have ρ := QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochState r θ hr0 hr1;\n        have K :=\n          QatlibQuantumInformation.Papers.MetricSkewUR23.wydKernel (1 / 3)\n            QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_3\n            QatlibQuantumInformation.Papers.MetricSkewUR23.example1_pauli_wyd_exact_and_theorem1._proof_4;\n        have E :=\n          ![QatlibQuantumInformation.Papers.MetricSkewUR23.ampDampKraus q,\n            QatlibQuantumInformation.Papers.MetricSkewUR23.phaseDampKraus q,\n            QatlibQuantumInformation.Papers.MetricSkewUR23.bitFlipKraus q];\n        ∑ i,\n              (QatlibQuantumInformation.Papers.MetricSkewUR23.ampDampKraus q i).conjTranspose *\n                QatlibQuantumInformation.Papers.MetricSkewUR23.ampDampKraus q i =\n            1 ∧\n          ∑ i,\n                (QatlibQuantumInformation.Papers.MetricSkewUR23.phaseDampKraus q i).conjTranspose *\n                  QatlibQuantumInformation.Papers.MetricSkewUR23.phaseDampKraus q i =\n              1 ∧\n            ∑ i,\n                  (QatlibQuantumInformation.Papers.MetricSkewUR23.bitFlipKraus q i).conjTranspose *\n                    QatlibQuantumInformation.Papers.MetricSkewUR23.bitFlipKraus q i =\n                1 ∧\n              max\n                  (1 / (3 - 2) *\n                    ((∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                        QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                          E p.1 ((π p.1) i) + E p.2 ((π p.2) i)) -\n                      1 / (3 - 1) ^ 2 *\n                        (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                            √(QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                                E p.1 ((π p.1) i) + E p.2 ((π p.2) i))) ^\n                          2))\n                  (max\n                    (1 / 3 *\n                      ((QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                          ∑ s, E s ((π s) i)) +\n                        2 / (3 * (3 - 1)) *\n                          (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                              √(QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                                  E p.1 ((π p.1) i) - E p.2 ((π p.2) i))) ^\n                            2))\n                    (max\n                      (1 / (2 * 3 - 2) *\n                        (2 / (3 * (3 - 1)) *\n                            (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                                √(QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                                    E p.1 ((π p.1) i) + E p.2 ((π p.2) i))) ^\n                              2 +\n                          ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                            QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                              E p.1 ((π p.1) i) - E p.2 ((π p.2) i)))\n                      (1 / (2 * 3 - 2) *\n                        (2 / (3 * (3 - 1)) *\n                            (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                                √(QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                                    E p.1 ((π p.1) i) - E p.2 ((π p.2) i))) ^\n                              2 +\n                          ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                            QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ fun i =>\n                              E p.1 ((π p.1) i) + E p.2 ((π p.2) i))))) ≤\n                ∑ s, QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo K ρ (E s)",
+    "statement_sha256": "9d5a7adb4ce1e6f68dc2ecc572874312d36fdebc0b1cdb5d4c355c06a32498c5"
+  },
+  "QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5": {
+    "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/Examples.lean",
+    "module": "QatlibQuantumInformation.Papers.MetricSkewUR23.Examples",
+    "note": "**Theorem 3 (Example 3, Sec. IV & Fig. 3 — Unitary Operators `U₁, U₂, U₃` on `ρ(1/√2, θ)`\nwith `α = 1/4`)**:\n(i) `U₁, U₂, U₃` are exact `2 × 2` unitaries (`U_s† U_s = I₂`);\n(ii) On `ρ = eqBlochState (1/√2) θ` with `α = 1/4`, their WYD skew informations equal\n     `I_ρ^{1/4}(U₁) = κ sin²(π/8) sin² θ`, `I_ρ^{1/4}(U₂) = κ sin²(π/8) cos² θ`,\n     `I_ρ^{1/4}(U₃) = κ sin²(π/8)`, giving constant sum `2 κ sin²(π/8)` independent of `θ`;\n(iii) Corollary 5 (Eq. 36) holds for `(U₁, U₂, U₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MetricSkewUR23"
+      }
+    ],
+    "statement": "theorem example3_pauli_rotations_unitary_and_corollary5 : ∀ (θ : ℝ),\n  let r := 1 / √2;\n  have hr0 := QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5._proof_1;\n  have hr1 := QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5._proof_2;\n  have ρ := QatlibQuantumInformation.Papers.MetricSkewUR23.eqBlochState r θ ⋯ hr1;\n  let α := 1 / 4;\n  have hα0 := QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5._proof_3;\n  have hα1 := QatlibQuantumInformation.Papers.MetricSkewUR23.example3_pauli_rotations_unitary_and_corollary5._proof_4;\n  have K := QatlibQuantumInformation.Papers.MetricSkewUR23.wydKernel α hα0 hα1;\n  have p := (1 + r) / 2;\n  have q := (1 - r) / 2;\n  have κ := (p ^ α - q ^ α) * (p ^ (1 - α) - q ^ (1 - α));\n  have U :=\n    ![QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U1, QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U2,\n      QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U3];\n  (QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U1.conjTranspose *\n          QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U1 =\n        1 ∧\n      QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U2.conjTranspose *\n            QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U2 =\n          1 ∧\n        QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U3.conjTranspose *\n            QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U3 =\n          1) ∧\n    (QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n            QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U1 =\n          κ * Real.sin (Real.pi / 8) ^ 2 * Real.sin θ ^ 2 ∧\n        QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n              QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U2 =\n            κ * Real.sin (Real.pi / 8) ^ 2 * Real.cos θ ^ 2 ∧\n          QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ\n                QatlibQuantumInformation.Papers.MetricSkewUR23.ex3U3 =\n              κ * Real.sin (Real.pi / 8) ^ 2 ∧\n            ∑ s, QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U s) =\n              2 * κ * Real.sin (Real.pi / 8) ^ 2) ∧\n      max\n          (1 / (3 - 2) *\n            (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 + U p.2) -\n              1 / (3 - 1) ^ 2 *\n                (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                    √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 + U p.2))) ^\n                  2))\n          (max\n            (1 / 3 *\n              (QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (∑ s, U s) +\n                2 / (3 * (3 - 1)) *\n                  (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                      √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 - U p.2))) ^\n                    2))\n            (max\n              (1 / (2 * 3 - 2) *\n                (2 / (3 * (3 - 1)) *\n                    (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                        √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 + U p.2))) ^\n                      2 +\n                  ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                    QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 - U p.2)))\n              (1 / (2 * 3 - 2) *\n                (2 / (3 * (3 - 1)) *\n                    (∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                        √(QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 - U p.2))) ^\n                      2 +\n                  ∑ p ∈ QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet 3,\n                    QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U p.1 + U p.2))))) ≤\n        ∑ s, QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo K ρ (U s)",
+    "statement_sha256": "07f4a89c257c242eda542d6eb3c47e1b570f62986cf3e670957aa39fa375da79"
   },
   "QatlibQuantumInformation.Papers.MetricSkewUR23.frobVar_eq_sq_frobStdDev": {
     "file": "QatlibQuantumInformation/Papers/MetricSkewUR23/MetricSkewUR.lean",
@@ -49169,6 +49469,70 @@
     "statement": "theorem xLog2_zero : QatlibQuantumInformation.Papers.TeleportQD15.xLog2 0 = 0",
     "statement_sha256": "c0b49de0edcf5e4f09a04d2297d2ac6f0c798578e2b7873c0a891996cc5f1ec1"
   },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.complete": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "theorem complete : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ}, QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∑ i, P i = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem complete : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ}, QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∑ i, P i = 1",
+    "statement_sha256": "55dbb7378f72451325f2368ddb61f3ebeeb92061dc004cae06bb6aae45e59e7e"
+  },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.herm": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "theorem herm : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i : ι), (P i).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem herm : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i : ι), (P i).IsHermitian",
+    "statement_sha256": "e37203428083f87eadd6da6a7432e76c6e69723dcc28a12e11c0608e9521b9eb"
+  },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.idem": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "theorem idem : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i : ι), P i * P i = P i",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem idem : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i : ι), P i * P i = P i",
+    "statement_sha256": "e8cd8dbd28a181151410398142618137de3561a7e42b18a987e647645556d25a"
+  },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution.orth": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "theorem orth : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i j : ι), i ≠ j → P i * P j = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem orth : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  {P : ι → Matrix d d ℂ},\n  QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P → ∀ (i j : ι), i ≠ j → P i * P j = 0",
+    "statement_sha256": "a0444f5b2183ad13ea3b03f8e4f0266789e14954a7a68012f7a01ba912eae609"
+  },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",
     "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR",
@@ -49295,6 +49659,38 @@
     ],
     "statement": "theorem robertson_schrodinger_mixed : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A B : Matrix d d ℂ},\n  A.IsHermitian →\n    B.IsHermitian →\n      0 ≤ QatlibQuantumInformation.Papers.ThermoFlowUR24.mVar ρ A ∧\n        0 ≤ QatlibQuantumInformation.Papers.ThermoFlowUR24.mVar ρ B ∧\n          1 / 4 * ‖QatlibQuantumInformation.Papers.ThermoFlowUR24.mCommExpect ρ A B‖ ^ 2 +\n              QatlibQuantumInformation.Papers.ThermoFlowUR24.mCov ρ A B ^ 2 ≤\n            QatlibQuantumInformation.Papers.ThermoFlowUR24.mVar ρ A *\n              QatlibQuantumInformation.Papers.ThermoFlowUR24.mVar ρ B",
     "statement_sha256": "ef4b33b74812245925ea0a80d5e345adf8bdc536d39cd3377f99b82b6f2a7e3c"
+  },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq43_to_eq50_decoherence_bounds": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "**Theorem 1 (Sec. 5.3, Eqs. 43–50 — Effects of Measurements and Decoherence)**:\nLet `{P_A^i}` and `{P_B^j}` be orthogonal projective eigenbasis resolutions of Hermitian\nobservables `A = ∑_i a_i P_A^i` and `B = ∑_j b_j P_B^j` (with `a_i, b_j ∈ ℝ`). Then for every\nquantum state `ρ : MState d`:\n(i) **Eqs. (45)–(47)**: `ρ = C_A(ρ) + D_A(ρ)` with `[A, D_A(ρ)] = 0`, so\n    `‖mCommExpect ρ A B‖ = ‖Tr([A, C_A(ρ)] B)‖ = ‖Tr([B, C_B(ρ)] A)‖`; in particular,\n    dephasing/measuring in the eigenbasis of `A` or `B` (`C_A(ρ) = 0` or `C_B(ρ) = 0`) forces\n    `commBoundB ρ A B = 0`;\n(ii) **Eq. (48)**:\n    `commBoundB ρ A B ≤ min ((1/4) ‖[A, C_A(ρ)]‖_F² ‖B‖_F²) ((1/4) ‖[B, C_B(ρ)]‖_F² ‖A‖_F²)`;\n(iii) **Eq. (49)**: `l2Coherence P_B A = (1/2) ∑_j ‖[A, P_B^j]‖_F²`;\n(iv) **Eq. (50)**: `‖[A, B]‖_F² ≤ 4 ‖A‖_F² l2Coherence P_A B` and\n    `‖[A, C_A(X)]‖_F² ≤ 4 ‖A‖_F² l2Coherence P_A X` for any operator `X`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem sec53_eq43_to_eq50_decoherence_bounds : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ιA : Type u_1} {ιB : Type u_2} [inst_2 : Fintype ιA]\n  [inst_3 : DecidableEq ιA] [inst_4 : Fintype ιB] [inst_5 : DecidableEq ιB] (ρ : MState d) {A B : Matrix d d ℂ},\n  A.IsHermitian →\n    B.IsHermitian →\n      ∀ {PA : ιA → Matrix d d ℂ} {PB : ιB → Matrix d d ℂ},\n        QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution PA →\n          QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution PB →\n            ∀ {a : ιA → ℝ} {b : ιB → ℝ},\n              A = ∑ i, ↑(a i) • PA i →\n                B = ∑ j, ↑(b j) • PB j →\n                  (ρ.m =\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m +\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.diagPart PA ρ.m ∧\n                      A * QatlibQuantumInformation.Papers.ThermoFlowUR24.diagPart PA ρ.m =\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.diagPart PA ρ.m * A ∧\n                        ‖QatlibQuantumInformation.Papers.ThermoFlowUR24.mCommExpect ρ A B‖ =\n                            ‖((A * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m -\n                                    QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m * A) *\n                                  B).trace‖ ∧\n                          ‖QatlibQuantumInformation.Papers.ThermoFlowUR24.mCommExpect ρ A B‖ =\n                              ‖((B * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PB ρ.m -\n                                      QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PB ρ.m * B) *\n                                    A).trace‖ ∧\n                            (QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m = 0 ∨\n                                QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PB ρ.m = 0 →\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.commBoundB ρ A B = 0)) ∧\n                    QatlibQuantumInformation.Papers.ThermoFlowUR24.commBoundB ρ A B ≤\n                        min\n                          (1 / 4 *\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                                (A * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m -\n                                  QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA ρ.m * A) *\n                            QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq B)\n                          (1 / 4 *\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                                (B * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PB ρ.m -\n                                  QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PB ρ.m * B) *\n                            QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq A) ∧\n                      QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence PB A =\n                          1 / 2 * ∑ j, QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq (A * PB j - PB j * A) ∧\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq (A * B - B * A) ≤\n                            4 * QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq A *\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence PA B ∧\n                          ∀ (X : Matrix d d ℂ),\n                            QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                                (A * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA X -\n                                  QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart PA X * A) ≤\n                              4 * QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq A *\n                                QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence PA X",
+    "statement_sha256": "0be22b79918fb45536e05b8e70724df403f70e64c554f7b46a3c7834855a4fcd"
+  },
+  "QatlibQuantumInformation.Papers.ThermoFlowUR24.sec53_eq51_eq52_battery_and_heat_coherence_bounds": {
+    "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/DecoherenceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds",
+    "note": "**Theorem 2 (Sec. 5.3.1–5.3.2, Eqs. 51a–52 — Closed Quantum Battery and Open-System\nHeat/Work Coherence Upper Bounds)**:\n(i) **Closed quantum battery (Eqs. 51a–51b)**: for `ℏ ≠ 0`, Hermitian `H₀ = ∑_i e_i P_{H₀}^i`\n    and interaction `V_S`, with closed battery power `P_B^c = (-i/ℏ)[H₀, V_S]`:\n    `commBoundB ρ H₀ P_B^c ≤ (1/(4 ℏ²)) ‖[H₀, C_{H₀}(ρ)]‖_F² ‖[H₀, V_S]‖_F² ≤ (4/ℏ²) ‖H₀‖_F⁴ C_{H₀}(ρ) C_{H₀}(V_S)`;\n(ii) **Open system heat-flow bound (Eq. 52)**: for `ℏ ≠ 0`, Hermitian `H_S ⊗ I_E = ∑_i e_i P_{H_S}^i`,\n     interaction `V_SE`, and heat flow `Q̇ = (-i/ℏ)[H_S ⊗ I_E, V_SE]`:\n     `commBoundB ρ_SE (H_S ⊗ I_E) Q̇ ≤ (4/ℏ²) ‖H_S ⊗ I_E‖_F⁴ C_{H_S}(ρ_SE) C_{H_S}(V_SE)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "ThermoFlowUR24"
+      }
+    ],
+    "statement": "theorem sec53_eq51_eq52_battery_and_heat_coherence_bounds : ∀ {dS dE ι0 ιS : Type} [inst : Fintype dS] [inst_1 : DecidableEq dS] [inst_2 : Fintype dE] [inst_3 : DecidableEq dE]\n  [inst_4 : Fintype ι0] [inst_5 : DecidableEq ι0] [inst_6 : Fintype ιS] [inst_7 : DecidableEq ιS] (hbar : ℝ),\n  hbar ≠ 0 →\n    (∀ (ρ : MState dS) {H₀ V_S : Matrix dS dS ℂ},\n        H₀.IsHermitian →\n          V_S.IsHermitian →\n            ∀ {P0 : ι0 → Matrix dS dS ℂ} {e0 : ι0 → ℝ},\n              QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution P0 →\n                H₀ = ∑ i, ↑(e0 i) • P0 i →\n                  have PBc := QatlibQuantumInformation.Papers.ThermoFlowUR24.closedBatteryPowerOp hbar H₀ V_S;\n                  QatlibQuantumInformation.Papers.ThermoFlowUR24.commBoundB ρ H₀ PBc ≤\n                      1 / (4 * hbar ^ 2) *\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                            (H₀ * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart P0 ρ.m -\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart P0 ρ.m * H₀) *\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq (H₀ * V_S - V_S * H₀) ∧\n                    1 / (4 * hbar ^ 2) *\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                            (H₀ * QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart P0 ρ.m -\n                              QatlibQuantumInformation.Papers.ThermoFlowUR24.coherencePart P0 ρ.m * H₀) *\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq (H₀ * V_S - V_S * H₀) ≤\n                      4 / hbar ^ 2 * QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq H₀ ^ 2 *\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence P0 ρ.m *\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence P0 V_S) ∧\n      ∀ (ρSE : MState (dS × dE)) {H_S : Matrix dS dS ℂ} {V_SE : Matrix (dS × dE) (dS × dE) ℂ},\n        H_S.IsHermitian →\n          V_SE.IsHermitian →\n            ∀ {PS : ιS → Matrix (dS × dE) (dS × dE) ℂ} {eS : ιS → ℝ},\n              QatlibQuantumInformation.Papers.ThermoFlowUR24.IsProjectiveResolution PS →\n                Matrix.kroneckerMap (fun x1 x2 => x1 * x2) H_S 1 = ∑ i, ↑(eS i) • PS i →\n                  QatlibQuantumInformation.Papers.ThermoFlowUR24.commBoundB ρSE\n                      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) H_S 1)\n                      (QatlibQuantumInformation.Papers.ThermoFlowUR24.heatFlowOp hbar H_S V_SE) ≤\n                    4 / hbar ^ 2 *\n                          QatlibQuantumInformation.Papers.ThermoFlowUR24.frobNormSq\n                              (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) H_S 1) ^\n                            2 *\n                        QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence PS ρSE.m *\n                      QatlibQuantumInformation.Papers.ThermoFlowUR24.l2Coherence PS V_SE",
+    "statement_sha256": "ec41379e8b30d764562e1942e4deb2ee807b4b76ad44d81c49d08707667a5ab1"
   },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.section4_energy_flow_uncertainty_relations": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",

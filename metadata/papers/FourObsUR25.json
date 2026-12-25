@@ -8,7 +8,7 @@
   "year": "2026",
   "arxiv_id": "2512.24950",
   "venue": "arXiv:2512.24950v2",
-  "summary": "Formalizes Huang's four-observable uncertainty relation (arXiv:2512.24950v2): proves Eqs. (4)-(11) via the 2x2 block matrix R R^dagger >= 0, derives the unified two- and three-observable specializations (Eqs. 2-3, 12-14), verifies non-commuting saturation of 1/sqrt(3), confirms the Sec. IV p. 3 missing-absolute-value erratum while proving k_4 < 1/sqrt(3), and evaluates the Fig. 1 mixed-state family.",
+  "summary": "Formalizes Huang's four-observable uncertainty relation (arXiv:2512.24950v2): proves Eqs. (4)-(11) via the 2x2 block matrix R R^dagger >= 0, derives the unified two- and three-observable specializations (Eqs. 2-3, 12-14), verifies non-commuting saturation of 1/sqrt(3), confirms the Sec. IV p. 3 missing-absolute-value erratum (e001) while proving k_4 < 1/sqrt(3), evaluates the Fig. 1 mixed-state family and analytically compares Eq. (11) against both Ref. [14] and Ref. [12] (proving exact correlation-matrix eigenvalues and strict dominance on [0, 1/5] U [4/5, 1]), and proves the Sec. V Pauli Kronecker decompositions of R and R R^dagger.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2512.24950v2",
@@ -42,8 +42,8 @@
     },
     {
       "id": "c004",
-      "locator": "Sec. IV-V numerical comparisons and open questions",
-      "statement": "Numerical plotting comparisons with other four-observable uncertainty relations in Fig. 1 and open conjectures on higher numbers of observables in Sec. V.",
+      "locator": "Secs. IV-V, Fig. 1 & p. 4",
+      "statement": "On the Sec. IV Fig. 1 diagonal mixed-state family, Ref. [14]'s bound evaluates to 2 + 4t - 4t^2 - sqrt(1 + 4t - 4t^2), Ref. [12]'s correlation matrix M has exact eigenvalues {1, 3-3t, 3t, 0} with bound 4t(1-t) / max(3-3t, 3t), and Eq. (11) strictly dominates both on [0, 1/5] U [4/5, 1]; in Sec. V (p. 4), the block operator R admits the exact Pauli Kronecker decomposition R = I otimes H_1 + i sigma_3 otimes H_2 + i sigma_1 otimes H_3 + i sigma_2 otimes H_4 and the corresponding 3-observable R R^dagger expansion.",
       "aspects": [
         "math"
       ]
@@ -252,9 +252,44 @@
         "c003"
       ],
       "note": "Exact analytical evaluation for the Fig. 1 diagonal qubit mixed-state family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.eq17_strict_k4_lt_inv_sqrt3",
+      "claims": [
+        "c003"
+      ],
+      "note": "Dedicated positive proof of Eq. (17) strict inequality k_4 < 1/sqrt(3) (disjoint from e001 erratum witness)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.erratum_e001_p3_unabsoluted_sum_vanishes",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Dedicated Lean witness for erratum e001 (Sec. IV p. 3 un-absoluted sum vanishes identically)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.sec4_fig1_comparison_with_refs12_and_14",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact Sec. IV Fig. 1 analytical evaluations of Refs. [14] and [12] (correlation matrix eigenvalues) and proof that Eq. (11) strictly dominates both on [0, 1/5] U [4/5, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.sec5_blockR_pauli_kronecker_decomposition",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact Sec. V (p. 4) Pauli Kronecker decompositions of R and 3-observable R R^dagger."
     }
   ],
-  "supplemental_results": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Dedicated Lean witness for erratum e001 (Sec. IV, p. 3, Eq. 17): the un-absoluted intermediate commutator sum vanishes identically for beta_j = 2pi/3, 4pi/3, 2pi.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
   "errata": [
     {
       "id": "e001",
@@ -271,15 +306,15 @@
       },
       "assessment": {
         "status": "confirmed",
-        "basis": "Proved in eq17_erratum_and_strict_k4: the un-absoluted sum equals 0 identically while the exact absoluted commutator sum yields Delta H_1^2 = c^2 < 2c = (1/sqrt(3)) sum |<[H_1, H_j]>|."
+        "basis": "Proved in erratum_e001_p3_unabsoluted_sum_vanishes (and eq17_erratum_and_strict_k4): the un-absoluted sum equals 0 identically while the exact absoluted commutator sum yields Delta H_1^2 = c^2 < 2c = (1/sqrt(3)) sum |<[H_1, H_j]>| (eq17_strict_k4_lt_inv_sqrt3)."
       },
       "repair": {
         "status": "unrepaired"
       },
       "lean_evidence": [
         {
-          "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.eq17_erratum_and_strict_k4",
-          "file": "QatlibQuantumInformation/Papers/FourObsUR25/FourObservableUR.lean"
+          "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.erratum_e001_p3_unabsoluted_sum_vanishes",
+          "file": "QatlibQuantumInformation/Papers/FourObsUR25/ComparisonAndPauliDecomp.lean"
         }
       ]
     }
@@ -300,9 +335,9 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Matrix-theoretic derivation of the four-observable sum uncertainty relation (Eqs. 4-11) via the 2x2 block operator R, R R^dagger >= 0, product-state expansion rho = mu otimes nu, Cauchy-Schwarz, and RMS; unified Sec. III specializations to two-observable Robertson (Eqs. 12-14) and three-observable sum/product bounds (Eqs. 2-3); and Sec. IV non-commuting tightness witness saturating 1/sqrt(3), proof of k_4 < 1/sqrt(3) with confirmation of the p. 3 un-absoluted sum erratum, and exact Fig. 1 mixed-state family.",
-      "boundary": "All matrix-theoretic derivations in Secs. II-IV (Eqs. 2-17, tightness witness, p. 3 erratum confirmation, and Fig. 1 analytical family) are proved unconditionally for finite-dimensional Hermitian matrices; graphical comparisons with external four-observable bounds remain open.",
+      "rank": "A",
+      "target": "Matrix-theoretic derivation of the four-observable sum uncertainty relation (Eqs. 4-11) via the 2x2 block operator R; unified Sec. III specializations to two-observable Robertson (Eqs. 12-14) and three-observable bounds (Eqs. 2-3); Sec. IV tightness witness saturating 1/sqrt(3), strict k_4 < 1/sqrt(3) (Eq. 17, with p. 3 erratum e001), Fig. 1 analytical comparison proving strict dominance over Refs. [12] and [14] on [0, 1/5] U [4/5, 1]; and Sec. V Pauli Kronecker decompositions of R and R R^dagger.",
+      "boundary": "All analytical claims across Secs. II-V (c001-c004) are proved unconditionally in finite dimension with standard axioms only; the p. 3 missing-absolute-value printing typo is recorded independently in erratum e001 via disjoint Lean witness erratum_e001_p3_unabsoluted_sum_vanishes.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.ancillaMu_herm",
@@ -343,6 +378,11 @@
           "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.eq17_erratum_and_strict_k4",
           "coverage": "full",
           "note": "Confirmation that the p. 3 un-absoluted sum vanishes identically while the true sum yields k_4 < 1/sqrt(3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.eq17_strict_k4_lt_inv_sqrt3",
+          "coverage": "full",
+          "note": "Dedicated positive proof of Eq. (17) strict inequality k_4 < 1/sqrt(3)."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.expVal_comm_re_zero",
@@ -410,6 +450,16 @@
           "note": "Robertson uncertainty relation recovered from Eq. (11) (Eq. 14)."
         },
         {
+          "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.sec4_fig1_comparison_with_refs12_and_14",
+          "coverage": "full",
+          "note": "Exact Fig. 1 evaluations of Refs. [14] and [12] (correlation matrix eigenvalues) and strict dominance of Eq. (11) on [0, 1/5] U [4/5, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.sec5_blockR_pauli_kronecker_decomposition",
+          "coverage": "full",
+          "note": "Exact Sec. V (p. 4) Pauli Kronecker decompositions of R and 3-observable R R^dagger."
+        },
+        {
           "fqn": "QatlibQuantumInformation.Papers.FourObsUR25.three_obs_prod_eq2",
           "coverage": "full",
           "note": "Three-observable product uncertainty relation Eq. (2)."
@@ -466,6 +516,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
+    "library_commit": "bf02c945a74a092a725efdee92c54a941d35af4c"
   }
 }
