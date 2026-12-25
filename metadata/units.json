@@ -30,5 +30,13 @@
     "file": "metadata/units/Concepts/ShannonEntropy.json",
     "level": "Concepts",
     "title": "Finite Shannon and conditional entropies"
+  },
+  "SpinAlgebra": {
+    "domains": [
+      "information-metrology"
+    ],
+    "file": "metadata/units/Concepts/SpinAlgebra.json",
+    "level": "Concepts",
+    "title": "Finite-dimensional SU(2) spin algebra, Pauli, and spin-1 representations"
   }
 }

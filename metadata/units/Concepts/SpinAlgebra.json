@@ -1,0 +1,15 @@
+{
+  "id": "SpinAlgebra",
+  "level": "Concepts",
+  "title": "Finite-dimensional SU(2) spin algebra, Pauli, and spin-1 representations",
+  "summary": "Abstract finite-dimensional SU(2) angular momentum triples (SpinTriple), Casimir and ladder operators (J_+, J_-), exact Pauli and spin-1/2 (Fin 2) and spin-1 (Fin 3) Hermitian matrix representations, commutation and Casimir identities, and normalized eigenstate witnesses.",
+  "domains": [
+    "information-metrology"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumInformation.Concepts.SpinAlgebra.SpinJ",
+      "file": "QatlibQuantumInformation/Concepts/SpinAlgebra/SpinJ.lean"
+    }
+  ]
+}

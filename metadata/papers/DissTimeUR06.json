@@ -8,7 +8,7 @@
   "year": "2006",
   "arxiv_id": "quant-ph/0511091",
   "venue": "arXiv:quant-ph/0511091v3 (2006)",
-  "summary": "Derives exact relations and general uncertainty inequalities extending Mandelstam-Tamm-Messiah time-energy uncertainty relations from unitary Hamiltonian dynamics to dissipative quantum dynamics of the form dρ/dt = -(i/ħ)[H, ρ] + (1/(2 k_B τ)){ΔM(ρ), ρ}. Formalizes the operator Hilbert space scalar product and skew form (Eqs. 5-6), complex Cauchy-Schwarz and generalized Schrödinger inequality (Eqs. 14-18), trace-preserving rate equation and exact time-energy UR (Eqs. 1-2, 7-8, 13, 19-26), shortest characteristic times τ_U, τ_D, τ_UD and sharpest combined bounds (Eqs. 27-31, 39-54), the entropy operator S = -k_B P_{ρ>0} ln ρ linked to Qatlib Sᵥₙ with entropy-rate URs (Eqs. 32-38, 51, 55-56), projector occupation speed limits (Eqs. 57, 60-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR (Eq. 76), time-energy/time-entropy UR (Eq. 77), and entropy-production bounds (Eqs. 63-80).",
+  "summary": "Derives exact relations and general uncertainty inequalities extending Mandelstam-Tamm-Messiah time-energy uncertainty relations from unitary Hamiltonian dynamics to dissipative quantum dynamics of the form dρ/dt = -(i/ħ)[H, ρ] + (1/(2 k_B τ)){ΔM(ρ), ρ}. Formalizes the operator Hilbert space scalar product and skew form (Eqs. 5-6), complex Cauchy-Schwarz and generalized Schrödinger inequality (Eqs. 14-18), trace-preserving rate equation and exact time-energy UR (Eqs. 1-2, 7-8, 13, 19-26), shortest characteristic times τ_U, τ_D, τ_UD and sharpest combined bounds (Eqs. 27-31, 39-54), the entropy operator S = -k_B P_{ρ>0} ln ρ linked to Qatlib Sᵥₙ with entropy-rate URs (Eqs. 32-38, 51, 55-56), projector occupation speed limits including the angular rate and finite-time integral bounds (Eqs. 57-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR (Eq. 76), time-energy/time-entropy UR (Eq. 77), and entropy-production bounds (Eqs. 63-80).",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/quant-ph/0511091v3",
@@ -35,7 +35,7 @@
     {
       "id": "c003",
       "locator": "Secs. III & V, Eqs. (32)-(38), (51), (55)-(62), pp. 3-6",
-      "statement": "For the entropy operator S = -k_B P_{ρ>0} ln ρ (expectation k_B S_vN(ρ)), the rate of entropy change is d<S>/dt = σ_{SM}/(k_B τ) obeying 1/τ_S = |r_{SM}|/τ_D <= 1/τ_D, |d<S>/dt| <= ΔS/τ_D, and (a_τ/(1+a_τ))|r_{SM}|τ_S <= τ_UD <= τ_F (Eqs. 32-38, 51, 55-56). For any orthogonal projector P with p = Tr(ρP), σ_{PP} = p(1-p), |dp/dt| <= sqrt(p(1-p))/τ_UD <= 1/(2 τ_UD), and energy projectors satisfy 1/τ_P = |r_{PM}|/τ_D <= 1/τ_D (Eqs. 57, 60-62).",
+      "statement": "For the entropy operator S = -k_B P_{ρ>0} ln ρ (expectation k_B S_vN(ρ)), the rate of entropy change is d<S>/dt = σ_{SM}/(k_B τ) obeying 1/τ_S = |r_{SM}|/τ_D <= 1/τ_D, |d<S>/dt| <= ΔS/τ_D, and (a_τ/(1+a_τ))|r_{SM}|τ_S <= τ_UD <= τ_F (Eqs. 32-38, 51, 55-56). For any orthogonal projector P with p = Tr(ρP), σ_{PP} = p(1-p), |dp/dt| <= sqrt(p(1-p))/τ_UD <= 1/(2 τ_UD), |d/dt arccos(sqrt(p))| = |d/dt arcsin(sqrt(p))| <= 1/(2 τ_UD), |arccos(sqrt(p(t_2))) - arccos(sqrt(p(t_1)))| <= ∫_{t_1}^{t_2} dt'/(2 τ_UD(t')), and energy projectors satisfy 1/τ_P = |r_{PM}|/τ_D <= 1/τ_D (Eqs. 57-62).",
       "aspects": [
         "math"
       ]
@@ -245,6 +245,48 @@
         "c003"
       ],
       "note": "Energy-eigenspace occupation bounds Eqs. (61)-(62)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hasDerivAt_arcsin_sqrt",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact derivative d/dt arcsin(sqrt(p(t))) = p'(t) / (2 sqrt(p(t)(1 - p(t)))) (Sec. V, Eq. 57)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hasDerivAt_arccos_sqrt",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact derivative d/dt arccos(sqrt(p(t))) = -p'(t) / (2 sqrt(p(t)(1 - p(t)))) (Sec. V, Eq. 57)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_rate_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Instantaneous angular speed limit -1/(2 τ_UD) <= d/dt arccos(sqrt(p)) <= 1/(2 τ_UD) (Sec. V, Eq. 58)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Finite-time integral speed limit |arccos(sqrt(p(t_2))) - arccos(sqrt(p(t_1)))| <= ∫_{t_1}^{t_2} dt'/(2 τ_UD(t')) (Sec. V, Eq. 59)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_bound_dissipative",
+      "claims": [
+        "c003"
+      ],
+      "note": "Direct instantiation of finite-time integral speed limit Eq. (59) on a dissipative quantum trajectory t -> (ρ(t), H(t), M(t)) and orthogonal projector P."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_rabi_witness",
+      "claims": [
+        "c003"
+      ],
+      "note": "Non-vacuous tightness witness for Eq. (59) on the Rabi trajectory p(t) = sin^2(ω t)."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.general_tau_product_identity",
@@ -861,9 +903,9 @@
   ],
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Operator Hilbert space generalized Schrödinger UR (Sec. II Eqs. 5-18), dissipative quantum dynamics exact rate equations and sharpest combined time-energy URs (Secs. I-II & IV Eqs. 1-2, 7-8, 13, 19-31, 39-54), entropy-rate and projector speed limits (Secs. III & V Eqs. 32-38, 51, 55-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR Eq. (76), time-energy/time-entropy UR Eq. (77), and entropy production bounds (Sec. VI Eqs. 63-80).",
-      "boundary": "Formally proves all finite-dimensional analytical theorems and equations in Secs. I-VI directly on Qatlib MState, HermitianMat, HermitianMat.sqrt, HermitianMat.log, and Sᵥₙ. The finite-time integral form Eq. (59) and the Sec. VII numerical Runge-Kutta ODE simulations for the 4-level dilute Boltzmann gas (Figs. 1-4) are not separately formalized.",
+      "rank": "A",
+      "target": "Operator Hilbert space generalized Schrödinger UR (Sec. II Eqs. 5-18), dissipative quantum dynamics exact rate equations and sharpest combined time-energy URs (Secs. I-II & IV Eqs. 1-2, 7-8, 13, 19-31, 39-54), entropy-rate and projector speed limits including the finite-time integral bound (Secs. III & V Eqs. 32-38, 51, 55-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR Eq. (76), time-energy/time-entropy UR Eq. (77), and entropy production bounds (Sec. VI Eqs. 63-80).",
+      "boundary": "Formally proves all finite-dimensional analytical theorems and equations in Secs. I-VI directly on Qatlib MState, HermitianMat, HermitianMat.sqrt, HermitianMat.log, Sᵥₙ, and Mathlib interval-integral FTC, including the instantaneous angular speed limit Eq. (58), the finite-time integral speed limit Eq. (59) on dissipative trajectories, and its exact Rabi saturation witness. Sec. VII contains only numerical Runge-Kutta ODE illustrations for a 4-level dilute Boltzmann gas (Figs. 1-4) with no separate mathematical claim.",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commuting_obs_ur",
@@ -926,6 +968,16 @@
           "note": "Generalized Schrödinger uncertainty relation Eq. (14)."
         },
         {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hasDerivAt_arccos_sqrt",
+          "coverage": "full",
+          "note": "Exact arccos(sqrt(p(t))) derivative (Eq. 57)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hasDerivAt_arcsin_sqrt",
+          "coverage": "full",
+          "note": "Exact arcsin(sqrt(p(t))) derivative (Eq. 57)."
+        },
+        {
           "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.heisenberg_robertson_ur",
           "coverage": "full",
           "note": "Heisenberg-Robertson inequality Eq. (15)."
@@ -961,9 +1013,29 @@
           "note": "Orthogonal unitary/dissipative UR Eq. (31)."
         },
         {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_bound",
+          "coverage": "full",
+          "note": "Finite-time integral speed limit Eq. (59)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_bound_dissipative",
+          "coverage": "full",
+          "note": "Finite-time integral speed limit Eq. (59) directly on dissipative quantum trajectories."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_integral_rabi_witness",
+          "coverage": "full",
+          "note": "Exact Rabi saturation witness for Eq. (59)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_arccos_rate_bounds",
+          "coverage": "full",
+          "note": "Instantaneous angular speed limit Eq. (58)."
+        },
+        {
           "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_rate_bounds",
           "coverage": "full",
-          "note": "Instantaneous projector speed limits Eqs. (57), (60) (finite-time integral Eq. 59 not separately formalized)."
+          "note": "Instantaneous projector speed limits Eqs. (57), (60)."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_variance_eq",
@@ -1067,6 +1139,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+    "library_commit": "1ca0da8ed59d06d8a9ded4191224202b4bcc72b0"
   }
 }

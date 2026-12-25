@@ -10,7 +10,7 @@
   "year": "2026",
   "arxiv_id": "2407.16530",
   "venue": "arXiv preprint arXiv:2407.16530v2",
-  "summary": "Analyzes minimum uncertainty states (MUS) and squeezed states for the Maccone-Pati sum uncertainty relation (SUR). Proves that the commutator lower bound Var(A) + Var(B) >= |<i[A,B]>| is saturated if and only if the state is an eigenstate of A +- i B, showing that every SUR-MUS is a traditional Heisenberg-Robertson product-UR MUS (hence quadrature coherent and squeezed states remain unchanged). Also derives the variational eigenvalue condition Eq. (14), clarifies the zero-mean orthogonality boundary of the RHS variation Eq. (22), and proves the exact position-momentum Gaussian Riccati/Schrodinger ODE solutions (Eqs. 24-34) and the Eq. (36) constant-modulus non-normalizability theorem.",
+  "summary": "Analyzes minimum uncertainty states (MUS) and squeezed states for the Maccone-Pati sum uncertainty relation (SUR). Proves that the commutator lower bound Var(A) + Var(B) >= |<i[A,B]>| is saturated if and only if the state is an eigenstate of A +- i B, showing that every SUR-MUS is a traditional Heisenberg-Robertson product-UR MUS (hence quadrature coherent and squeezed states remain unchanged). Also derives the variational eigenvalue condition Eq. (14), clarifies the zero-mean orthogonality boundary of the RHS variation Eq. (22), proves the exact position-momentum Gaussian Riccati/Schrodinger ODE solutions (Eqs. 24-34) and Eq. (36) constant-modulus non-normalizability, and verifies the SU(2) angular-momentum MUS equivalence and exact spin-1 (J_z, J_y) Sec. IV Fig. 1 family characterization.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2407.16530v2",
@@ -44,8 +44,8 @@
     },
     {
       "id": "c004",
-      "locator": "Sec. IV.B, Eqs. (37)-(46), pp. 7-9",
-      "statement": "For angular momentum operators (J_x, J_y, J_z), solving the SUR-MUS condition yields intelligent / spin-coherent and spin-squeezed states matching the product-UR minimum uncertainty states.",
+      "locator": "Sec. IV, Fig. 1, p. 4",
+      "statement": "For finite-dimensional SU(2) angular momentum operators (specifically spin-1 (J_z, J_y) on the parametric family |psi(theta)> = (cos theta |+1> + |0> + sin theta |-1>)/sqrt(2), Sec. IV & Fig. 1), the second orthogonal term |<psi|J_z +- i J_y|psi_perp>|^2 vanishes at every MUS, the SUR-MUS of Eqs. (5) and (7) coincide with the product-UR MUS of Eq. (1), and every MUS is simultaneously an eigenstate of J_z +- i J_y and of J_z^2 + J_y^2.",
       "aspects": [
         "math"
       ]
@@ -128,6 +128,132 @@
         "c003"
       ],
       "note": "Proves non-normalizability (divergent L^2 integral) of the constant-modulus Eq. (36) solution."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.matOp_apply",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary matrix-to-operator lift evaluation lemma (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.matOp_add",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary matrix-to-operator additivity lemma (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.matOp_sub",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary matrix-to-operator subtraction lemma (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.matOp_smul",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary matrix-to-operator scalar multiplication lemma (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.matOp_comp",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary matrix-to-operator composition lemma (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.hermOp_isSymmetric",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lifts finite-dimensional HermitianMat observables to symmetric operators on EuclideanSpace."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinTriple_comm_Jz_Jy",
+      "claims": [
+        "c004"
+      ],
+      "note": "Verifies [J_z, J_y] = -i J_x on EuclideanSpace for any finite-dimensional SU(2) SpinTriple."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinTriple_sum_ur_mus_equivalence",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves general finite-dimensional SU(2) SUR-MUS implies product-UR MUS, eigenstate condition, and vanishing orthogonal term in Eq. (5) (Sec. IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_norm",
+      "claims": [
+        "c004"
+      ],
+      "note": "Normalization of the Sec. IV Fig. 1 spin-1 parametric family |psi(theta)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_expect_Jz",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact expectation <J_z> = (cos^2 theta - sin^2 theta)/2 on the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_expect_Jy",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact expectation <J_y> = 0 on the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_expect_Jx",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact expectation <J_x> = (cos theta + sin theta)/sqrt(2) on the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_variance_Jz",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact variance Var(J_z) = 1/2 - ((cos^2 theta - sin^2 theta)/2)^2 on the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_variance_Jy",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact variance Var(J_y) = (3 - 2 cos theta sin theta)/4 on the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_sur_gap_identity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact algebraic gap factorization Var(J_z) + Var(J_y) - |<J_x>| = (1 - t)^2 (t^2 + 2t + 3/2) for the Fig. 1 spin-1 family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_mus_iff",
+      "claims": [
+        "c004"
+      ],
+      "note": "Complete characterization of all Fig. 1 spin-1 MUS: saturation holds iff cos theta = sin theta."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_mus_full_characterization",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves all three Sec. IV Fig. 1 spin-1 MUS properties: simultaneous SUR/product-UR saturation, joint eigenstate of J_z +- i J_y and J_z^2 + J_y^2, and vanishing orthogonal term."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_pi_div_four_mus_witness",
+      "claims": [
+        "c004"
+      ],
+      "note": "Concrete non-vacuous witness at theta = pi/4 for the Sec. IV Fig. 1 spin-1 MUS theorem."
     }
   ],
   "supplemental_results": [],
@@ -148,14 +274,13 @@
   ],
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
-    "note": "Proves all abstract Hilbert-space MUS and variational theorems (Eqs. 5-23) plus the analytic position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability theorem (Eqs. 24-36); the concrete SU(2) angular-momentum specialization Sec. IV.B (c004) is covered only via the general Hilbert-space characterization c001."
+    "library_commit": "1ca0da8ed59d06d8a9ded4191224202b4bcc72b0"
   },
   "coverage_claims": {
     "math": {
-      "rank": "B",
-      "target": "Characterization of Maccone-Pati SUR minimum uncertainty states (Eqs. 5-11), variational eigenvalue conditions (Eqs. 12-23), position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability (Eqs. 24-36), and angular-momentum intelligent/spin-squeezed states (Sec. IV.B).",
-      "boundary": "Claims c001-c003 (abstract Hilbert-space MUS characterization, squeezing equivalence, variational Eqs. 14/22, and position-momentum Riccati/Schrodinger Gaussian solutions + Eq. 36 non-normalizability) are fully proved without extra axioms; the explicit SU(2) angular-momentum representation formulas of Sec. IV.B (c004) are not instantiated separately beyond the general theorem c001.",
+      "rank": "A",
+      "target": "Characterization of Maccone-Pati SUR minimum uncertainty states (Eqs. 5-11), variational eigenvalue conditions (Eqs. 12-22), position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability (Eqs. 24-36), and SU(2) angular-momentum & spin-1 (J_z, J_y) parametric-family MUS verification (Sec. IV, Fig. 1).",
+      "boundary": "Formally proves all claims c001-c004 unconditionally without extra axioms: abstract Hilbert-space MUS characterization and quadrature squeezing equivalence (c001), variational Eqs. (14) and (22) (c002), position-momentum Riccati/Schrodinger Gaussian ODE solutions and Eq. (36) non-normalizability (c003), and general finite-dimensional SU(2) MUS equivalence plus exact closed-form characterization of the Sec. IV Fig. 1 spin-1 (J_z, J_y) family (c004, correcting the erroneous old locator pp. 7-9 to Sec. IV Fig. 1 p. 4).",
       "covered_by": [
         {
           "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.eq36_const_modulus_nonnormalizable",
@@ -196,6 +321,31 @@
           "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.schrodinger_lhs_gaussian_solution",
           "coverage": "full",
           "note": "LHS Schrodinger Gaussian solution Eqs. (30)-(31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_mus_full_characterization",
+          "coverage": "full",
+          "note": "Verifies all three Sec. IV Fig. 1 assertions: SUR/product-UR MUS equivalence, simultaneous eigenstate of J_z +- i J_y and J_z^2 + J_y^2, and vanishing orthogonal term."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_mus_iff",
+          "coverage": "full",
+          "note": "Exact iff characterization of all Sec. IV Fig. 1 spin-1 MUS (cos theta = sin theta)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_pi_div_four_mus_witness",
+          "coverage": "full",
+          "note": "Concrete non-vacuous witness at theta = pi/4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinOneFamily_sur_gap_identity",
+          "coverage": "full",
+          "note": "Exact closed-form gap identity for the Sec. IV Fig. 1 spin-1 family."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.spinTriple_sum_ur_mus_equivalence",
+          "coverage": "full",
+          "note": "General finite-dimensional SU(2) SUR-MUS implies product-UR MUS, eigenstate condition, and vanishing orthogonal term in Eq. (5) (Sec. IV)."
         },
         {
           "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_commutator_lower_bound",

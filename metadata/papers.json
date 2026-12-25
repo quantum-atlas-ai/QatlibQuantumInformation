@@ -380,10 +380,11 @@
     "claims": 4,
     "file": "metadata/papers/DissTimeUR06.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR"
+      "QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR",
+      "QatlibQuantumInformation.Papers.DissTimeUR06.FiniteTimeIntegral"
     ],
     "supplemental_results": 0,
-    "theorems": 114,
+    "theorems": 120,
     "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
     "year": "2006"
   },
@@ -1551,10 +1552,11 @@
     "claims": 4,
     "file": "metadata/papers/SumURMUS26.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.SumURMUS26.AngularMomentumMUS",
       "QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates"
     ],
     "supplemental_results": 0,
-    "theorems": 11,
+    "theorems": 29,
     "title": "Minimum uncertainty states and squeezed states from sum uncertainty relation",
     "year": "2026"
   },
