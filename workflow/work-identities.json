@@ -1425,6 +1425,62 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:0905.3396",
+      "aliases": [],
+      "source_version": "0905.3396v3",
+      "source_sha256": "e6badc143d634021677e345ac51f04ad99a25fa84a9ffb4a4d8cc26d456add77",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DiscordSudden09.json",
+          "lean_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2602.20819",
+      "aliases": [],
+      "source_version": "2602.20819v1",
+      "source_sha256": "80ee5a32ef66fa089bb66b1e774bb8d8e3d27aba788cc9294edeff4d45be11ed",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SourceD09N33.json",
+          "lean_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1508.00972",
+      "aliases": [],
+      "source_version": "1508.00972v1",
+      "source_sha256": "63d16dc30c9a96dc6e5388e20870a1505e95350664780e28fb84b7f35a52e95a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SourceD09N35.json",
+          "lean_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2307.08207",
+      "aliases": [],
+      "source_version": "2307.08207v3",
+      "source_sha256": "244981274e2177c9ffa18611a6d7ad710a48a6b116ed2bbc4633abb9ab6b84ea",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SourceD09N42.json",
+          "lean_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

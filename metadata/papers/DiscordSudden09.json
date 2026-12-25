@@ -1,0 +1,105 @@
+{
+  "id": "DiscordSudden09",
+  "cite_key": "DiscordSudden09",
+  "title": "Classical and quantum correlations under decoherence",
+  "authors": [
+    "J. Maziero",
+    "L. C. Celeri",
+    "R. M. Serra",
+    "V. Vedral"
+  ],
+  "year": "2009",
+  "arxiv_id": "0905.3396",
+  "summary": "Investigates classical correlation and quantum discord dynamics for Bell-diagonal two-qubit states under local Markovian channels (phase flip, bit flip, bit-phase flip, and depolarizing), identifying sudden changes in decay behavior. This record documents a formally verified operator-sum cross-indexing erratum on p. 2 of arXiv:0905.3396v3.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0905.3396v3",
+    "version": "v3",
+    "sha256": "e6badc143d634021677e345ac51f04ad99a25fa84a9ffb4a4d8cc26d456add77"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, p. 2, unnumbered operator-sum display above Phase Flip",
+      "statement": "Under independent local Markovian channels with Kraus operators {Γ_i^A} and {Γ_j^B} satisfying ∑_i Γ_i^{A†} Γ_i^A = I and ∑_j Γ_j^{B†} Γ_j^B = I, the two-qubit evolved state is written as ε(ρ) = ∑_{i,j} Γ_i^A Γ_j^B ρ Γ_i^{B†} Γ_j^{A†} and is trace-preserving.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordSudden09.cross_index_kraus_not_trace_preserving",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Confirmed typo erratum e001 (§II, p. 2): refutes trace preservation of the cross-indexed Kraus sum ∑_{i,j} Γ_i^A Γ_j^B ρ Γ_i^{B†} Γ_j^{A†}."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Counterexample refuting trace preservation of the literal p. 2 operator-sum display ∑_{i,j} Γ_i^A Γ_j^B ρ Γ_i^{B†} Γ_j^{A†}: swapping the adjoint indices i, j breaks ∑_{i,j} (Γ_i^A ⊗ Γ_j^B) ρ (Γ_j^{A†} ⊗ Γ_i^{B†}) trace preservation (the intended expression is Γ_i^A Γ_j^B ρ Γ_j^{B†} Γ_i^{A†}).",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II, p. 2, unnumbered operator-sum display",
+        "note": "Lean proof backing confirmed typo erratum e001."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "§II, p. 2 prints the two-qubit independent-channel operator-sum as ε(ρ) = ∑_{i,j} Γ_i^A Γ_j^B ρ Γ_i^{B†} Γ_j^{A†}, swapping the Kraus summation indices on the right adjoint factors (which should be Γ_j^{B†} Γ_i^{A†}). Taking literal cross-indexed factors violates trace preservation, as proved in cross_index_kraus_not_trace_preserving.",
+      "source": {
+        "locator": "§II, p. 2, operator-sum display",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0905.3396v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:0905.3396v3 p. 2. Proved in cross_index_kraus_not_trace_preserving."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordSudden09.cross_index_kraus_not_trace_preserving",
+          "file": "QatlibQuantumInformation/Papers/DiscordSudden09/CrossIndexKrausErratum.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "Bell-diagonal state evolution, classical correlation Eq. (6a), quantum discord Eq. (6b), and sudden-change dynamics under local Markovian channels.",
+      "boundary": "Errata-only delivery: confirmed typo erratum e001 on p. 2 operator-sum cross-indexing is formally proved; positive channel-dynamics claims remain open."
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claim in paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No explicit quantum circuit synthesis claim in paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No resource-complexity bound in paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+    "note": "Standalone confirmed typo erratum delivery (e001) audited directly on arXiv:0905.3396v3 p. 2."
+  }
+}

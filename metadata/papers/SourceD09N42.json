@@ -1,0 +1,154 @@
+{
+  "id": "SourceD09N42",
+  "cite_key": "SourceD09N42",
+  "title": "Investigating the quantum discord dynamics with a bipartite split of the multiqubit system in the correlated photon-matter model",
+  "authors": [
+    "Hui-hui Miao"
+  ],
+  "year": "2024",
+  "arxiv_id": "2307.08207",
+  "summary": "Studies quantum discord dynamics across a bipartite cut of a seven-mode correlated photon-matter model using an explicit multi-qubit basis and Appendix A/C operator definitions. This record documents two formally proved mathematical errata on pp. 12 and 15 of arXiv:2307.08207v3.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.08207v3",
+    "version": "v3",
+    "sha256": "244981274e2177c9ffa18611a6d7ad710a48a6b116ed2bbc4633abb9ab6b84ea"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, p. 12, Eq. (A8)",
+      "statement": "The two-qubit projective measurement basis {|b_k⟩} constructed from single-qubit vectors u_0 = cos θ|0⟩ + sin θ e^{iφ}|1⟩ and u_1 = sin θ e^{iφ}|0⟩ − cos θ|1⟩ forms an orthonormal basis of ℂ⁴ for all θ, φ.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Eq. (14)/(17), & Appendix C, pp. 12, 15, Eq. (C1)",
+      "statement": "Under the bosonic creation/annihilation rules a†|p⟩ = √(p+1)|p+1⟩ of Eq. (C1), the system Hamiltonian H_sys of Eq. (17) preserves the 2⁷ = 128-dimensional seven-qubit subspace C = span{|t⟩ : t ∈ {0, 1}⁷}.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N42.eqA8_nonorthonormal_basis_refutation",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Confirmed counterexample erratum e001 (Appendix A, p. 12, Eq. (A8)): +iφ in both vectors produces non-orthogonal basis states (e.g. at θ = π/4, φ = π/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N42.eq14_bosonic_subspace_leakage_refutation",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Confirmed counterexample erratum e002 (Appendix C, pp. 12, 15, Eq. (C1)): bosonic a†|1⟩ = √2|2⟩ causes H_sys to map states outside the 128-dimensional qubit subspace C."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Refutation of Appendix A p. 12 Eq. (A8) orthonormality: using e^{+iφ} in both u_0 = cos θ|0⟩ + sin θ e^{iφ}|1⟩ and u_1 = sin θ e^{iφ}|0⟩ − cos θ|1⟩ (instead of e^{-iφ} in u_1) yields ⟨u_0|u_1⟩ = cos θ sin θ (e^{iφ} − e^{-iφ}) ≠ 0 (at θ = π/4, φ = π/2, ⟨b_0|b_1⟩ = i ≠ 0).",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Appendix A, p. 12, Eq. (A8)",
+        "note": "Lean proof backing confirmed erratum e001."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "Refutation of subspace invariance of the 128-dimensional qubit space C under the literal Eq. (C1) bosonic ladder operators: a†|1⟩ = √2|2⟩ leaks out of {0, 1}⁷ into occupation-2 Fock states.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II Eq. (14)/(17) & Appendix C, pp. 12, 15, Eq. (C1)",
+        "note": "Lean proof backing confirmed erratum e002."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix A, p. 12, Eq. (A8) uses +iφ in both vectors u_0 = cos θ|0⟩ + sin θ e^{iφ}|1⟩ and u_1 = sin θ e^{iφ}|0⟩ − cos θ|1⟩ (omitting the minus sign in the phase of u_1). Consequently ⟨u_0|u_1⟩ = 2i cos θ sin θ sin φ ≠ 0 in general (e.g. at θ = π/4, φ = π/2), so Eq. (A8) is not an orthonormal basis.",
+      "source": {
+        "locator": "Appendix A, p. 12, Eq. (A8)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2307.08207v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:2307.08207v3 p. 12. Proved in eqA8_nonorthonormal_basis_refutation."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N42.eqA8_nonorthonormal_basis_refutation",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N42/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix C, p. 12 Eq. (C1) and p. 15 define bosonic creation operators with a†|1⟩ = √2|2⟩, under which the system Hamiltonian H_sys of Eq. (17) maps basis vectors of the 2⁷ = 128-dimensional seven-qubit space C out of C into n ≥ 2 Fock states.",
+      "source": {
+        "locator": "Appendix C, p. 12 Eq. (C1) & p. 15",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2307.08207v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:2307.08207v3 pp. 12, 15. Proved in eq14_bosonic_subspace_leakage_refutation."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N42.eq14_bosonic_subspace_leakage_refutation",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N42/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "Bipartite quantum discord dynamics and multi-qubit Fock-space representation in the correlated photon-matter model.",
+      "boundary": "Errata-only delivery: confirmed counterexamples e001 (Eq. (A8) non-orthonormality) and e002 (bosonic subspace leakage) are formally proved; positive dynamics claims remain open."
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claim in paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No digital circuit synthesis claim in paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No resource bound claim in paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+    "note": "Standalone confirmed errata delivery (e001–e002) audited directly on arXiv:2307.08207v3 pp. 12, 15."
+  }
+}

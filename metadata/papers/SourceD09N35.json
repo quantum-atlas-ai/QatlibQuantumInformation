@@ -1,0 +1,162 @@
+{
+  "id": "SourceD09N35",
+  "cite_key": "SourceD09N35",
+  "title": "Quantum discord protection from amplitude damping decoherence",
+  "authors": [
+    "Jiwon Yune",
+    "Kang-Hee Hong",
+    "Hyang-Tag Lim",
+    "Jong-Chan Lee",
+    "Osung Kwon",
+    "Sang-Wook Han",
+    "Yong-Su Kim",
+    "Sung Moon",
+    "Yoon-Ho Kim"
+  ],
+  "year": "2015",
+  "arxiv_id": "1508.00972",
+  "summary": "Demonstrates protection of two-qubit quantum discord from amplitude damping decoherence via prior weak measurements and post-decoherence reversing measurements, alongside a generalized Gell-Mann Bloch representation. This record documents two formally verified errata on p. 4 of arXiv:1508.00972v1.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1508.00972v1",
+    "version": "v1",
+    "sha256": "63d16dc30c9a96dc6e5388e20870a1505e95350664780e28fb84b7f35a52e95a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, p. 4, Eqs. (23)–(24)",
+      "statement": "The diagonal generalized Gell-Mann generators Λ_d^l = √(2/(l(l+1))) (∑_{j=1}^l |j⟩⟨j| + l|l+1⟩⟨l+1|) are traceless, ensuring Tr(V) = 1 in the Bloch representation Eq. (24) V = (1/d)(I + √d b·Λ).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, p. 4, Eq. (32)",
+      "statement": "Choosing reversing strengths p_{r_i} = (1 − D_i) p_i + D_i recovers the initial Bell-like state |Φ⟩⟨Φ| unconditionally for all D_i, p_i ∈ [0, 1].",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N35.eq23_diagonal_gellmann_sign_erratum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Confirmed counterexample erratum e001 (p. 4, Eq. (23)): the printed +l|l+1⟩⟨l+1| sign yields strictly positive trace 2√(2l/(l+1)) and violates Tr(V) = 1 in Eq. (24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N35.eq32_reversing_boundary_zero_success",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Confirmed boundary erratum e002 (p. 4, Eq. (32)): at boundary values D_i = 1 or p_i = 1, the post-selected success probability p_succ vanishes (0-norm output), omitted as a side condition."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Exact algebraic refutation of p. 4 Eq. (23): printing +l|l+1⟩⟨l+1| instead of −l|l+1⟩⟨l+1| gives Tr(Λ_d^l) = 2√(2l/(l+1)) > 0 (e.g. Λ_d^1 = I_2 with trace 2), violating tracelessness and breaking Tr(V) = 1 in Eq. (24).",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§II, p. 4, Eqs. (23)–(24)",
+        "note": "Lean proof backing confirmed erratum e001."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "Boundary audit of p. 4 Eq. (32): the weak-plus-reversing recovery works strictly for p_succ > 0 (i.e. D_1, D_2, p_1, p_2 < 1 when α, β ≠ 0); at boundary values D_i = 1 or p_i = 1, the unnormalized post-selected state collapses to zero.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III, p. 4, Eq. (32)",
+        "note": "Lean proof backing confirmed boundary erratum e002."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "§II, p. 4, Eq. (23) prints the diagonal Gell-Mann generator with +l|l+1⟩⟨l+1| instead of −l|l+1⟩⟨l+1|. With the printed plus sign, Tr(Λ_d^l) = 2√(2l/(l+1)) > 0 (for l = 1, Λ_d^1 = I_2 has trace 2), breaking tracelessness and violating Tr(V) = 1 in Eq. (24).",
+      "source": {
+        "locator": "§II, p. 4, Eq. (23)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1508.00972v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:1508.00972v1 p. 4. Proved in eq23_diagonal_gellmann_sign_erratum."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N35.eq23_diagonal_gellmann_sign_erratum",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N35/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c002"
+      ],
+      "classification": "boundary",
+      "summary": "§III, p. 4, Eq. (32) asserts exact state recovery under p_{r_i} = (1 − D_i) p_i + D_i without stating the non-degenerate boundary condition p_succ > 0 (D_i < 1, p_i < 1). At the boundary D_i = 1 or p_i = 1, the post-selected matrix is identically zero and normalization fails.",
+      "source": {
+        "locator": "§III, p. 4, Eq. (32)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1508.00972v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:1508.00972v1 p. 4. Proved in eq32_reversing_boundary_zero_success."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N35.eq32_reversing_boundary_zero_success",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N35/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "Generalized Gell-Mann Bloch representation and weak/reversing measurement protection of quantum discord under amplitude damping.",
+      "boundary": "Errata-only delivery: confirmed errata e001 (Eq. (23) sign) and e002 (Eq. (32) boundary condition) are formally proved; positive discord-protection claims remain open."
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claim in paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No digital circuit synthesis claim in paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No resource-complexity bound in paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+    "note": "Standalone confirmed errata delivery (e001–e002) audited directly on arXiv:1508.00972v1 p. 4."
+  }
+}

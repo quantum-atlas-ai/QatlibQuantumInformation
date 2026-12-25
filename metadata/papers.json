@@ -351,6 +351,25 @@
     "title": "Robustness of quantum discord to sudden death",
     "year": "2009"
   },
+  "DiscordSudden09": {
+    "arxiv_id": "0905.3396",
+    "authors": [
+      "J. Maziero",
+      "L. C. Celeri",
+      "R. M. Serra",
+      "V. Vedral"
+    ],
+    "cited_by": [],
+    "claims": 1,
+    "file": "metadata/papers/DiscordSudden09.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DiscordSudden09.CrossIndexKrausErratum"
+    ],
+    "supplemental_results": 1,
+    "theorems": 1,
+    "title": "Classical and quantum correlations under decoherence",
+    "year": "2009"
+  },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
     "authors": [
@@ -1468,6 +1487,65 @@
     "theorems": 26,
     "title": "The Uncertainty Relation for Smooth Entropies",
     "year": "2011"
+  },
+  "SourceD09N33": {
+    "arxiv_id": "2602.20819",
+    "authors": [
+      "Yuxuan Xiong",
+      "Zhiling Pi",
+      "Tinggui Zhang",
+      "Xiaofen Huang"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SourceD09N33.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SourceD09N33.Errata"
+    ],
+    "supplemental_results": 3,
+    "theorems": 3,
+    "title": "Quantum discord of mixed states under noisy channels in the curved spacetime",
+    "year": "2026"
+  },
+  "SourceD09N35": {
+    "arxiv_id": "1508.00972",
+    "authors": [
+      "Jiwon Yune",
+      "Kang-Hee Hong",
+      "Hyang-Tag Lim",
+      "Jong-Chan Lee",
+      "Osung Kwon",
+      "Sang-Wook Han",
+      "Yong-Su Kim",
+      "Sung Moon",
+      "Yoon-Ho Kim"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SourceD09N35.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SourceD09N35.Errata"
+    ],
+    "supplemental_results": 2,
+    "theorems": 2,
+    "title": "Quantum discord protection from amplitude damping decoherence",
+    "year": "2015"
+  },
+  "SourceD09N42": {
+    "arxiv_id": "2307.08207",
+    "authors": [
+      "Hui-hui Miao"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SourceD09N42.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SourceD09N42.Errata"
+    ],
+    "supplemental_results": 2,
+    "theorems": 2,
+    "title": "Investigating the quantum discord dynamics with a bipartite split of the multiqubit system in the correlated photon-matter model",
+    "year": "2024"
   },
   "StabilizerEUR12": {
     "arxiv_id": "1103.2316",

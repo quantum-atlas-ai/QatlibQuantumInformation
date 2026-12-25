@@ -1,0 +1,209 @@
+{
+  "id": "SourceD09N33",
+  "cite_key": "SourceD09N33",
+  "title": "Quantum discord of mixed states under noisy channels in the curved spacetime",
+  "authors": [
+    "Yuxuan Xiong",
+    "Zhiling Pi",
+    "Tinggui Zhang",
+    "Xiaofen Huang"
+  ],
+  "year": "2026",
+  "arxiv_id": "2602.20819",
+  "summary": "Analyzes geometric quantum discord of two-qubit mixed states under amplitude damping, phase flip, and bit flip channels in Schwarzschild/curved spacetime. This record documents three formally proved mathematical errata on pp. 8–9 of arXiv:2602.20819v1.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2602.20819v1",
+    "version": "v1",
+    "sha256": "80ee5a32ef66fa089bb66b1e774bb8d8e3d27aba788cc9294edeff4d45be11ed"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, pp. 8–9, Eq. (29) and discussion",
+      "statement": "Under the bit-flip channel, the printed Eq. (29) geometric discord formula vanishes when the channel parameter k = 1/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, p. 8, Eq. (23) and discussion",
+      "statement": "Under the phase-flip channel, the printed Eq. (23) geometric discord monotonically decreases with the channel parameter k over 0 < k < 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§III–IV, p. 8, Eqs. (11), (18), (24), (30)",
+      "statement": "The cross-subsystem geometric discord proportional to sin²r cos²r monotonically increases as the acceleration parameter r increases.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.eq29_bitflip_nonzero_at_half",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Confirmed counterexample erratum e001 (pp. 8–9, Eq. (29)): Eq. (29) evaluates to 1/36 ≠ 0 at p = 1, k = 1/2, r_a = r_b = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.eq23_phaseflip_nonmonotonic_in_k",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Confirmed counterexample erratum e002 (p. 8, Eq. (23)): Eq. (23) rises from 0 at k = 1/2 to 1/288 at k = 3/4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.cross_discord_sin_cos_nonmonotonic_in_r",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Confirmed counterexample erratum e003 (p. 8, Eqs. (11), (18), (24), (30)): sin²r cos²r decreases from 1/4 at r = π/4 to 3/16 at r = π/3."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Algebraic refutation of p. 9's claim that Eq. (29) vanishes at k = 1/2: at p = 1, k = 1/2, r_a = r_b = 0, the printed formula equals 1/36 ≠ 0.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§IV, pp. 8–9, Eq. (29)",
+        "note": "Lean proof backing confirmed erratum e001."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "Refutation of p. 8's monotonic-decrease claim for Eq. (23) over 0 < k < 1: at p = 1, r_a = r_b = 0, the printed formula increases from 0 at k = 1/2 to 1/288 at k = 3/4.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§IV, p. 8, Eq. (23)",
+        "note": "Lean proof backing confirmed erratum e002."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "Refutation of monotonic increase of sin²r cos²r in acceleration parameter r: at r = π/4 vs r = π/3, sin²r cos²r strictly decreases from 1/4 to 3/16.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III–IV, p. 8, Eqs. (11), (18), (24), (30)",
+        "note": "Lean proof backing confirmed erratum e003."
+      }
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "§IV, pp. 8–9 prints Eq. (29) for bit-flip geometric discord and asserts on p. 9 that discords vanish at k = 1/2. Evaluating printed Eq. (29) at p = 1, k = 1/2, r_a = r_b = 0 gives 1/36 ≠ 0.",
+      "source": {
+        "locator": "§IV, pp. 8–9, Eq. (29)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2602.20819v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:2602.20819v1 pp. 8–9. Proved in eq29_bitflip_nonzero_at_half."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.eq29_bitflip_nonzero_at_half",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "§IV, p. 8 states that Eq. (23) decreases with channel parameter k over 0 < k < 1, whereas at p = 1, r_a = r_b = 0 the printed Eq. (23) formula strictly increases from 0 at k = 1/2 to 1/288 at k = 3/4.",
+      "source": {
+        "locator": "§IV, p. 8, Eq. (23)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2602.20819v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:2602.20819v1 p. 8. Proved in eq23_phaseflip_nonmonotonic_in_k."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.eq23_phaseflip_nonmonotonic_in_k",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "§III–IV, p. 8 claims cross-subsystem geometric discords governed by the factor sin²r cos²r increase monotonically with acceleration parameter r, whereas sin²(π/4)cos²(π/4) = 1/4 > 3/16 = sin²(π/3)cos²(π/3).",
+      "source": {
+        "locator": "§III–IV, p. 8, Eqs. (11), (18), (24), (30)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2602.20819v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified directly on arXiv:2602.20819v1 p. 8. Proved in cross_discord_sin_cos_nonmonotonic_in_r."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SourceD09N33.cross_discord_sin_cos_nonmonotonic_in_r",
+          "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "Geometric quantum discord formulas and monotonicity under noisy channels in curved spacetime.",
+      "boundary": "Errata-only delivery: three confirmed counterexamples (e001–e003) on pp. 8–9 are formally proved; positive derivations remain open."
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claim in paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No circuit construction claim in paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No resource bound claim in paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "8cbbd95a9ee48da0b49cab21bccdedbd415fcbf4",
+    "note": "Standalone confirmed errata delivery (e001–e003) audited directly on arXiv:2602.20819v1 pp. 8–9."
+  }
+}

@@ -12647,6 +12647,21 @@
     "statement": "theorem xStateMState_m : ∀ (a b c d r₁₄ r₂₃ : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (hd : 0 ≤ d) (htr : a + b + c + d = 1)\n  (hr₁₄ : r₁₄ ^ 2 ≤ a * d) (hr₂₃ : r₂₃ ^ 2 ≤ b * c),\n  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMState a b c d r₁₄ r₂₃ ha hb hc hd htr hr₁₄ hr₂₃).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat a b c d r₁₄ r₂₃",
     "statement_sha256": "a73400e4843d9655c98e5ae5a7d0712b5e7a4e7cfe8aafc67fe9dcba21b4fda1"
   },
+  "QatlibQuantumInformation.Papers.DiscordSudden09.cross_index_kraus_not_trace_preserving": {
+    "file": "QatlibQuantumInformation/Papers/DiscordSudden09/CrossIndexKrausErratum.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordSudden09.CrossIndexKrausErratum",
+    "note": "Confirmed typo erratum e001 (p. 2): the printed cross-indexed two-qubit Kraus sum ∑_{i,j} Γ_i^A Γ_j^B ρ Γ_i^{B†} Γ_j^{A†} fails to preserve trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DiscordSudden09",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem cross_index_kraus_not_trace_preserving : ¬DiscordSudden09ErratumE001.Candidate",
+    "statement_sha256": "f38de0261b2e5b75949ca5be65c931e97177e2ddb7a0e8c4f3834b03846a955b"
+  },
   "QatlibQuantumInformation.Papers.DiscordUpper12.EoF_symm": {
     "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
     "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
@@ -46988,6 +47003,111 @@
     ],
     "statement": "theorem traceX'A_conjU_eq_postMeasCQ : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (M : POVM X dA) (ρAB : Matrix (dA × dB) (dA × dB) ℂ),\n  QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat\n      (QatlibQuantumInformation.Papers.SmoothEUR11.mmul\n        (QatlibQuantumInformation.Papers.SmoothEUR11.mmul (QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU M)\n          ρAB)\n        (QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU M).conjTranspose) =\n    QatlibQuantumInformation.Papers.SmoothEUR11.postMeasCQMat M ρAB",
     "statement_sha256": "65aa4af8a8295ee5cfb537301600a33c101d9234c6afda388d99f28c8293100d"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N33.cross_discord_sin_cos_nonmonotonic_in_r": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N33.Errata",
+    "note": "Confirmed erratum e003 (p. 8, Eqs. (11), (18), (24), (30)): sin²r cos²r decreases from 1/4 at r = π/4 to 3/16 at r = π/3, contradicting monotonic increase in acceleration r.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N33",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem cross_discord_sin_cos_nonmonotonic_in_r : SourceD09N33E003.Candidate",
+    "statement_sha256": "b7adb4abd83a8640b8668ae5e474fce4c2b9a8a6bcf7f7055dd0db6d79a07feb"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N33.eq23_phaseflip_nonmonotonic_in_k": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N33.Errata",
+    "note": "Confirmed erratum e002 (p. 8, Eq. (23)): the printed phase-flip discord formula increases from 0 at k = 1/2 to 1/288 at k = 3/4, contradicting p. 8's claim of decrease over 0 < k < 1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N33",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem eq23_phaseflip_nonmonotonic_in_k : SourceD09N33ErratumE002.Candidate",
+    "statement_sha256": "141575c507297b7a0efdad334a394b3f8561885ad281f0e9419cccfacf08a0c3"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N33.eq29_bitflip_nonzero_at_half": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N33/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N33.Errata",
+    "note": "Confirmed erratum e001 (pp. 8–9, Eq. (29)): the printed bit-flip discord formula equals 1/36 ≠ 0 at p = 1, k = 1/2, r_a = r_b = 0, contradicting p. 9's claim that discords vanish at k = 1/2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N33",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq29_bitflip_nonzero_at_half : SourceD09N33ErratumE001.Candidate",
+    "statement_sha256": "b4d6b2c0d3c3b0bf86f0b05519c7413be3b80852f8ea906b031b1605aa87d6c7"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N35.eq23_diagonal_gellmann_sign_erratum": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N35/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N35.Errata",
+    "note": "Confirmed erratum e001 (p. 4, Eq. (23)): the printed diagonal Gell-Mann generator Λ_d^l with +l|l+1⟩⟨l+1| has strictly positive trace 2√(2l/(l+1)) (e.g. Λ_d^1 = I₂, Tr = 2), violating tracelessness and Tr(V) = 1 in Eq. (24).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N35",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq23_diagonal_gellmann_sign_erratum : SourceD09N35E003.Candidate",
+    "statement_sha256": "0fa211a6d2d71438c5776c468ac024dc69c97e8578b89fe6469674bb52bd88da"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N35.eq32_reversing_boundary_zero_success": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N35/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N35.Errata",
+    "note": "Confirmed boundary erratum e002 (p. 4, Eq. (32)): the unnormalized output σ_un has success probability p_succ = 0 whenever p₁ = 1, p₂ = 1, D₁ = 1, or D₂ = 1, yet Eq. (32) still writes a normalized state M/A with A ≥ 1 without conditioning on p_succ > 0.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N35",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem eq32_reversing_boundary_zero_success : SourceD09N35E004.Candidate",
+    "statement_sha256": "2362d65f6912da46941da5f3dd81f1abf80daca73d6601ebfe7a8fdf4ece0d55"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N42.eq14_bosonic_subspace_leakage_refutation": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N42/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N42.Errata",
+    "note": "Confirmed erratum e002 (p. 12 Eq. (C1) & p. 15): under the bosonic creation/annihilation rules a†|1⟩ = √2|2⟩, the Hamiltonian H_sys maps states out of the 2^7 = 128-dimensional qubit subspace C.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N42",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem eq14_bosonic_subspace_leakage_refutation : ¬SourceD09N42E006.Candidate",
+    "statement_sha256": "b1542636d9027a324241e07058ffb3a13e06241e00fc9c754f84c3b0f415e3dc"
+  },
+  "QatlibQuantumInformation.Papers.SourceD09N42.eqA8_nonorthonormal_basis_refutation": {
+    "file": "QatlibQuantumInformation/Papers/SourceD09N42/Errata.lean",
+    "module": "QatlibQuantumInformation.Papers.SourceD09N42.Errata",
+    "note": "Confirmed erratum e001 (Appendix A, p. 12, Eq. (A8)): using +iφ in both vectors of {cos θ|0⟩ + sin θ e^{iφ}|1⟩, sin θ e^{iφ}|0⟩ − cos θ|1⟩} yields non-orthogonal basis states (at θ = π/4, φ = π/2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SourceD09N42",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eqA8_nonorthonormal_basis_refutation : ¬SourceD09N42E001.Candidate",
+    "statement_sha256": "43caedf228d71ec9c9ccb0c8de6180281e0948937f89bd36f8eff2aa11f0e9fe"
   },
   "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.card_eq": {
     "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
