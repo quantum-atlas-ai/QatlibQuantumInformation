@@ -12,6 +12,7 @@ public import QatlibQuantumInformation.Papers.AsympEUR15.MajorizationEUR
 public import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
 public import QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality
 public import QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit
+public import QatlibQuantumInformation.Papers.AxisymClone10.DistributionsAndCircuitFactorization
 public import QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiInterior
 public import QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiTraceBound
 public import QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiValueBounds
@@ -48,6 +49,7 @@ public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturatio
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
 public import QatlibQuantumInformation.Papers.DissTimeUR06.FiniteTimeIntegral
 public import QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR
+public import QatlibQuantumInformation.Papers.FineGrainEUR12.GeneralBipartiteGameAndQKD
 public import QatlibQuantumInformation.Papers.FourObsUR25.ComparisonAndPauliDecomp
 public import QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR
 public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
@@ -75,6 +77,7 @@ public import QatlibQuantumInformation.Papers.HermitianMap26.Construction.Varian
 public import QatlibQuantumInformation.Papers.HighOrderEUR07.HighOrderEUR
 public import QatlibQuantumInformation.Papers.ImprovedUUR22.ImprovedUnitaryUR
 public import QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsDisturbance
+public import QatlibQuantumInformation.Papers.IncompDisturb24.MOPTNormalFormAndNoncontextuality
 public import QatlibQuantumInformation.Papers.IncompatGMS26.IncompatibilityGMS
 public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
@@ -167,6 +170,7 @@ public import QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies
 public import QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR
 public import QatlibQuantumInformation.Papers.SRsu2Ent07.SRsu2Entanglement
 public import QatlibQuantumInformation.Papers.SchrodingerUR30.SchrodingerUR
+public import QatlibQuantumInformation.Papers.SkewInfoUR24.GeneralizedSkewAndWeakValue
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
 public import QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyUR
@@ -192,6 +196,7 @@ public import QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleporta
 public import QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.DecoherenceBounds
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
+public import QatlibQuantumInformation.Papers.ThermoQFI25.KuboResponseAndTFIM
 public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightQDBound11.BellDiagonalBounds
 public import QatlibQuantumInformation.Papers.TightQDBound11.QMat
