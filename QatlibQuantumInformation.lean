@@ -77,6 +77,7 @@ public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
 public import QatlibQuantumInformation.Papers.JMClassical14.JMClassicality
 public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
+public import QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples
 public import QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample
@@ -124,6 +125,7 @@ public import QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLockin
 public import QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord
 public import QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary
 public import QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR
+public import QatlibQuantumInformation.Papers.MultiMeasEUR15.TwoMeasurementComparison
 public import QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteQMAEUR
 public import QatlibQuantumInformation.Papers.MultiQubitQD21.MultipartiteQuantumDiscord
 public import QatlibQuantumInformation.Papers.MultiQubitQD21.PhaseFlipDynamics
@@ -147,6 +149,7 @@ public import QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.Petz
 public import QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.ProbabilisticTranspose
 public import QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.Theorem3
 public import QatlibQuantumInformation.Papers.PseudoHermUR24.PseudoHermitianUR
+public import QatlibQuantumInformation.Papers.QCAssistUR19.GHZResolutionWitness
 public import QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR
 public import QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR
 public import QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample
