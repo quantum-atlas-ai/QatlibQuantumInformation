@@ -78,6 +78,7 @@ public import QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsD
 public import QatlibQuantumInformation.Papers.IncompatGMS26.IncompatibilityGMS
 public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
+public import QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness
 public import QatlibQuantumInformation.Papers.JMClassical14.JMClassicality
 public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
 public import QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples
@@ -121,6 +122,7 @@ public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.LocalC
 public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.MainTheorem
 public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.ThreeBasis
 public import QatlibQuantumInformation.Papers.MUBSixOpenAI26.SeedCover.HorizontalPhases
+public import QatlibQuantumInformation.Papers.MaligrandaUR25.CanonicalExamples
 public import QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR
 public import QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM
 public import QatlibQuantumInformation.Papers.MetricSkewUR23.Examples
@@ -140,6 +142,7 @@ public import QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics
 public import QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord
 public import QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord
 public import QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics
+public import QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs
 public import QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR
 public import QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty
 public import QatlibQuantumInformation.Papers.NumRadiusUR16.NumericalRadiusUR
@@ -193,6 +196,7 @@ public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightQDBound11.BellDiagonalBounds
 public import QatlibQuantumInformation.Papers.TightQDBound11.QMat
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
+public import QatlibQuantumInformation.Papers.TimeEnergyEUR19.ContinuousTimeAndPetz
 public import QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR
 public import QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR
 public import QatlibQuantumInformation.Papers.TripleCanonUR14.TripleCanonicalUR
@@ -203,6 +207,7 @@ public import QatlibQuantumInformation.Papers.UncharQDWit25.BobClassical
 public import QatlibQuantumInformation.Papers.UncharQDWit25.DiscordWitness
 public import QatlibQuantumInformation.Papers.UnifiedUR18.UnifiedUncertainty
 public import QatlibQuantumInformation.Papers.UnitaryUR18.UnitaryOverlapUR
+public import QatlibQuantumInformation.Papers.UnivMemEUR13.DecoherenceDynamics
 public import QatlibQuantumInformation.Papers.UnivMemEUR13.UniversalMemoryEUR
 public import QatlibQuantumInformation.Papers.UnsharpJM03.UnsharpJointMeas
 public import QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.AffineProgramming
