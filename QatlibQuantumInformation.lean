@@ -41,6 +41,7 @@ public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DIIncomp21.DIIncompatibility
 public import QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State
 public import QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR
+public import QatlibQuantumInformation.Papers.DesignEUR23.QuantumDesignCoincidenceAndExtremal
 public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR
 public import QatlibQuantumInformation.Papers.DiscordRobust09.ChannelDynamics
 public import QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples
@@ -86,6 +87,7 @@ public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
 public import QatlibQuantumInformation.Papers.InferredVarUR22.PureConcurrenceAndWitness
 public import QatlibQuantumInformation.Papers.JMClassical14.JMClassicality
+public import QatlibQuantumInformation.Papers.JMClassical14.WJDThresholdFermatAndBell
 public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
 public import QatlibQuantumInformation.Papers.JointLocMeas11.TorusAndNQubitExamples
 public import QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge
@@ -150,6 +152,7 @@ public import QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord
 public import QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics
 public import QatlibQuantumInformation.Papers.NonclassUR22.ExtensionsAndThreeObs
 public import QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR
+public import QatlibQuantumInformation.Papers.NumPhaseSpin23.BipartiteSpinEntanglement
 public import QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty
 public import QatlibQuantumInformation.Papers.NumRadiusUR16.NumericalRadiusUR
 public import QatlibQuantumInformation.Papers.OpenDynUR24.OpenDynUncertainty
@@ -170,6 +173,7 @@ public import QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexam
 public import QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance
 public import QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1
 public import QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality
+public import QatlibQuantumInformation.Papers.QubitIncompNL25.StormerWoronowiczAndHahnBanach
 public import QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies
 public import QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR
 public import QatlibQuantumInformation.Papers.SRsu2Ent07.BosonicFockPTIdentities
@@ -179,6 +183,7 @@ public import QatlibQuantumInformation.Papers.SchrodingerUR30.UnboundedDomainsAn
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.GeneralizedSkewAndWeakValue
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
+public import QatlibQuantumInformation.Papers.SmoothEUR11.PurifiedDistanceAndSmoothDuality
 public import QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyUR
 public import QatlibQuantumInformation.Papers.SourceD09N33.Errata
 public import QatlibQuantumInformation.Papers.SourceD09N35.Errata
