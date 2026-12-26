@@ -1,0 +1,103 @@
+{
+  "paper_id": "HermitianMap26",
+  "source_sha256": "0b90ff0551fb4af2d15a7b8bb45a25e073725620d02e87c94bf0d6020e87ddde",
+  "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "resource": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A",
+        "circuit": "A",
+        "resource": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "resource": "A"
+      },
+      "errata": []
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c005": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A",
+        "resource": "A"
+      },
+      "errata": []
+    },
+    "c006": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e002"
+      ]
+    },
+    "c007": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "circuit": "A"
+      },
+      "errata": []
+    },
+    "c008": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c009": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A",
+        "resource": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004",
+    "c005",
+    "c006",
+    "c007",
+    "c008",
+    "c009"
+  ],
+  "passed": true
+}

@@ -1,0 +1,245 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "Exact non-asymptotic exponential error formulas are proved for all n in Theorems 3.1 and 3.3 (plus quantum-state bridge and asymptotic Haar bound h_d / log_2 d -> 1).",
+      "claims": {
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy": {
+              "coverage": "full",
+              "note": "Exact non-asymptotic exponential smoothing decay in n."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.quantum_state_random_basis_eur": {
+              "coverage": "full",
+              "note": "Quantum-state exponential smoothing decay."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur": {
+              "coverage": "full",
+              "note": "Exact non-asymptotic exponential smoothing decay for n registers."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Exponential decay eps = exp(-Omega(n)) of the smoothing parameter for linear min-entropy rate (h - 2 lam) n in Theorems 3.1 and 3.3."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper analyzes single-register measurements and information-theoretic cryptographic protocols without explicit quantum gate-level circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles; confirmed Appendix A.1 typo erratum e001 is recorded via a strictly disjoint witness.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule": {
+              "coverage": "full",
+              "note": "Lemma 2.1 smooth min-entropy chain rule."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma": {
+              "coverage": "full",
+              "note": "Lemma 2.3 Azuma inequality."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound": {
+              "coverage": "full",
+              "note": "Lemma A.1 analytic inversion bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy": {
+              "coverage": "full",
+              "note": "Theorem 3.1 sequential conversion."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur": {
+              "coverage": "full",
+              "note": "Corollary 3.4 BB84 EUR."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.quantum_state_random_basis_eur": {
+              "coverage": "full",
+              "note": "Density-matrix Born-rule quantum-state bridge for Theorem 3.3."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur": {
+              "coverage": "full",
+              "note": "Six-state EUR."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur": {
+              "coverage": "full",
+              "note": "Theorem 3.3 random-basis EUR."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting": {
+              "coverage": "full",
+              "note": "Corollary 4.3 conditional splitting."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting": {
+              "coverage": "full",
+              "note": "Lemma 4.2 Min-Entropy-Splitting."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.bounded_storage_quantum_chain_rule": {
+              "coverage": "full",
+              "note": "App. A.2 bounded-quantum-storage chain rule."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.proposition4_5_receiver_security": {
+              "coverage": "full",
+              "note": "Prop. 4.5 1-2 OT receiver security."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.propositionB2_haar_entropic_uncertainty_bound": {
+              "coverage": "full",
+              "note": "App. B Prop. B.2 Haar harmonic bound h_d = (sum_{i=2}^d 1/i)/ln 2."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.repeated_quantum_cipher_key_min_entropy": {
+              "coverage": "full",
+              "note": "Sec. 1 App. III repeated quantum cipher key uncertainty."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_1_privacy_amplification": {
+              "coverage": "full",
+              "note": "Theorem 4.1 quantum privacy amplification."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security": {
+              "coverage": "full",
+              "note": "Thm. 4.6 1-2 OT sender security."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding": {
+              "coverage": "full",
+              "note": "Thm. 5.2 composable quantum bit commitment binding."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem6_1_one_way_qkd_positive_rate": {
+              "coverage": "full",
+              "note": "Thm. 6.1 one-way QKD positive key rate."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete formalization of Damgard et al. (2007): Lemmas 2.1/2.3/A.1 (c001), Theorem 3.1 (c002), Theorem 3.3 & Corollary 3.4 with quantum density-matrix Born bridge (c003), Lemma 4.2 & Corollary 4.3 (c004), and all cryptographic protocols (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) plus Appendix B Haar harmonic bound Prop. B.2 (c005)."
+    },
+    "resource": {
+      "boundary": "All bounded-storage memory thresholds and QKD noise-tolerance resource guarantees in c005 are proved unconditionally from first principles.",
+      "claims": {
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.all_bases_qkd_threshold_approx_20_percent": {
+              "coverage": "full",
+              "note": "All-bases one-way QKD ~20% error-rate threshold."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_bb84_11_percent_secure": {
+              "coverage": "full",
+              "note": "BB84 one-way QKD 11% error-rate threshold."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_six_state_17_percent_secure": {
+              "coverage": "full",
+              "note": "Six-state one-way QKD 17% error-rate threshold."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security_threshold": {
+              "coverage": "full",
+              "note": "1-2 OT bounded-storage threshold q <= n/4 - 2l - Omega(n)."
+            },
+            "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding_threshold": {
+              "coverage": "full",
+              "note": "Quantum bit-commitment bounded-storage threshold."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Bounded-quantum-storage memory thresholds q <= n/4 - 2l - Omega(n) for 1-2 OT, bit-commitment storage threshold, and one-way QKD bit-flip noise tolerances (11% BB84, 17% six-state, ~20% all-bases) in Secs. 4.3-6."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Lemmas 2.1, 2.3, A.1 prove smooth min-entropy chain rule, discrete Azuma inequality, and analytic inversion bound."
+      },
+      "c002": {
+        "asymptotic": "Theorem 3.1 proves exponential smoothing decay eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2)).",
+        "math": "Theorem 3.1 proves sequential Shannon-to-smooth-min-entropy conversion H_inf^eps(Z^n) >= (h - 2 lam) n."
+      },
+      "c003": {
+        "asymptotic": "Theorem 3.3 proves linear min-entropy rate (h - 2 lam) n with exponential smoothing decay eps = exp(-Omega(n)).",
+        "math": "Theorem 3.3 & Corollary 3.4 prove random-basis smooth min-entropy EUR for n quantum registers (with BB84 h = 1/2 and six-state h = 2/3)."
+      },
+      "c004": {
+        "math": "Lemma 4.2 & Corollary 4.3 prove the unconditional and conditional Min-Entropy-Splitting Lemmas."
+      },
+      "c005": {
+        "math": "Secs. 4-7 & Apps. A.2, A.4, B prove quantum privacy amplification (Thm. 4.1), non-interactive 1-2 OT (Prop. 4.5, Thm. 4.6), composable bit commitment (Thm. 5.2), one-way QKD (Thm. 6.1), repeated quantum ciphers key min-entropy, and Appendix B Haar harmonic bound h_d = (sum_{i=2}^d 1/i)/ln 2 (Prop. B.2).",
+        "resource": "Secs. 4.3-6 establish exact bounded-quantum-storage adversary memory threshold q <= n/4 - 2l - Omega(n) for 1-2 OT, bit-commitment storage threshold, and noise tolerances 11% (BB84), 17% (six-state), and ~20% (all-bases) for one-way QKD."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Lemmas 2.1, 2.3, A.1 unconditionally; confirmed Appendix A.1 p. 18 line 5 typo e001 missing factor 2 on log log(1/x)."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Theorem 3.1 unconditionally from Azuma and Lemma A.1."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Theorem 3.3, Corollary 3.4, six-state EUR, and full quantum density-matrix Born-rule bridge."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Lemma 4.2 & Corollary 4.3 unconditionally."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Proved Theorem 4.1 quantum privacy amplification, App. A.2 bounded-storage chain rule, Prop. 4.5 & Thm. 4.6 1-2 OT security & storage threshold, Thm. 5.2 bit commitment, Thm. 6.1 one-way QKD with 11%/17%/~20% thresholds, repeated quantum ciphers, and Appendix B U(d)-Haar -> Beta(1, d-1) harmonic bound Prop. B.2 unconditionally."
+      }
+    },
+    "contributions": {
+      "Sec. 2.2-2.3 & App. A.1, Lemmas 2.1, 2.3, A.1, pp. 5-6, 17-18": [
+        "c001"
+      ],
+      "Sec. 3 & App. A.1, Theorem 3.1, pp. 6-7, 16-17": [
+        "c002"
+      ],
+      "Sec. 3, Theorem 3.3 & Corollary 3.4, pp. 7-8": [
+        "c003"
+      ],
+      "Sec. 4.1 & App. A.3, Lemma 4.2 & Corollary 4.3, pp. 8-9, 19": [
+        "c004"
+      ],
+      "Sec. 4.3, 5, 6, 7 & App. A.2, A.4, B, pp. 9-16, 18-21": [
+        "c005"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+  "paper_id": "HighOrderEUR07",
+  "source_sha256": "9f83371d3ab23a44c988b7eeb97bcbc29a7b59d74f43e2eb4dc03fc5a263536f"
+}

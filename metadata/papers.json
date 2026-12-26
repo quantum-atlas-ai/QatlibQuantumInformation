@@ -363,13 +363,14 @@
       "V. Vedral"
     ],
     "cited_by": [],
-    "claims": 1,
+    "claims": 3,
     "file": "metadata/papers/DiscordSudden09.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.DiscordSudden09.BellDiagonalSuddenChange",
       "QatlibQuantumInformation.Papers.DiscordSudden09.CrossIndexKrausErratum"
     ],
-    "supplemental_results": 1,
-    "theorems": 1,
+    "supplemental_results": 3,
+    "theorems": 193,
     "title": "Classical and quantum correlations under decoherence",
     "year": "2009"
   },
@@ -624,10 +625,11 @@
       "QatlibQuantumInformation.Papers.HermitianMap26.Construction.PostProcessing",
       "QatlibQuantumInformation.Papers.HermitianMap26.Construction.ReusedQubit",
       "QatlibQuantumInformation.Papers.HermitianMap26.Construction.SuccessiveMaps",
-      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.Variance"
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.Variance",
+      "QatlibQuantumInformation.Papers.HermitianMap26.GeneralHaarAndPhotonLossInverse"
     ],
-    "supplemental_results": 4,
-    "theorems": 67,
+    "supplemental_results": 6,
+    "theorems": 132,
     "title": "Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps",
     "year": "2026"
   },
@@ -644,10 +646,11 @@
     "claims": 5,
     "file": "metadata/papers/HighOrderEUR07.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.HighOrderEUR07.CryptoProtocolsAndHaarBound",
       "QatlibQuantumInformation.Papers.HighOrderEUR07.HighOrderEUR"
     ],
-    "supplemental_results": 1,
-    "theorems": 16,
+    "supplemental_results": 2,
+    "theorems": 111,
     "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
     "year": "2007"
   },
@@ -1396,10 +1399,11 @@
     "doi": "10.1103/physreva.74.052101",
     "file": "metadata/papers/RenyiEUR06.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.RenyiEUR06.ContinuousAndBabenkoBecknerEUR",
       "QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies"
     ],
-    "supplemental_results": 0,
-    "theorems": 31,
+    "supplemental_results": 2,
+    "theorems": 136,
     "title": "Formulation of the uncertainty relations in terms of the Rényi entropies",
     "year": "2006"
   },
@@ -1606,10 +1610,11 @@
     "doi": "10.1103/physrevlett.132.200202",
     "file": "metadata/papers/StatePolyUR24.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.StatePolyUR24.AsymptoticSDPCompleteness",
       "QatlibQuantumInformation.Papers.StatePolyUR24.StatePolynomialUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 45,
+    "supplemental_results": 2,
+    "theorems": 168,
     "title": "Uncertainty relations from state polynomial optimization",
     "year": "2024"
   },

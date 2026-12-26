@@ -1,0 +1,183 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "Proved unconditionally from first principles for every finite commutation-sign graph G over both finite-dimensional matrix realizations and arbitrary infinite-dimensional Hilbert-space realizations (zero dimension gap), with exact Filter.Tendsto convergence and explicit K_n, C_{2m+1}, C_5 benchmarks.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.betaFinDim_eq_betaHilbert": {
+              "coverage": "full",
+              "note": "Exact equality betaFinDim(G) = betaHilbert(G) (zero finite/infinite-dim gap)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.cliqueGraph_beta_and_limit": {
+              "coverage": "full",
+              "note": "Complete graph K_n exact limit 1."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.oddCycleGraph_beta_and_limit": {
+              "coverage": "full",
+              "note": "Odd cycle C_{2m+1} exact limit m."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.pentagon_asymptotic_completeness_and_separation": {
+              "coverage": "full",
+              "note": "Pentagon C_5 completeness lim nu_l(C_5) = 2 < sqrt(5) <= theta(C_5)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.statePolyNu_le_lovaszThetaLevel": {
+              "coverage": "full",
+              "note": "Eq. (21) dominance nu_{2(k+1)}(G) <= theta_{k+1}(G)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.statePolyNu_tendsto_betaFinDim": {
+              "coverage": "full",
+              "note": "Filter.Tendsto convergence lim_{l -> infty} nu_l(G) = betaFinDim(G)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.statePolyNu_tendsto_betaHilbert": {
+              "coverage": "full",
+              "note": "Filter.Tendsto convergence lim_{l -> infty} nu_l(G) = betaHilbert(G)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.statePolyNu_variance_tendsto": {
+              "coverage": "full",
+              "note": "Asymptotic convergence of the variance-sum SDP lower bound to n - beta(G)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Asymptotic completeness of the state-polynomial SDP hierarchy: lim_{l -> infty} nu_l(G) = betaFinDim(G) = betaHilbert(G) with dominance nu_{2(k+1)}(G) <= theta_{k+1}(G) and exact variance-sum convergence (Eqs. 18-21)."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All finite-level mathematical theorems c001-c003 are proved unconditionally from first principles; confirmed typo errata e001-e002 are recorded via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.anticomm_clique_sq_sum_le_one": {
+              "coverage": "full",
+              "note": "Eqs. (1)-(2) anticommuting clique SOS bound."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.indep_set_lower_bound": {
+              "coverage": "full",
+              "note": "Sec. 1 independence-number lower bound alpha(G) <= beta(G)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.variance_sum_eq_n_sub_sq_sum": {
+              "coverage": "full",
+              "note": "Eqs. (3)-(4) variance sum identity."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_antitone": {
+              "coverage": "full",
+              "note": "Eqs. (13),(17) hierarchy monotonicity."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrix1_feasible": {
+              "coverage": "full",
+              "note": "Eqs. (7)-(8) level-1 Lovasz feasibility."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrixLevel_feasible": {
+              "coverage": "full",
+              "note": "Eqs. (14)-(17) level-(k+1) feasibility."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszThetaLevel": {
+              "coverage": "full",
+              "note": "Eq. (17) level-(k+1) upper bound."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.statePolyNu_le_lovaszThetaLevel": {
+              "coverage": "full",
+              "note": "Eq. (21) dominance nu_{2(k+1)}(G) <= theta_{k+1}(G)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.complex_psd_iff_realBlock_psd": {
+              "coverage": "full",
+              "note": "Eq. (22) complex-to-real PSD block equivalence."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.entanglement_witness_sep_nonneg_eq24": {
+              "coverage": "full",
+              "note": "Eq. (24) separable-state entanglement witness."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.odd_cycle_sq_sum_le_eq23": {
+              "coverage": "full",
+              "note": "Eq. (23) general odd-cycle bound C_{2m+1} <= m."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.pentagon_strict_separation_table1_2": {
+              "coverage": "full",
+              "note": "Tables I-II strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Anticommutation-graph variance-sum identity, clique SOS bound, independence-number lower bound (Eqs. 1-4), level-1 Lovasz theta and general level-k monotone SDP hierarchy (Eqs. 5-17), complex-to-real PSD block equivalence (Eq. 22), odd-cycle bound (Eq. 23), pentagon strict separation (Tables I-II), and entanglement witness (Eq. 24)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (1)-(4) assert variance-sum identity n - sum <A_i>^2, anticommuting clique SOS bound <= 1, and independence-number lower bound alpha(G) <= beta(G)."
+      },
+      "c002": {
+        "math": "Eqs. (5)-(17) construct the level-1 Lovasz theta relaxation and monotone level-(k+1) SDP hierarchy beta(G) <= ... <= theta_{k+2}(G) <= theta_{k+1}(G) <= ... <= theta_1(G) = theta(G)."
+      },
+      "c003": {
+        "math": "Eqs. (22)-(24) & Tables I-II establish complex-to-real PSD block equivalence, odd-cycle bound C_{2m+1} <= m, strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5), and Eq. (24) entanglement witness."
+      },
+      "c004": {
+        "asymptotic": "Sec. 'Hierarchy of semidefinite programs' Eqs. (18)-(21) assert that the complete state-polynomial SDP hierarchy nu_l(G) dominates theta_k(G) and is asymptotically complete: lim_{l -> infty} nu_l(G) = beta(G)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eqs. (1)-(4) unconditionally in StatePolynomialUR.lean."
+      },
+      "c002": {
+        "errata": [
+          "e001",
+          "e002"
+        ],
+        "test": "Verified Eqs. (5)-(17) & dominance nu_{2(k+1)} <= theta_{k+1}; confirmed Eqs. (12)/(15) repeated-index typo e001 and p. 7 level-n SDP size typo e002."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Eqs. (22)-(24), odd-cycle bound, pentagon separation, and clique/odd-cycle completeness benchmarks."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Proved full unconditional asymptotic completeness lim_{l -> infty} nu_l(G) = betaFinDim(G) = betaHilbert(G) from first principles via twisted group algebra C_beta[Z_2^n], Tychonoff compactness, Krein-Milman/Zorn extreme-point scalar factorization, and explicit 2^n-dim GNS pure-state extraction."
+      }
+    },
+    "contributions": {
+      "Eqs. (1)-(4), Sec. 1, pp. 1-2": [
+        "c001"
+      ],
+      "Eqs. (22)-(24), Tables I-II, pp. 3-5": [
+        "c003"
+      ],
+      "Eqs. (5)-(17), pp. 2-3": [
+        "c002"
+      ],
+      "Sec. 'Hierarchy of semidefinite programs', Eqs. (18)-(21), pp. 2-3, Tables I-II": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+  "paper_id": "StatePolyUR24",
+  "source_sha256": "bdbe5efd6d9a1b4dc16bcc32df60a0901b14f8307bbee6db0320345ae02f86cd"
+}

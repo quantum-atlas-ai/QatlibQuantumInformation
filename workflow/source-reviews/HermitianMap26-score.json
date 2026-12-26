@@ -1,0 +1,434 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "All asymptotic and exact dimension/precision scaling claims c002, c005, c009 are proved unconditionally across all d >= 1 and epsilon > 0.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program": {
+              "coverage": "full",
+              "note": "ceil(log_2 r) adaptive binary rounds in complete case."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction": {
+              "coverage": "full",
+              "note": "ceil(log_2(r+1)) adaptive binary rounds."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound": {
+              "coverage": "full",
+              "note": "O(1/epsilon^2) independent-run RMS scaling."
+            }
+          },
+          "extent": "full"
+        },
+        "c009": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_compilation": {
+              "coverage": "full",
+              "note": "Exact O(d) branch count d+1 and ceil(log_2(d+1)) rounds for all d >= 1."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_benchmark_general": {
+              "coverage": "full",
+              "note": "General d-dimensional Fig. 3 scaling benchmark."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Adaptive binary-tree round scaling ceil(log_2(r+1)) / ceil(log_2 r) (c002), independent-run sample scaling N >= Var(Y)/epsilon^2 (c005), and linear-in-d photon-loss inverse rank r = d / compiled rank d + 1 / ceil(log_2(d+1)) rounds (c009)."
+    },
+    "circuit": {
+      "boundary": "Full physical reused-ancilla binary-tree circuit and multi-stage concatenation semantics are proved unconditionally.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.compiled_binary_tree_circuit": {
+              "coverage": "full",
+              "note": "Binary-tree joint data-ancilla unitary circuit."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program": {
+              "coverage": "full",
+              "note": "Complete-case r-branch binary-tree program."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.reused_tree_of_program": {
+              "coverage": "full",
+              "note": "Physical single-ancilla measurement-and-reset tree."
+            }
+          },
+          "extent": "full"
+        },
+        "c007": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.physicalStages_target": {
+              "coverage": "full",
+              "note": "Multi-stage physical tree concatenation on one reused ancilla."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing": {
+              "coverage": "full",
+              "note": "Single final weighted readout across concatenated stages."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Fig. 1(b)-(e) data-plus-single-ancilla joint unitary binary tree with projective measurement, reset, reuse, and multi-stage concatenation (c002, c007)."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c009 are proved unconditionally for arbitrary finite dimension d >= 1 (discharging all prior general-d Haar and photon-loss gaps); confirmed boundary errata e001-e002 are recorded via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation": {
+              "coverage": "full",
+              "note": "Canonical signed Choi decomposition and single-CPTP compilation."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_minimal": {
+              "coverage": "full",
+              "note": "Minimal Kraus rank equals intrinsic Choi rank r."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_bounds": {
+              "coverage": "full",
+              "note": "Exact rank bounds r <= rank <= r + 1."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction": {
+              "coverage": "full",
+              "note": "PSD completion and CPTP instrument construction."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.complete_case_exact_minimal_kraus_rank": {
+              "coverage": "full",
+              "note": "Complete case S = gamma I has exact minimal Kraus rank r."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.actual_shot_mean": {
+              "coverage": "full",
+              "note": "Exact unbiased Born-law mean."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.trace_completed_postprocessing": {
+              "coverage": "full",
+              "note": "Eqs. (2)/(4) exact weighted post-processing."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.single_shot_variance": {
+              "coverage": "full",
+              "note": "Eq. (5) exact single-shot variance."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_average_variance": {
+              "coverage": "full",
+              "note": "Eq. (6) 1/N independent-run variance."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound": {
+              "coverage": "full",
+              "note": "Eq. (6) RMS error bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c006": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HermitianMap26.canonicalSignedKraus_krausSum_trace_eq_choi_traceNorm": {
+              "coverage": "full",
+              "note": "Exact identity Tr[S] = ||Lambda||_1."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.dephasingChannel_haar_variance_pauli": {
+              "coverage": "full",
+              "note": "d-dim dephasing Pauli specialization of Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.depolarizingChannel_haar_variance_pauli": {
+              "coverage": "full",
+              "note": "d-dim depolarizing Pauli specialization of Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_general": {
+              "coverage": "full",
+              "note": "General Eq. (7) double Haar-averaged variance."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_unital": {
+              "coverage": "full",
+              "note": "Unital Eq. (7) Haar-averaged variance."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.pureEntrySecondMoment_general": {
+              "coverage": "full",
+              "note": "General d >= 1 Schur-Weyl 2-copy U(d) Haar second moment."
+            }
+          },
+          "extent": "full"
+        },
+        "c007": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing": {
+              "coverage": "full",
+              "note": "Successive HPTP maps single final readout."
+            }
+          },
+          "extent": "full"
+        },
+        "c008": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.inverse_noise_estimator": {
+              "coverage": "full",
+              "note": "Invertible CPTP noise exact expectation cancellation."
+            }
+          },
+          "extent": "full"
+        },
+        "c009": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverseMap_hptp": {
+              "coverage": "full",
+              "note": "Exact closed-form HPTP inverse of photon loss."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_choi_rank": {
+              "coverage": "full",
+              "note": "Exact intrinsic Choi rank r = d."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_exact_rank": {
+              "coverage": "full",
+              "note": "Exact compiled instrument rank d + 1."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossMap_cptp": {
+              "coverage": "full",
+              "note": "Concrete d-level Fock-space photon-loss CPTP channel."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete first-principles formalization of Cai et al. (2026) across c001-c009: canonical signed Choi Kraus decomposition & minimal rank, PSD completion, Eqs. (2)-(6), general d-dim double Haar-averaged variance Eq. (7) with depolarizing/dephasing cases, successive HPTP maps, inverse noise cancellation, and concrete d-level photon-loss inverse rank r = d."
+    },
+    "resource": {
+      "boundary": "All branch, rank, ancilla, measurement-round, and sample-budget resource claims (including minimal linear-independence rank optimality and Fig. 3 delta = 0.2, d = 2..10) are proved unconditionally.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation": {
+              "coverage": "full",
+              "note": "At most r+1 branches from intrinsic Choi rank r."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_minimal": {
+              "coverage": "full",
+              "note": "Minimal Kraus rank optimality r."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program": {
+              "coverage": "full",
+              "note": "Complete-case r branches and ceil(log_2 r) rounds."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction": {
+              "coverage": "full",
+              "note": "Single ancilla and ceil(log_2(r+1)) rounds."
+            },
+            "Qatlib.Papers.HermitianMap26.Construction.reusable_physical_history": {
+              "coverage": "full",
+              "note": "Single reused ancilla across stages."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.complete_case_exact_minimal_kraus_rank": {
+              "coverage": "full",
+              "note": "Exact minimal rank r in complete case."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.trace_completed_postprocessing": {
+              "coverage": "full",
+              "note": "Zero weight on completion branch and uniform gamma = ||S||_op overhead."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound": {
+              "coverage": "full",
+              "note": "Sufficient shot budget N >= Var(Y)/epsilon^2."
+            }
+          },
+          "extent": "full"
+        },
+        "c009": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_choi_rank": {
+              "coverage": "full",
+              "note": "Exact Choi rank r = d."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_exact_rank": {
+              "coverage": "full",
+              "note": "Exact compiled rank d + 1."
+            },
+            "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_dims_2_to_10": {
+              "coverage": "full",
+              "note": "Explicit Fig. 3 benchmark for delta = 0.2, d in {2..10}."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Minimal intrinsic Choi rank r, at most r+1 (or exact r) branches, one reused ancilla, ceil(log_2(r+1)) / ceil(log_2 r) rounds, sample budget N >= Var(Y)/epsilon^2, and Fig. 3 photon-loss inverse resource benchmark (c001-c003, c005, c009)."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "PDF pp. 1-3 prove canonical signed Choi-spectrum Kraus decomposition of any HPTP map N with minimal Choi rank r and single-CPTP instrument compilation with at most r+1 Kraus operators.",
+        "resource": "PDF pp. 1-3 bound the compiled CPTP instrument branch count by at most r+1 where r = rank(Lambda) is the minimal intrinsic Choi rank."
+      },
+      "c002": {
+        "asymptotic": "PDF pp. 1-3 bound binary-tree adaptive measurement rounds by ceil(log_2(r+1)) (and ceil(log_2 r) in the complete case).",
+        "circuit": "PDF pp. 1-3 & Fig. 1(b)-(e) implement the instrument via an adaptive binary tree of data-plus-single-ancilla joint unitaries with measurement, reset, and reuse.",
+        "math": "PDF pp. 1-3 prove automatic PSD completion C = (I - S/gamma)^{1/2} yielding a CPTP map, complete-case exact rank r when S = gamma I, and exact minimal linear-independence rank.",
+        "resource": "PDF pp. 1-3 establish one reused ancilla qubit, at most r+1 branches (exact rank r when S = gamma I), and ceil(log_2(r+1)) / ceil(log_2 r) adaptive measurement rounds."
+      },
+      "c003": {
+        "math": "Eqs. (2)/(4) (p. 3) prove exact signed branch post-processing Tr[N(X)O] = sum_j w_j Tr[E_j X E_j^dag O] with w_i = gamma alpha_i and w_C = 0.",
+        "resource": "Eqs. (2)/(4) show zero post-processing overhead on the completion branch (weight 0) and uniform scaling factor gamma = ||S||_op."
+      },
+      "c004": {
+        "math": "Eq. (5) (p. 3) proves exact single-shot Born expectation E[Y] = mu and variance Var(Y) = gamma sum_i Tr[K_i rho K_i^dag O^2] - mu^2."
+      },
+      "c005": {
+        "asymptotic": "Eq. (6) establishes O(1/epsilon^2) independent-run scaling (RMS error <= epsilon for N >= Var(Y)/epsilon^2).",
+        "math": "Eq. (6) (p. 3) proves unbiasedness and variance Var(Y)/N for N independent runs.",
+        "resource": "Eq. (6) certifies sample budget N >= Var(Y)/epsilon^2 independent circuit runs for RMS error <= epsilon."
+      },
+      "c006": {
+        "math": "Eq. (7) (p. 4) proves the general d-dimensional double Haar-averaged variance formula over U(d) pure inputs and rotated observables U A U^dag, unital reduction via Tr[S] = ||Lambda||_1, and depolarizing/dephasing Pauli specializations."
+      },
+      "c007": {
+        "circuit": "PDF pp. 2-3 & Fig. 1 concatenate fixed physical reused-ancilla binary trees across arbitrary stages on the same single ancilla qubit.",
+        "math": "PDF pp. 2-3 prove exact expectation reconstruction for successive HPTP maps using a single final weighted readout."
+      },
+      "c008": {
+        "math": "PDF p. 3 proves that an invertible CPTP noise channel E has an HPTP inverse N = E^{-1} whose compiled weighted estimator cancels noise exactly in expectation."
+      },
+      "c009": {
+        "asymptotic": "PDF p. 4 Fig. 3 proves O(d) branch count (exact compiled rank d+1) and ceil(log_2(d+1)) rounds vs O(d^2) full rank across dimensions d >= 2.",
+        "math": "PDF p. 4 Fig. 3 establishes the concrete d-level Fock-space photon-loss CPTP channel and closed-form HPTP inverse with exact intrinsic Choi rank r = d.",
+        "resource": "PDF p. 4 Fig. 3 proves exact Choi rank d, exact compiled instrument rank d+1, ceil(log_2(d+1)) single-ancilla measurement rounds, and concrete Fig. 3 benchmark for delta = 0.2, d in {2..10}."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified canonical signed Kraus compilation and minimal linear-independence Choi rank optimality; confirmed boundary erratum e001 via disjoint zero-completion witness."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified PSD completion, exact complete-case minimal Kraus rank r, single reused-ancilla binary-tree circuit, and ceil(log_2(r+1)) / ceil(log_2 r) rounds."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Eqs. (2)/(4) exact weighted post-processing and Born-law unbiasedness."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Eq. (5) exact single-shot variance under the spectral Born PMF."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Verified Eq. (6) 1/N variance and N >= Var(Y)/epsilon^2 RMS error bound."
+      },
+      "c006": {
+        "errata": [
+          "e002"
+        ],
+        "test": "Proved general d >= 1 Schur-Weyl 2-copy U(d) Haar second moment, Tr[S] = ||Lambda||_1, full Eq. (7), and concrete d-dim depolarizing/dephasing Pauli specializations; confirmed boundary erratum e002 on omitted non-identity Pauli restriction."
+      },
+      "c007": {
+        "errata": [],
+        "test": "Verified successive HPTP maps post-processing and physical reused-ancilla multi-stage history."
+      },
+      "c008": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified invertible CPTP channel inverse HP/TP properties and exact noise cancellation; linked boundary erratum e001."
+      },
+      "c009": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Constructed concrete d-level Fock-space photon-loss CPTP channel and closed-form HPTP inverse, proved exact Choi rank r = d, exact compiled rank d+1, ceil(log_2(d+1)) rounds, and Fig. 3 benchmark (delta = 0.2, d = 2..10); linked boundary erratum e001."
+      }
+    },
+    "contributions": {
+      "Application identity for invertible noise cancellation (PDF 3)": [
+        "c008"
+      ],
+      "Automatic PSD completion and one reused ancilla binary tree (PDF 1,2,3)": [
+        "c002"
+      ],
+      "Eq. (2)/(4): exact signed branch post-processing (PDF 3)": [
+        "c003"
+      ],
+      "Eq. (5): variance under the actual spectral Born law (PDF 3)": [
+        "c004"
+      ],
+      "Eq. (6): independent repeated-run precision (PDF 3)": [
+        "c005"
+      ],
+      "Haar-average variance and Eq. (7) (PDF 4)": [
+        "c006"
+      ],
+      "Photon-loss inverse rank and dimension-dependent resource example (PDF 4)": [
+        "c009"
+      ],
+      "Single-CPTP compilation at intrinsic Choi rank (PDF 1,2,3)": [
+        "c001"
+      ],
+      "Successive HPTP maps via one final weighted post-processing (PDF 2,3)": [
+        "c007"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+  "paper_id": "HermitianMap26",
+  "source_sha256": "0b90ff0551fb4af2d15a7b8bb45a25e073725620d02e87c94bf0d6020e87ddde"
+}

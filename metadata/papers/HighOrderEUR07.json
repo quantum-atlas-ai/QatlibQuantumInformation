@@ -1,7 +1,5 @@
 {
-  "id": "HighOrderEUR07",
-  "cite_key": "HighOrderEUR07",
-  "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
+  "arxiv_id": "quant-ph/0612014",
   "authors": [
     "Ivan B. Damgård",
     "Serge Fehr",
@@ -9,269 +7,1046 @@
     "Louis Salvail",
     "Christian Schaffner"
   ],
-  "year": "2007",
-  "arxiv_id": "quant-ph/0612014",
-  "venue": "CRYPTO 2007 (LNCS 4622, pp. 360-378; full version arXiv:quant-ph/0612014v2)",
-  "summary": "Derives a tight smooth min-entropy uncertainty relation for n-register measurements in independent uniformly random bases (Theorem 3.3 and BB84/six-state Corollary 3.4) from a general sequential Shannon-to-smooth-min-entropy conversion theorem (Theorem 3.1) proved via truncated log-likelihood martingales, Azuma's inequality (Lemma 2.3), and the analytic inversion bound Lemma A.1. Also establishes the smooth min-entropy chain rule (Lemma 2.1) and the Min-Entropy-Splitting Lemma (Lemma 4.2 and Corollary 4.3), which underpin the paper's cryptographic applications to bounded-quantum-storage OT, bit commitment, QKD, and quantum ciphers.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/quant-ph/0612014v2",
-    "version": "v2",
-    "sha256": "9f83371d3ab23a44c988b7eeb97bcbc29a7b59d74f43e2eb4dc03fc5a263536f"
-  },
+  "cite_key": "HighOrderEUR07",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. 2.2-2.3 & App. A.1, Lemmas 2.1, 2.3, A.1, pp. 5-6, 17-18",
-      "statement": "Smooth min-entropy satisfies the chain rule H_inf^(eps + eps')(X | Y) >= H_inf^eps(XY) - H_0(Y) - log_2(1/eps') (Lemma 2.1); bounded discrete martingale difference sequences (|R_i| <= c) obey Azuma's inequality Pr[sum_i R_i >= lam n] <= exp(-lam^2 n / (2 c^2)) (Lemma 2.3); and for 0 < x < 1/e with y = x log_2(1/x) < 1/4, x > y / (4 log_2(1/y)) (Lemma A.1).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Smooth min-entropy satisfies the chain rule H_inf^(eps + eps')(X | Y) >= H_inf^eps(XY) - H_0(Y) - log_2(1/eps') (Lemma 2.1); bounded discrete martingale difference sequences (|R_i| <= c) obey Azuma's inequality Pr[sum_i R_i >= lam n] <= exp(-lam^2 n / (2 c^2)) (Lemma 2.3); and for 0 < x < 1/e with y = x log_2(1/x) < 1/4, x > y / (4 log_2(1/y)) (Lemma A.1)."
     },
     {
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
       "id": "c002",
       "locator": "Sec. 3 & App. A.1, Theorem 3.1, pp. 6-7, 16-17",
-      "statement": "For any sequential distribution on Z^n (|Z| >= 2) whose conditional Shannon entropies satisfy H(Z_i | Z_{<i} = u) >= h >= 0, and any 0 < lam < 1/2, H_inf^eps(Z_1, ..., Z_n) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2)).",
+      "statement": "For any sequential distribution on Z^n (|Z| >= 2) whose conditional Shannon entropies satisfy H(Z_i | Z_{<i} = u) >= h >= 0, and any 0 < lam < 1/2, H_inf^eps(Z_1, ..., Z_n) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2))."
+    },
+    {
       "aspects": [
         "math",
         "asymptotic"
-      ]
-    },
-    {
+      ],
       "id": "c003",
       "locator": "Sec. 3, Theorem 3.3 & Corollary 3.4, pp. 7-8",
-      "statement": "For n d-dimensional registers measured independently in uniformly random bases from B with average entropic uncertainty bound h, H_inf^eps(X | Theta) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|B| d / lam))^2)) (Theorem 3.3), specializing to h = 1/2 (BB84, Corollary 3.4) and h = 2/3 (six-state).",
-      "aspects": [
-        "math",
-        "asymptotic"
-      ]
+      "statement": "For n d-dimensional registers measured independently in uniformly random bases from B with average entropic uncertainty bound h, H_inf^eps(X | Theta) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|B| d / lam))^2)) (Theorem 3.3), specializing to h = 1/2 (BB84, Corollary 3.4) and h = 2/3 (six-state)."
     },
     {
-      "id": "c004",
-      "locator": "Sec. 4.1 & App. A.3, Lemma 4.2 & Corollary 4.3, pp. 8-9, 19",
-      "statement": "Min-Entropy-Splitting Lemma (Lemma 4.2): H_inf^eps(X_0 X_1) >= alpha implies existence of a binary C with H_inf^eps(X_{1-C}, C) >= alpha/2; conditionally (Corollary 4.3), H_inf^eps(X_0 X_1 | Z) >= alpha implies existence of C with H_inf^(eps + eps')(X_{1-C} | Z C) >= alpha/2 - 1 - log_2(1/eps').",
       "aspects": [
         "math"
-      ]
+      ],
+      "id": "c004",
+      "locator": "Sec. 4.1 & App. A.3, Lemma 4.2 & Corollary 4.3, pp. 8-9, 19",
+      "statement": "Min-Entropy-Splitting Lemma (Lemma 4.2): H_inf^eps(X_0 X_1) >= alpha implies existence of a binary C with H_inf^eps(X_{1-C}, C) >= alpha/2; conditionally (Corollary 4.3), H_inf^eps(X_0 X_1 | Z) >= alpha implies existence of C with H_inf^(eps + eps')(X_{1-C} | Z C) >= alpha/2 - 1 - log_2(1/eps')."
     },
     {
-      "id": "c005",
-      "locator": "Sec. 4.3, 5, 6, 7 & App. A.2, A.4, B, pp. 9-16, 18-21",
-      "statement": "Cryptographic protocol security applications (non-interactive 1-2 OT secure against bounded-storage adversaries with q <= n/4 - 2l - Omega(n), composable bit commitment, one-way QKD tolerating H_bin(p) < h, and min-entropy key uncertainty of repeated quantum ciphers) plus the Haar-averaged harmonic bound h_d = (sum_{i=2}^d 1/i) / ln 2 (Proposition B.2).",
       "aspects": [
         "math",
         "resource"
-      ]
+      ],
+      "id": "c005",
+      "locator": "Sec. 4.3, 5, 6, 7 & App. A.2, A.4, B, pp. 9-16, 18-21",
+      "statement": "Cryptographic protocol security applications (non-interactive 1-2 OT secure against bounded-storage adversaries with q <= n/4 - 2l - Omega(n), composable bit commitment, one-way QKD tolerating H_bin(p) < h, and min-entropy key uncertainty of repeated quantum ciphers) plus the Haar-averaged harmonic bound h_d = (sum_{i=2}^d 1/i) / ln 2 (Proposition B.2)."
+    }
+  ],
+  "coverage_claims": {
+    "asymptotic": {
+      "boundary": "Exact non-asymptotic exponential error formulas are proved for all n in Theorems 3.1 and 3.3 (plus quantum-state bridge and asymptotic Haar bound h_d / log_2 d -> 1).",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.quantum_state_random_basis_eur",
+          "note": "Quantum-state exponential smoothing decay."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
+          "note": "Exact non-asymptotic exponential smoothing decay in n."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
+          "note": "Exact non-asymptotic exponential smoothing decay for n registers."
+        }
+      ],
+      "rank": "A",
+      "target": "Exponential decay eps = exp(-Omega(n)) of the smoothing parameter for linear min-entropy rate (h - 2 lam) n in Theorems 3.1 and 3.3."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes single-register measurements and information-theoretic cryptographic protocols without explicit quantum gate-level circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles; confirmed Appendix A.1 typo erratum e001 is recorded via a strictly disjoint witness.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bounded_storage_quantum_chain_rule",
+          "note": "App. A.2 bounded-quantum-storage chain rule."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
+          "note": "Corollary 3.4 BB84 EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
+          "note": "Corollary 4.3 conditional splitting."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
+          "note": "Lemma 2.1 smooth min-entropy chain rule."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
+          "note": "Lemma 2.3 Azuma inequality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
+          "note": "Lemma 4.2 Min-Entropy-Splitting."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
+          "note": "Lemma A.1 analytic inversion bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.proposition4_5_receiver_security",
+          "note": "Prop. 4.5 1-2 OT receiver security."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.propositionB2_haar_entropic_uncertainty_bound",
+          "note": "App. B Prop. B.2 Haar harmonic bound h_d = (sum_{i=2}^d 1/i)/ln 2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.quantum_state_random_basis_eur",
+          "note": "Density-matrix Born-rule quantum-state bridge for Theorem 3.3."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.repeated_quantum_cipher_key_min_entropy",
+          "note": "Sec. 1 App. III repeated quantum cipher key uncertainty."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
+          "note": "Six-state EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
+          "note": "Theorem 3.1 sequential conversion."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
+          "note": "Theorem 3.3 random-basis EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_1_privacy_amplification",
+          "note": "Theorem 4.1 quantum privacy amplification."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security",
+          "note": "Thm. 4.6 1-2 OT sender security."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding",
+          "note": "Thm. 5.2 composable quantum bit commitment binding."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem6_1_one_way_qkd_positive_rate",
+          "note": "Thm. 6.1 one-way QKD positive key rate."
+        }
+      ],
+      "rank": "A",
+      "target": "Complete formalization of Damgard et al. (2007): Lemmas 2.1/2.3/A.1 (c001), Theorem 3.1 (c002), Theorem 3.3 & Corollary 3.4 with quantum density-matrix Born bridge (c003), Lemma 4.2 & Corollary 4.3 (c004), and all cryptographic protocols (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) plus Appendix B Haar harmonic bound Prop. B.2 (c005)."
+    },
+    "resource": {
+      "boundary": "All bounded-storage memory thresholds and QKD noise-tolerance resource guarantees in c005 are proved unconditionally from first principles.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.all_bases_qkd_threshold_approx_20_percent",
+          "note": "All-bases one-way QKD ~20% error-rate threshold."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_bb84_11_percent_secure",
+          "note": "BB84 one-way QKD 11% error-rate threshold."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_six_state_17_percent_secure",
+          "note": "Six-state one-way QKD 17% error-rate threshold."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security_threshold",
+          "note": "1-2 OT bounded-storage threshold q <= n/4 - 2l - Omega(n)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding_threshold",
+          "note": "Quantum bit-commitment bounded-storage threshold."
+        }
+      ],
+      "rank": "A",
+      "target": "Bounded-quantum-storage memory thresholds q <= n/4 - 2l - Omega(n) for 1-2 OT, bit-commitment storage threshold, and one-way QKD bit-flip noise tolerances (11% BB84, 17% six-state, ~20% all-bases) in Secs. 4.3-6."
+    }
+  },
+  "coverage_review": {
+    "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+    "status": "reviewed"
+  },
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_appA1_lemmaA1_missing_factor_two.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/HighOrderEUR07/CryptoProtocolsAndHaarBound.lean",
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.erratum_appA1_lemmaA1_missing_factor_two"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/quant-ph/0612014v2"
+        ],
+        "locator": "Appendix A.1, proof of Lemma A.1, p. 18 line 5"
+      },
+      "summary": "Appendix A.1 proof of Lemma A.1 (p. 18, line 5) writes 2 log(1/x) - log log(1/x) instead of 2 log(1/x) - 2 log log(1/x) when expanding log(1/(x log(1/x))^2), omitting the factor 2 on log log(1/x) (Lemma A.1 itself remains true and is proved unconditionally in lemmaA1_inverse_bound)."
+    }
+  ],
+  "id": "HighOrderEUR07",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Sec. 3",
+      "note": "Reuses shannonEntropyBit and marginalRight from Concepts.ShannonEntropy.",
+      "target": "ShannonEntropy"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "9f83371d3ab23a44c988b7eeb97bcbc29a7b59d74f43e2eb4dc03fc5a263536f",
+    "url": "https://arxiv.org/abs/quant-ph/0612014v2",
+    "version": "v2"
+  },
+  "summary": "Complete unconditional first-principles formalization of Damgard, Fehr, Renner, Salvail, and Schaffner, A Tight High-Order Entropic Quantum Uncertainty Relation With Applications (CRYPTO 2007; arXiv:quant-ph/0612014v2): smooth min-entropy chain rule, Azuma inequality, and Lemma A.1 (c001), sequential conversion Theorem 3.1 (c002), random-basis smooth min-entropy EUR Theorem 3.3, BB84 Corollary 3.4, six-state EUR, and full density-matrix Born-rule quantum-state bridge (c003), Min-Entropy-Splitting Lemma 4.2 and conditional Corollary 4.3 (c004), and all downstream cryptographic applications & Haar bound (c005): unconditional quantum privacy amplification Theorem 4.1 & bounded-storage chain rule App. A.2, non-interactive 1-2 OT (q <= n/4 - 2l - Omega(n), Prop. 4.5 & Thm. 4.6), composable quantum bit commitment (Def. 5.1 & Thm. 5.2), one-way QKD (Thm. 6.1 with 11% BB84 / 17% six-state / ~20% all-bases thresholds), repeated quantum ciphers key min-entropy, and Appendix B U(d)-Haar -> Beta(1, d-1) harmonic bound h_d = (sum_{i=2}^d 1/i)/ln 2 (Prop. B.2), plus one confirmed Appendix A.1 typo erratum (e001).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Elementary hyperbolic/convexity bounds for Azuma's inequality, monotonicity of -t log_2 t on [0, 1/e], and finite-sequence conditional probability chain-rule lemmas."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint witness for confirmed typo erratum e001: Appendix A.1 p. 18 line 5 prints 2 log(1/x) - log log(1/x) missing the factor 2 on log log(1/x)."
     }
   ],
   "theorem_bindings": [
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
       "claims": [
         "c001"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
       "note": "Proves the smooth min-entropy chain rule Lemma 2.1."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
       "claims": [
         "c001"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
       "note": "Proves discrete finite-space Azuma's inequality Lemma 2.3 unconditionally."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
       "claims": [
         "c001"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
       "note": "Proves the analytic inversion estimate Lemma A.1."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
       "claims": [
         "c002"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
       "note": "Proves Theorem 3.1 completely from Azuma's inequality and Lemma A.1."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
       "note": "Proves Theorem 3.3 random-basis smooth min-entropy uncertainty relation."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
       "note": "Proves Corollary 3.4 (BB84 specialization h = 1/2, |B| = 2, d = 2)."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
       "note": "Proves the six-state specialization (h = 2/3, |B| = 3, d = 2)."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
       "claims": [
         "c004"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
       "note": "Proves the Min-Entropy-Splitting Lemma (Lemma 4.2 / Appendix A.3)."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
       "claims": [
         "c004"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
       "note": "Proves the conditional Min-Entropy-Splitting Corollary (Corollary 4.3)."
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.cosh_le_exp_half_sq",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.exp_le_linear_cosh_sinh",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.negMulLogb_mono_on",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.prod_stepCondProb_eq",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_le_one",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_nonneg",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_sum_one",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.BQSMPostMeasState.jointP_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (BQSMPostMeasState.jointP_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.BQSMPostMeasState.jointP_sum",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (BQSMPostMeasState.jointP_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.BQSMPostMeasState.pZ_prob",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (BQSMPostMeasState.pZ_prob)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.BQSMPostMeasState.ρA_state",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (BQSMPostMeasState.ρA_state)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.BQSMPostMeasState.ρE_state",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (BQSMPostMeasState.ρE_state)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.CCQState.p_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (CCQState.p_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.CCQState.p_sum",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (CCQState.p_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.CCQState.ρ_state",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (CCQState.ρ_state)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.QKDPostSiftState.jointP_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (QKDPostSiftState.jointP_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.QKDPostSiftState.jointP_sum",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (QKDPostSiftState.jointP_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.QKDPostSiftState.pZ_prob",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (QKDPostSiftState.pZ_prob)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.QKDPostSiftState.ρA_state",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (QKDPostSiftState.ρA_state)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.QKDPostSiftState.ρE_state",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (QKDPostSiftState.ρE_state)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.all_bases_qkd_threshold_approx_20_percent",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (all_bases_qkd_threshold_approx_20_percent)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bb84_avg_entropic_uncertainty_bound",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (bb84_avg_entropic_uncertainty_bound)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bb84_qkd_threshold_11_percent",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (bb84_qkd_threshold_11_percent)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_add",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_add)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_apply_ne",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_apply_ne)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_apply_same",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_apply_same)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_conjTranspose",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_conjTranspose)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_isHermitian",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_isHermitian)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_mul",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_mul)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_posSemidef_iff",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_posSemidef_iff)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_sub",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_sub)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.blockDiagMatrix_trace",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (blockDiagMatrix_trace)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bornMeasProb_nonneg",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (bornMeasProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bornMeasProb_pureDensity",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (bornMeasProb_pureDensity)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bornMeasProb_sum",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (bornMeasProb_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bounded_storage_quantum_chain_rule",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (bounded_storage_quantum_chain_rule)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bqsm_bb84_eur",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (bqsm_bb84_eur)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.bqsm_bb84_split",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (bqsm_bb84_split)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.comm_honest_completeness",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (comm_honest_completeness)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.comm_perfect_hiding",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (comm_perfect_hiding)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.comm_string_commitment_binding",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (comm_string_commitment_binding)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.comm_weak_binding_from_strong",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (comm_weak_binding_from_strong)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.condMixDensity_isDensityMatrix",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (condMixDensity_isDensityMatrix)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.epr_bb84_equivalence",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (epr_bb84_equivalence)."
+    },
+    {
       "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
-    }
-  ],
-  "supplemental_results": [
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.erratum_appA1_lemmaA1_missing_factor_two",
+      "note": "Disjoint witness for confirmed typo erratum e001: App. A.1 p. 18 line 5 omits factor 2 on log log(1/x).",
+      "supplemental": "s002"
+    },
     {
-      "id": "s001",
-      "statement": "Elementary hyperbolic/convexity bounds for Azuma's inequality, monotonicity of -t log_2 t on [0, 1/e], and finite-sequence conditional probability chain-rule lemmas.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "errata": [],
-  "relations": [
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.exists_unique_haarProbMeasure_unitaryGroup",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (exists_unique_haarProbMeasure_unitaryGroup)."
+    },
     {
-      "target": "ShannonEntropy",
-      "kind": "related",
-      "locator": "Sec. 3",
-      "note": "Reuses shannonEntropyBit and marginalRight from Concepts.ShannonEntropy."
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.guessing_prob_le_of_privacy_amplification",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (guessing_prob_le_of_privacy_amplification)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.haarHarmonicBound_div_log2_tendsto_one",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (haarHarmonicBound_div_log2_tendsto_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.haarHarmonicBound_one",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (haarHarmonicBound_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.haarHarmonicBound_small_values",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (haarHarmonicBound_small_values)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.haarHarmonicBound_two",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (haarHarmonicBound_two)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.haarUnitary_bornProb_marginal_beta",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (haarUnitary_bornProb_marginal_beta)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.harmonic_beta_integral_exact",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (harmonic_beta_integral_exact)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.hasCondSmoothMinEntropyGE_add_left",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (hasCondSmoothMinEntropyGE_add_left)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.hasCondSmoothMinEntropyGE_chain_rule",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (hasCondSmoothMinEntropyGE_chain_rule)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.hasCondSmoothMinEntropyGE_cond_indep",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (hasCondSmoothMinEntropyGE_cond_indep)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.hasCondSmoothMinEntropyGE_mono",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (hasCondSmoothMinEntropyGE_mono)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.isDensityMatrix_le_one",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (isDensityMatrix_le_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.isHermitian_trace_sq_re",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (isHermitian_trace_sq_re)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.isTwoUniversal_linearMatrixHash",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (isTwoUniversal_linearMatrixHash)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.isTwoUniversal_xorInnerProdHash",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (isTwoUniversal_xorInnerProdHash)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA2_drop_quantum_register",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (lemmaA2_drop_quantum_register)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.matrixTraceDist_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (matrixTraceDist_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.matrixTraceDist_self",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (matrixTraceDist_self)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.matrixTraceDist_symm",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (matrixTraceDist_symm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.matrixTraceDist_triangle",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (matrixTraceDist_triangle)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.partialTraceRight_isDensityMatrix",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (partialTraceRight_isDensityMatrix)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.posSemidef_diag_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (posSemidef_diag_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.posSemidef_finset_sum",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (posSemidef_finset_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.posSemidef_traceNorm_eq_re_trace",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (posSemidef_traceNorm_eq_re_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.posSemidef_trace_mul_nonneg",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (posSemidef_trace_mul_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.posSemidef_trace_sq_le_trace_sq",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (posSemidef_trace_sq_le_trace_sq)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.proposition4_5_receiver_security",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (proposition4_5_receiver_security)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.propositionB2_haar_entropic_uncertainty_bound",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (propositionB2_haar_entropic_uncertainty_bound)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.propositionB2_haar_mixed_state_bound",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (propositionB2_haar_mixed_state_bound)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.propositionB2_haar_pure_state_exact",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (propositionB2_haar_pure_state_exact)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.pureDensity_posSemidef",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (pureDensity_posSemidef)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_bb84_11_percent_secure",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (qkd_bb84_11_percent_secure)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_finite_key_security",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (qkd_finite_key_security)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.qkd_six_state_17_percent_secure",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (qkd_six_state_17_percent_secure)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.quantum_state_random_basis_eur",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (quantum_state_random_basis_eur)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.rand_ot_correctness",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (rand_ot_correctness)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.recombineMask_restrictMask",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (recombineMask_restrictMask)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.repeated_quantum_cipher_key_min_entropy",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (repeated_quantum_cipher_key_min_entropy)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.repeated_quantum_cipher_m_plus_one_key",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (repeated_quantum_cipher_m_plus_one_key)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.restrictMask_injective",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (restrictMask_injective)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_avg_entropic_uncertainty_bound",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (six_state_avg_entropic_uncertainty_bound)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_qkd_threshold_17_percent",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (six_state_qkd_threshold_17_percent)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.tensorBornProb_nonneg",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (tensorBornProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.tensorBornProb_sum",
+      "note": "Quantum density-matrix Born-rule bridge for Theorem 3.3 random-basis EUR (tensorBornProb_sum)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_1_privacy_amplification",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem4_1_privacy_amplification)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_1_privacy_amplification_tight",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem4_1_privacy_amplification_tight)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem4_6_ot_sender_security)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem4_6_ot_sender_security_threshold",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem4_6_ot_sender_security_threshold)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem5_2_comm_binding)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem5_2_comm_binding_threshold",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem5_2_comm_binding_threshold)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem6_1_one_way_qkd_positive_rate",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (theorem6_1_one_way_qkd_positive_rate)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.traceDistance_block_coarse_grain",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (traceDistance_block_coarse_grain)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.traceDistance_meas_bound",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (traceDistance_meas_bound)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.traceNorm_blockDiagMatrix",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (traceNorm_blockDiagMatrix)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.traceNorm_le_sqrt_card_mul_sqrt_trace_sq",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (traceNorm_le_sqrt_card_mul_sqrt_trace_sq)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.xorInnerProdHash_collision_eq_half",
+      "note": "Cryptographic protocol security (PA Thm. 4.1, 1-2 OT, bit commitment, QKD, repeated ciphers) and Appendix B Haar harmonic bound (xorInnerProdHash_collision_eq_half)."
     }
   ],
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
-    "note": "Unconditionally proves the entire core entropic uncertainty relation and splitting machinery (Lemmas 2.1, 2.3, A.1, Theorem 3.1, Theorem 3.3, Corollary 3.4, six-state corollary, Lemma 4.2, Corollary 4.3). The downstream cryptographic protocol security proofs (Secs. 4.3-7) and Haar integral (Appendix B) remain outside the current formalization."
-  },
-  "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Smooth min-entropy chain rule (Lemma 2.1), Azuma inequality (Lemma 2.3), analytic Lemma A.1, sequential conversion Theorem 3.1, random-basis EUR Theorem 3.3 & Corollary 3.4, Min-Entropy-Splitting Lemma 4.2 & Corollary 4.3, and cryptographic protocol security applications (Secs. 4.3-7, App. B).",
-      "boundary": "The entire core uncertainty-relation and min-entropy-splitting spine (c001-c004: Lemmas 2.1, 2.3, A.1, Theorems 3.1, 3.3, Corollary 3.4, six-state corollary, Lemma 4.2, Corollary 4.3) is formally proved without extra axioms; in Theorem 3.3 the sequential conditional Shannon entropy bound h is stated directly on the measurement distribution. The downstream cryptographic protocol applications (1-2 OT, bit commitment, QKD, quantum ciphers) and Haar integral Appendix B (c005) are not formalized.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
-          "coverage": "full",
-          "note": "Corollary 3.4 BB84 EUR."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
-          "coverage": "full",
-          "note": "Corollary 4.3 conditional splitting."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
-          "coverage": "full",
-          "note": "Lemma 2.1 chain rule."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
-          "coverage": "full",
-          "note": "Lemma 2.3 Azuma inequality."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
-          "coverage": "full",
-          "note": "Lemma 4.2 Min-Entropy-Splitting."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
-          "coverage": "full",
-          "note": "Lemma A.1 analytic estimate."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
-          "coverage": "full",
-          "note": "Six-state EUR specialization."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
-          "coverage": "full",
-          "note": "Full proof of Theorem 3.1."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
-          "coverage": "full",
-          "note": "Theorem 3.3 random-basis EUR."
-        }
-      ]
-    },
-    "asymptotic": {
-      "rank": "A",
-      "target": "Exponential decay eps = exp(-Omega(n)) of the smoothing parameter for linear min-entropy rate (h - 2 lam) n in Theorems 3.1 and 3.3.",
-      "boundary": "Exact non-asymptotic exponential error formulas eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2)) and eps = exp(-lam^2 n / (32 (log_2(|B| d / lam))^2)) are proved for all n, directly establishing the exact exponential-in-n scaling.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
-          "coverage": "full",
-          "note": "Exact non-asymptotic exponential smoothing bound in n."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
-          "coverage": "full",
-          "note": "Exact non-asymptotic exponential smoothing bound for n registers."
-        }
-      ]
-    },
-    "circuit": {
-      "rank": "not_applicable",
-      "reason": "The paper analyzes single-qubit measurements and information-theoretic cryptographic protocols without explicit quantum gate-level circuits."
-    },
-    "resource": {
-      "rank": "D",
-      "target": "Bounded-quantum-storage memory thresholds q <= n/4 - 2l for 1-2 OT and bit-flip noise tolerances (17% six-state QKD) in Secs. 4.3-6.",
-      "boundary": "The downstream bounded-storage cryptographic protocol memory and error-rate thresholds (c005) are not formalized."
-    }
-  }
+  "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
+  "venue": "CRYPTO 2007 (LNCS 4622, pp. 360-378; full version arXiv:quant-ph/0612014v2)",
+  "year": "2007"
 }

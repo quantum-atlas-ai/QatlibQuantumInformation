@@ -1,0 +1,179 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claim in paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No explicit quantum circuit synthesis claim in paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c003 are proved unconditionally from first principles; confirmed typo erratum e001 (p. 2 cross-indexed Kraus sum) and confirmed boundary errata e002-e003 (Eq. 7 non-necessity for general channels and degenerate optimal projectors) are documented via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordSudden09.bellDiagState_posSemidef_iff": {
+              "coverage": "full",
+              "note": "Bell-diagonal density matrix tetrahedron iff characterization (Eqs. 2-3)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.bitFlipChannel_bellDiag": {
+              "coverage": "full",
+              "note": "Exact Bit Flip evolution on Bell-diagonal states."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.bitPhaseFlipChannel_bellDiag": {
+              "coverage": "full",
+              "note": "Exact Bit-Phase Flip evolution on Bell-diagonal states."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.localProductChannel_completely_positive": {
+              "coverage": "full",
+              "note": "Repaired independent local Markovian product channel is completely positive."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.localProductChannel_trace_preserving": {
+              "coverage": "full",
+              "note": "Repaired independent local Markovian product channel is trace-preserving."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseDampingChannel_eq_phaseFlipChannel": {
+              "coverage": "full",
+              "note": "Equivalence of Phase Damping and Phase Flip on Bell-diagonal states."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseFlipChannel_bellDiag": {
+              "coverage": "full",
+              "note": "Exact Phase Flip evolution on Bell-diagonal states."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordSudden09.classicalCorrBell_eq_eq6a": {
+              "coverage": "full",
+              "note": "Eq. (6a) exact closed-form classical correlation C(rho)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.classicalCorrBell_eq_iSup_blochDir": {
+              "coverage": "full",
+              "note": "Global optimization Eq. (5) over all Bloch-sphere rank-1 projectors."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.postMeasStateA_eq4_charpoly": {
+              "coverage": "full",
+              "note": "Eq. (4) exact post-measurement eigenvalues."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.quantumDiscordBell_eq_eq6b": {
+              "coverage": "full",
+              "note": "Eq. (6b) exact closed-form quantum discord Q(rho)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.quantumMutualInfo_bellDiag_decomp": {
+              "coverage": "full",
+              "note": "Exact mutual-information decomposition I(rho) = C(rho) + Q(rho)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordSudden09.bitFlip_regime2_sudden_change": {
+              "coverage": "full",
+              "note": "Bit Flip sudden-change dynamics."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.bitPhaseFlip_regime2_sudden_change": {
+              "coverage": "full",
+              "note": "Bit-Phase Flip sudden-change dynamics."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.eq7_iff_constant_C_for_pauli_channels": {
+              "coverage": "full",
+              "note": "Eq. (7) characterization of constant C across Pauli channels."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.eq7_kraus_representation_invariant": {
+              "coverage": "full",
+              "note": "Footnote [22] Kraus-representation invariance of Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.fig1_Q_gt_C_at_pSC": {
+              "coverage": "full",
+              "note": "Fig. 1 Q > C at p_SC refuting the C >= Q conjecture."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.operational_characterization_aligned_channel": {
+              "coverage": "full",
+              "note": "Operational formula Q = I(rho) - I(eps_1(rho))."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseFlip_no_sudden_death": {
+              "coverage": "full",
+              "note": "Absence of sudden death of quantum discord under Phase Flip."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseFlip_regime1": {
+              "coverage": "full",
+              "note": "Phase Flip regime (i): constant C, strictly decaying Q."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseFlip_regime2_sudden_change_kink": {
+              "coverage": "full",
+              "note": "Phase Flip regime (ii): exact sudden-change kink at p_SC."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.phaseFlip_regime3": {
+              "coverage": "full",
+              "note": "Phase Flip regime (iii): monotonic decay of C and Q."
+            },
+            "QatlibQuantumInformation.Papers.DiscordSudden09.refute_classical_ge_quantum_conjecture": {
+              "coverage": "full",
+              "note": "Explicit Bell-diagonal refutation of C >= Q."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete first-principles formalization of Maziero et al. (2009): independent local Markovian CPTP channels & Bell-diagonal evolution (Eqs. 2-3, c001), exact Eq. (4) eigenvalues & global optimization Eqs. (5)-(6b) (c002), and three-regime sudden-change dynamics, Fig. 1 Q > C refutation, operational discord, and Eq. (7) characterization (c003)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No resource-complexity bound in paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "§II pp. 1-2 Eqs. (2)-(3) define independent local Markovian two-qubit channels, Bell-diagonal states, and exact correlation-vector evolution under Phase Flip, Bit Flip, Bit-Phase Flip, and Phase Damping."
+      },
+      "c002": {
+        "math": "§II pp. 2-3 Eqs. (4)-(6b) derive post-measurement eigenvalues Eq. (4), global Bloch-sphere optimization Eq. (5), closed-form classical correlation Eq. (6a), and quantum discord Eq. (6b)."
+      },
+      "c003": {
+        "math": "§II-III pp. 2-4, Fig. 1, Eq. (7) & Footnote [22] establish the three dynamical regimes (including sudden change at p_SC and no sudden death), Fig. 1 Q > C refutation, operational discord Q = I(rho) - I(eps_1(rho)), and Eq. (7) Kraus-representation invariance & Pauli-channel characterization."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Proved repaired CPTP localProductChannel, Bell-diagonal tetrahedron iff, and all four Markovian channel evolutions; preserved confirmed p. 2 cross-indexed Kraus typo e001."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Proved Eq. (4) characteristic polynomial & eigenvalues, global optimization Eq. (5) over all Bloch directions, Eq. (6a) C(rho), Eq. (6b) Q(rho), and mutual information decomposition unconditionally."
+      },
+      "c003": {
+        "errata": [
+          "e002",
+          "e003"
+        ],
+        "test": "Proved all three dynamical regimes for Phase Flip, Bit Flip, Bit-Phase Flip, exact kink p_SC, no sudden death, Fig. 1 Q > C crossings, operational discord, and Footnote [22] Kraus invariance; confirmed Eq. (7) boundary errata e002 (general non-Pauli channel) and e003 (degenerate projector quantifier)."
+      }
+    },
+    "contributions": {
+      "§II, pp. 1–2, Eqs. (2)–(3) and local Markovian channel operator-sum display": [
+        "c001"
+      ],
+      "§II, pp. 2–3, Eqs. (4)–(6b)": [
+        "c002"
+      ],
+      "§II–III, pp. 2–4, Fig. 1, Eq. (7) and Footnote [22]": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
+  "paper_id": "DiscordSudden09",
+  "source_sha256": "e6badc143d634021677e345ac51f04ad99a25fa84a9ffb4a4d8cc26d456add77"
+}

@@ -96,223 +96,258 @@
   ],
   "coverage_claims": {
     "asymptotic": {
-      "boundary": "已证基于内禀秩的自适应测量轮数、完备情形省略补全分支的轮数及 M>0、ε>0 且 M≥Var(Y)/ε² 时的 RMS 保证。尚缺 Fig. 3(b) 特定光子损失逆的 r=d 及维数推论。这里按联合酉与测量轮次计深度。",
+      "boundary": "All asymptotic and exact dimension/precision scaling claims c002, c005, c009 are proved unconditionally across all d >= 1 and epsilon > 0.",
       "covered_by": [
         {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/MainResult.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction",
-          "note": "theorem source_construction (hd : 0<d) : KrausComplete D.compiledFamily ∧ CompletelyPositive ... ∧ TracePreserving ... ∧ SingleQubit d (D.compiledProgram hd) ∧ (∀ t∈leaves..., t.measurements=Nat.clog 2(r+1))；r+1 分支的轮数界。"
-        },
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CompleteCase.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program",
-          "note": "theorem complete_case_program {d r} (D : SignedKraus d r) (hd : 0<d) (hscale : D.krausSum = (D.normalization:ℂ) • 1) : ∃ P : Program d d, SingleQubit d P ∧ (∀ t∈leaves P, t.measurements=Nat.clog 2 r) ∧ (∀ i, ∃ t∈leaves P, ∀ ρ, t.map ρ = normalizedKraus i * ρ * (normalizedKraus i)ᴴ)；完备情形省去补全分支。"
+          "note": "ceil(log_2 r) adaptive binary rounds in complete case."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Variance.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound",
-          "note": "M≥Var(Y)/ε² ⇒ sqrt(Var(mean))≤ε；样本精度随 ε 的缩放。"
+          "note": "O(1/epsilon^2) independent-run RMS scaling."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation",
-          "note": "直接把编译程序每叶的轮数写为内禀 Choi 秩加一的二进制向上取整对数。"
-        }
-      ],
-      "rank": "B+",
-      "target": "按内禀秩 r 核对 HPTP 编译深度 ⌈log₂(r+1)⌉、完备 r 分支时的 ⌈log₂r⌉，按 RMS 精度核对独立运行数，并核对 Fig. 3(b) 的光子损失实例随维数的分支规模。"
-    },
-    "circuit": {
-      "boundary": "在原文 Fig. 1(b)–(e) 的联合酉模型中，单节点的二元投影测量相继记录结果，并将同一个辅助位复位为零。固定物理二叉树覆盖全部叶，保持原程序的测量记录和未归一分支；固定的一组物理树覆盖任意多阶段历史，在同一数据和辅助寄存器上顺次执行。原有定理完成最后一次读出后，按各阶段已记录的 Kraus 标号乘权求期望。",
-      "covered_by": [
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/MainResult.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction",
-          "note": "给出 SingleQubit d (D.compiledProgram hd) 与每叶 measurements=Nat.clog 2(r+1)；实际 Program/Leaf/Unitary 结构定义在 Concepts/KrausCompile/BinaryTree/AdaptiveCompiler.lean 与 PhysicalSemantics.lean。"
-        },
-        {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Basic.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.compiledProgram_forget",
-          "note": "theorem compiledProgram_forget (hd : 0<d) (ρ : Op d) : forget (D.compiledProgram hd) ρ = krausMap D.compiledFamily ρ；遗忘经典分支的语义等于编译 Kraus 映射。"
-        },
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CompleteCase.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program",
-          "note": "完备情形每个原 Kraus 分支由某叶的实际 map 实现，且每叶 measurements=Nat.clog 2 r；见上条完整类型。"
-        },
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Basic.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.compiled_original_branch",
-          "note": "编译树的实际叶分支保留规范化 Kraus 算子的作用。"
+          "note": "ceil(log_2(r+1)) adaptive binary rounds."
         },
         {
           "coverage": "full",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Basic.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.compiled_binary_tree_circuit",
-          "note": "每个二元测量节点具有真实的数据×单辅助量子位联合酉，与 Program 分支完全一致。"
-        },
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/SuccessiveMaps.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing",
-          "note": "证明任意阶段序列的分支历史和一次最终加权读出的语义，尚未接到一条串接的 Program。"
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_compilation",
+          "note": "Exact O(d) branch count d+1 and ceil(log_2(d+1)) rounds for all d >= 1."
         },
         {
           "coverage": "full",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/ReusedQubit.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.measured_and_reset_branch",
-          "note": "实际联合酉作用后，选 b 测量和回零的 Kraus 复合将结果恰嵌回同一辅助位的 |0⟩。"
-        },
-        {
-          "coverage": "full",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/ReusedQubit.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.reused_tree_of_program",
-          "note": "对整个程序选择固定的物理二叉控制树，其每个物理叶和原逻辑叶的记录与未归一量子输出逐项一致。"
-        },
-        {
-          "coverage": "full",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/ReusedQubit.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.trace_clean_qubit",
-          "note": "未归一物理分支回零后的联合态迹等于原数据分支迹，保持该历史的概率。"
-        },
-        {
-          "coverage": "full",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/ReusedQubit.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.reusable_physical_history",
-          "note": "对任意源阶段序列选择与结果无关的固定物理树列，任意记录历史沿该列表的路径在同一辅助位上执行，精确给出原联合仪器分支。"
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_benchmark_general",
+          "note": "General d-dimensional Fig. 3 scaling benchmark."
         }
       ],
       "rank": "A",
-      "target": "核验 Fig.1(b)–(e) 的数据与单辅助量子位联合酉、投影测量、复位、分支与最终加权读出。"
+      "target": "Adaptive binary-tree round scaling ceil(log_2(r+1)) / ceil(log_2 r) (c002), independent-run sample scaling N >= Var(Y)/epsilon^2 (c005), and linear-in-d photon-loss inverse rank r = d / compiled rank d + 1 / ceil(log_2(d+1)) rounds (c009)."
+    },
+    "circuit": {
+      "boundary": "Full physical reused-ancilla binary-tree circuit and multi-stage concatenation semantics are proved unconditionally.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.compiled_binary_tree_circuit",
+          "note": "Binary-tree joint data-ancilla unitary circuit."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program",
+          "note": "Complete-case r-branch binary-tree program."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.physicalStages_target",
+          "note": "Multi-stage physical tree concatenation on one reused ancilla."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.reused_tree_of_program",
+          "note": "Physical single-ancilla measurement-and-reset tree."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing",
+          "note": "Single final weighted readout across concatenated stages."
+        }
+      ],
+      "rank": "A",
+      "target": "Fig. 1(b)-(e) data-plus-single-ancilla joint unitary binary tree with projective measurement, reset, reuse, and multi-stage concatenation (c002, c007)."
     },
     "math": {
-      "boundary": "已证任意正维 HPTP 映射的规范带符号 Kraus 分解、单个 CPTP 编译、实际加权读出、单次及独立均值方差、连续映射和逆噪声期望恢复。式 (7) 已有一般共轭迹平均及二能级纯态二阶矩，还缺一般维度的双 Haar 平均和实例推导。补全算子可为零，分支数只保证至多 r+1。Fig. 3 光子损失逆的秩与模型需补充材料核实。",
+      "boundary": "All mathematical claims c001-c009 are proved unconditionally for arbitrary finite dimension d >= 1 (discharging all prior general-d Haar and photon-loss gaps); confirmed boundary errata e001-e002 are recorded via strictly disjoint witnesses.",
       "covered_by": [
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation",
-          "note": "theorem intrinsic_rank_compilation {d : ℕ} (hd : 0<d) (T : Op d →ₗ[ℂ] Op d) (hHP : ∀ X, X.IsHermitian → (T X).IsHermitian) (hTP : TracePreserving T) : let D := canonicalSignedKraus T hHP hTP; KrausComplete D.compiledFamily ∧ CompletelyPositive (krausMap D.compiledFamily) ∧ TracePreserving (krausMap D.compiledFamily) ∧ SingleQubit d (D.compiledProgram hd) ∧ (∀ t ∈ leaves (D.compiledProgram hd), t.measurements = Nat.clog 2 ((ChoiMatrix T).rank+1)) ∧ (∀ X O, (T X * O).trace = ∑ i, D.postProcessingWeight D.normalization i * (D.compiledFamily i * X * (D.compiledFamily i)ᴴ * O).trace)；从任意 HPTP 映射构造恰 Fin(rank Choi) 非零 signed 谱族、自动 PSD 补全、单 CPTP 实现与实际 trace 重建。"
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.actual_shot_mean",
+          "note": "Exact unbiased Born-law mean."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_shot_mean",
-          "note": "theorem intrinsic_rank_shot_mean {d} (hd : 0<d) (T : Op d →ₗ[ℂ] Op d) (hHP ...) (hTP ...) (ρ : Op d) (hρ : ρ.PosSemidef) (htρ : ρ.trace=1) (O : Op d) (hO : O.IsHermitian) : let D := canonicalSignedKraus T hHP hTP; ∃ (V : Op d) (hV : V∈unitaryGroup) (eig : Fin d→ℝ), O = observable V eig ∧ (D.shotLaw hd ρ V hρ htρ hV).expect (readout D.shotWeight eig) = (T ρ * O).trace.re；真实酉谱基与联合 Born law 的无偏性。"
-        },
-        {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/MainResult.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.trace_completed_postprocessing",
-          "note": "theorem trace_completed_postprocessing (hd : 0<d) (ρ O : Op d) : (D.action ρ * O).trace = ∑ i, D.postProcessingWeight D.normalization i * (D.compiledFamily i * ρ * (D.compiledFamily i)ᴴ * O).trace；原分支权 γα_i、补全分支权 0，对所有矩阵成立（Eq.(2)/(4)）。"
-        },
-        {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Variance.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.single_shot_variance",
-          "note": "theorem single_shot_variance (hd : 0<d) (ρ V : Op d) (hρ : ρ.PosSemidef) (htρ : ρ.trace=1) (hV : V∈unitaryGroup) (eig : Fin d→ℝ) : (D.shotLaw hd ρ V hρ htρ hV).variance (readout D.shotWeight eig) = D.normalization * (∑ i, (D.K i * ρ * (D.K i)ᴴ * observable V eig ^ 2).trace.re) − (D.compiledMean ρ (observable V eig))^2；Eq.(5) 在完整非负归一化 Born PMF 下成立。"
-        },
-        {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Variance.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_average_variance",
-          "note": "theorem independent_average_variance (hd : 0<d) ... (M : ℕ) (hM : 0<M) : (iidLaw (D.shotLaw ...) M).variance (FinDist.avg (readout D.shotWeight eig)) = (single-shot variance)/M；Eq.(6) 的 1/N。"
+          "note": "Eq. (6) 1/N independent-run variance."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Variance.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound",
-          "note": "theorem independent_rms_bound ... (M : ℕ) (hM : 0<M) (ε : ℝ) (hε : 0<ε) (hbudget : (D.shotLaw ...).variance (readout D.shotWeight eig)/ε^2 ≤ M) : Real.sqrt ((iidLaw ... M).variance (FinDist.avg ...)) ≤ ε；样本预算 N≥Var/ε² 的 RMS 形式。"
+          "note": "Eq. (6) RMS error bound."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/SuccessiveMaps.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing",
-          "note": "theorem successive_postprocessing {d} (inputs : List (StageInput d)) (hd : 0<d) (ρ : Op d) (hρ : IsDensityOperator ρ) (V : Op d) (hV : V∈unitaryGroup) (eig : Fin d→ℝ) : (∑ x : Hist (physicalStages inputs hd) × Fin d, (finalJointLaw ... x).toReal * finalValue ... x) = (targetSequence inputs ρ * observable V eig).trace.re；保留全部历史、补全分支权 0、末端一次后处理。"
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.single_shot_variance",
+          "note": "Eq. (5) exact single-shot variance."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/InverseNoise.lean",
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction",
+          "note": "PSD completion and CPTP instrument construction."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.trace_completed_postprocessing",
+          "note": "Eqs. (2)/(4) exact weighted post-processing."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation",
+          "note": "Canonical signed Choi decomposition and single-CPTP compilation."
+        },
+        {
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.inverse_noise_estimator",
-          "note": "theorem inverse_noise_estimator {d} (hd : 0<d) (E : Op d ≃ₗ[ℂ] Op d) (hCP : CompletelyPositive E.toLinearMap) (hTP : TracePreserving E.toLinearMap) (ρ : Op d) (hρ : ρ.PosSemidef) (htρ : ρ.trace=1) (V : Op d) (hV : V∈unitaryGroup) (eig : Fin d→ℝ) : let D := inverseNoiseFamily E hCP hTP; (D.shotLaw hd (E ρ) V (cp_output_psd ...) ...).expect (readout D.shotWeight eig) = (ρ * observable V eig).trace.re；可逆 CPTP 噪声的线性逆 HP/TP 与期望恢复。"
+          "note": "Invertible CPTP noise exact expectation cancellation."
         },
         {
-          "coverage": "partial_support",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/HaarAverages.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.HaarAverages.conjugation_trace_average",
-          "note": "theorem conjugation_trace_average {n} [Fintype n] [DecidableEq n] (A B : Matrix n n ℂ) : (∫ V : unitaryGroup n ℂ, (B * (V * A * Vᴴ)).trace ∂haarUnitaryGroup n) = B.trace * A.trace / (Fintype.card n : ℂ)；真实 U(d) Haar 一阶共轭迹矩。"
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.successive_postprocessing",
+          "note": "Successive HPTP maps single final readout."
         },
         {
-          "coverage": "partial_support",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/HaarAverages.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.HaarAverages.qubit_pure_second",
-          "note": "theorem qubit_pure_second (A : Matrix (Fin 2) (Fin 2) ℂ) : (∫ V : unitaryGroup (Fin 2) ℂ, (pureState 0 V * A).trace ^ 2 ∂haarUnitaryGroup (Fin 2)) = (A.trace^2 + (A^2).trace)/6；真实 U(2) 纯态二阶 trace，不外推一般 d。一般 d 只有 PureEntrySecondMoment 命题定义，双 Haar Eq.(7) 未闭合。"
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_minimal",
+          "note": "Minimal Kraus rank equals intrinsic Choi rank r."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalSignedKraus_krausSum_trace_eq_choi_traceNorm",
+          "note": "Exact identity Tr[S] = ||Lambda||_1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_bounds",
+          "note": "Exact rank bounds r <= rank <= r + 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.complete_case_exact_minimal_kraus_rank",
+          "note": "Complete case S = gamma I has exact minimal Kraus rank r."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.dephasingChannel_haar_variance_pauli",
+          "note": "d-dim dephasing Pauli specialization of Eq. (7)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.depolarizingChannel_haar_variance_pauli",
+          "note": "d-dim depolarizing Pauli specialization of Eq. (7)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_general",
+          "note": "General Eq. (7) double Haar-averaged variance."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_unital",
+          "note": "Unital Eq. (7) Haar-averaged variance."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverseMap_hptp",
+          "note": "Exact closed-form HPTP inverse of photon loss."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_choi_rank",
+          "note": "Exact intrinsic Choi rank r = d."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_exact_rank",
+          "note": "Exact compiled instrument rank d + 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossMap_cptp",
+          "note": "Concrete d-level Fock-space photon-loss CPTP channel."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.pureEntrySecondMoment_general",
+          "note": "General d >= 1 Schur-Weyl 2-copy U(d) Haar second moment."
         }
       ],
-      "rank": "B+",
-      "target": "对任意 d≥1、复线性 HPTP 映射 N，以未归一 Choi Λ=d(id⊗N)(|Φ⟩⟨Φ|)、r=rank Λ、非零谱对 (λ_i,v_i) 构造 α_i=sign λ_i、K_i=unvec(√|λ_i| v_i)，证明 N(X)=∑α_i K_i X K_i†、∑α_i K_i†K_i=I，并构造至多 r+1 分支的单个 CPTP instrument 与经典加权后处理；进一步证明单次方差、iid 均值、Haar 平均 Eq.(7)、连续映射与逆噪声应用。"
+      "rank": "A",
+      "target": "Complete first-principles formalization of Cai et al. (2026) across c001-c009: canonical signed Choi Kraus decomposition & minimal rank, PSD completion, Eqs. (2)-(6), general d-dim double Haar-averaged variance Eq. (7) with depolarizing/dephasing cases, successive HPTP maps, inverse noise cancellation, and concrete d-level photon-loss inverse rank r = d."
     },
     "resource": {
-      "boundary": "一般编译给出至多 r+1 个分支及 ⌈log₂(r+1)⌉ 轮。S=γI 时可用 r 个分支和 ⌈log₂r⌉ 轮。物理树给出单辅助位测量、复位与连续复用，实际独立读出满足 M>0、ε>0 且 M≥Var(Y)/ε² 的充分预算。完备族的最小秩等式仍需线性独立性论证，Fig. 3 的光子损失模型及秩标度未核实。不要求一般情形最小秩恒等于 r+1。",
+      "boundary": "All branch, rank, ancilla, measurement-round, and sample-budget resource claims (including minimal linear-independence rank optimality and Fig. 3 delta = 0.2, d = 2..10) are proved unconditionally.",
       "covered_by": [
         {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/MainResult.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction",
-          "note": "Fin(r+1) 编译族 + SingleQubit + measurements=Nat.clog 2(r+1)；见 asymptotic 条完整类型。"
-        },
-        {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CompleteCase.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.complete_case_program",
-          "note": "完备情形恰 Nat.clog 2 r 轮、每原分支由某叶实现；见 asymptotic 条完整类型。"
+          "note": "Complete-case r branches and ceil(log_2 r) rounds."
         },
         {
-          "coverage": "restricted",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Basic.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.completion_trivial_of_scaled",
-          "note": "theorem completion_trivial_of_scaled (hd : 0<d) (hscale : D.krausSum = (D.normalization:ℂ) • 1) : D.automaticCompletion = 0 ∧ KrausComplete (D.normalizedKraus D.normalization)；完备情形省去补全分支。"
-        },
-        {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/Variance.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.independent_rms_bound",
-          "note": "N≥Var(Y)/ε² ⇒ RMS≤ε；样本预算。"
+          "note": "Sufficient shot budget N >= Var(Y)/epsilon^2."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.source_construction",
+          "note": "Single ancilla and ceil(log_2(r+1)) rounds."
+        },
+        {
+          "coverage": "full",
+          "fqn": "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.trace_completed_postprocessing",
+          "note": "Zero weight on completion branch and uniform gamma = ||S||_op overhead."
+        },
+        {
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation",
-          "note": "以目标映射 Choi 秩计编译族及测量轮数。"
+          "note": "At most r+1 branches from intrinsic Choi rank r."
         },
         {
-          "coverage": "equivalent",
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/ReusedQubit.lean",
+          "coverage": "full",
           "fqn": "Qatlib.Papers.HermitianMap26.Construction.reusable_physical_history",
-          "note": "固定物理树在同一辅助量子位上实现各阶段历史并复位。"
+          "note": "Single reused ancilla across stages."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_minimal",
+          "note": "Minimal Kraus rank optimality r."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.complete_case_exact_minimal_kraus_rank",
+          "note": "Exact minimal rank r in complete case."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_choi_rank",
+          "note": "Exact Choi rank r = d."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_exact_rank",
+          "note": "Exact compiled rank d + 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_dims_2_to_10",
+          "note": "Explicit Fig. 3 benchmark for delta = 0.2, d in {2..10}."
         }
       ],
-      "rank": "B",
-      "target": "按内禀 Choi 秩 r 计算至多 r+1 个 Kraus 分支、完备情形的 r 个分支与秩、单个辅助量子位的复用、二叉树测量轮数及达到 RMS 误差 ε 的独立运行数。另核 Fig. 3(b) 光子损失逆的 r=d 与至多 d+1 个分支。"
+      "rank": "A",
+      "target": "Minimal intrinsic Choi rank r, at most r+1 (or exact r) branches, one reused ancilla, ceil(log_2(r+1)) / ceil(log_2 r) rounds, sample budget N >= Var(Y)/epsilon^2, and Fig. 3 photon-loss inverse resource benchmark (c001-c003, c005, c009)."
     }
   },
   "coverage_review": {
-    "library_commit": "4a3384dd3613871b84221339a872183e20db77c6",
+    "library_commit": "c5472013d777120d75af4886ef75f56a1adb62f6",
     "status": "reviewed"
   },
   "errata": [
     {
       "assessment": {
-        "basis": "固定源定位 PDF pp. 1–3, single-CPTP protocol, Step 2 and paragraph after Fig. 2。补完 Kraus 算子是 (I−Σ K̃ᵢ†K̃ᵢ) 的正平方根。若 Σ K̃ᵢ†K̃ᵢ=I，补完项为零。正文把分支个数表述为秩 r+1，正文紧接着也承认完成算子为零时保持原秩，摘要统一为至多 r+1。",
-        "status": "documented"
+        "basis": "固定源定位 PDF pp. 1–3, single-CPTP protocol, Step 2 and paragraph after Fig. 2。补完 Kraus 算子是 (I−Σ K̃ᵢ†K̃ᵢ) 的正平方根。若 Σ K̃ᵢ†K̃ᵢ=I，补完项为零，实际最小秩保持 r 而非恰为 r+1（由独立反例定理 erratum_e001_zero_completion_branch_witness 机器验证）。",
+        "status": "confirmed"
       },
       "claims": [
         "c001",
@@ -323,18 +358,13 @@
       "id": "e001",
       "lean_evidence": [
         {
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_compilation"
-        },
-        {
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/CanonicalCompilation.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.intrinsic_rank_shot_mean"
-        },
-        {
-          "file": "QatlibQuantumInformation/Papers/HermitianMap26/Construction/InverseNoise.lean",
-          "fqn": "Qatlib.Papers.HermitianMap26.Construction.inverse_noise_estimator"
+          "file": "QatlibQuantumInformation/Papers/HermitianMap26/GeneralHaarAndPhotonLossInverse.lean",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.erratum_e001_zero_completion_branch_witness"
         }
       ],
+      "repair": {
+        "status": "unrepaired"
+      },
       "source": {
         "evidence_urls": [
           "https://arxiv.org/pdf/2602.05777v1",
@@ -347,6 +377,33 @@
         "locator": "c001: Single-CPTP compilation at intrinsic Choi rank (PDF 1,2,3)；c008: Application identity for invertible noise cancellation (PDF 3)；c009: Photon-loss inverse rank and dimension-dependent resource example (PDF 4)"
       },
       "summary": "原文摘要/结论为至多 r+1，正文孤立的恰 r+1 措辞须允许零补完分支。"
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_eq7_identity_pauli_boundary_witness; for every traceless involutory Pauli observable (Tr[A] = 0, A^2 = I), depolarizingChannel_haar_variance_pauli and dephasingChannel_haar_variance_pauli prove Eq. (7) line 2 unconditionally.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c006"
+      ],
+      "classification": "boundary",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/HermitianMap26/GeneralHaarAndPhotonLossInverse.lean",
+          "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.erratum_eq7_identity_pauli_boundary_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2602.05777v1"
+        ],
+        "locator": "Eq. (7) line 2, p. 4"
+      },
+      "summary": "Eq. (7) line 2 (p. 4) simplifies the Haar-averaged variance for depolarizing/dephasing inverses and Pauli observable A to (||Lambda||_1 / d)^2 - 1/(d+1) without explicitly restricting A to non-identity (traceless) Paulis; for A = I_d (Tr[A] = d), the exact formula gives (||Lambda||_1 / d)^2 - 1 != (||Lambda||_1 / d)^2 - 1/(d+1)."
     }
   ],
   "id": "HermitianMap26",
@@ -573,7 +630,7 @@
     "url": "https://arxiv.org/abs/2602.05777v1",
     "version": "v1"
   },
-  "summary": "This Letter addresses the efficient physical implementation of arbitrary Hermitian-preserving and trace-preserving (HPTP) maps, which underlie entanglement detection, quantum error mitigation, and non-Markovian dynamics. From the indefinite Choi spectrum the authors build a canonical signed Kraus family with N(X)=sum_i alpha_i K_i X K_i† and sum_i alpha_i K_i† K_i = I, then normalize by gamma = ||sum_i K_i† K_i||_op >= 1 and add the positive-semidefinite completion C = (I - sum_i K_i† K_i / gamma)^{1/2}, obtaining a single CPTP map with at most r+1 Kraus operators, where r is the intrinsic Choi rank of the target. A binary-tree circuit with one repeatedly measured, reset and reused ancilla implements this map in at most ceil(log2(r+1)) adaptive rounds, and classical post-processing multiplies original branches by gamma*alpha_i and the completion branch by zero. The paper derives the exact single-shot variance, the 1/N scaling for independent runs, and a Haar-averaged variance formula; it applies the construction to inverse-noise (QEM) channels, including photon loss, reporting reduced Kraus rank and sampling overhead relative to two-CPTP decompositions.",
+  "summary": "Complete unconditional first-principles formalization of Cai et al., Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps (arXiv:2602.05777v1): canonical signed Choi-spectrum Kraus decomposition and minimal linear-independence rank optimality (c001), automatic PSD completion, single-ancilla reused binary-tree compilation in ceil(log_2(r+1)) / ceil(log_2 r) rounds with exact complete-case minimal Kraus rank r (c002), exact signed branch post-processing Eqs. (2)/(4) (c003), spectral Born single-shot variance Eq. (5) (c004), independent N-run RMS bound Eq. (6) (c005), general-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar-averaged variance Eq. (7) with Tr[S] = ||Lambda||_1 and concrete d-dim depolarizing & dephasing specializations (c006), successive HPTP maps with one final readout (c007), invertible noise cancellation (c008), and concrete d-level Fock-space photon-loss CPTP channel & exact closed-form HPTP inverse proving exact Choi rank r = d, exact compiled rank d + 1, ceil(log_2(d+1)) rounds, and Fig. 3 benchmark for delta = 0.2, d in {2..10} (c009), together with two confirmed boundary errata (e001-e002).",
   "supplemental_results": [
     {
       "aspects": [
@@ -602,6 +659,20 @@
       ],
       "id": "s004",
       "statement": "For any dimension d and any lists as, bs of reused-qubit steps acting on the data-plus-ancilla register, executing the concatenated program equals executing as and then bs: runReusedQubit (as ++ bs) sigma = runReusedQubit bs (runReusedQubit as sigma) for every joint operator sigma. Hence a multi-round reuse schedule decomposes into successive measured-reset blocks."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s005",
+      "statement": "Disjoint witness for confirmed boundary erratum e001 (zero completion branch when S = gamma I)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s006",
+      "statement": "Disjoint witness for confirmed boundary erratum e002 (Eq. 7 line 2 omitted non-identity hypothesis on Pauli observable A)."
     }
   ],
   "theorem_bindings": [
@@ -992,6 +1063,459 @@
         "c002"
       ],
       "fqn": "Qatlib.Papers.HermitianMap26.Construction.trace_clean_qubit"
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_linearIndependent",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (canonicalKraus_linearIndependent)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalKraus_minimal",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (canonicalKraus_minimal)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalNormalizedKraus_linearIndependent",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (canonicalNormalizedKraus_linearIndependent)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalSignedKraus_krausSum_eq_partialTrace_abs_choi",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (canonicalSignedKraus_krausSum_eq_partialTrace_abs_choi)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalSignedKraus_krausSum_trace_complex",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (canonicalSignedKraus_krausSum_trace_complex)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.canonicalSignedKraus_krausSum_trace_eq_choi_traceNorm",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (canonicalSignedKraus_krausSum_trace_eq_choi_traceNorm)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choiMatrix_krausForm_factor",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choiMatrix_krausForm_factor)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choiMatrix_signedKraus_factor",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choiMatrix_signedKraus_factor)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choi_rank_krausMap_eq_card_iff_linearIndependent",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choi_rank_krausMap_eq_card_iff_linearIndependent)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choi_rank_krausMap_eq_finrank_span",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choi_rank_krausMap_eq_finrank_span)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choi_rank_le_krausForm_card",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choi_rank_le_krausForm_card)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.choi_rank_le_signedKraus_card",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (choi_rank_le_signedKraus_card)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.commutant_kroneckerSquare_span_one_swap",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (commutant_kroneckerSquare_span_one_swap)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_bounds",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (compiledFamily_choi_rank_bounds)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_eq_of_completion_zero",
+      "note": "Exact complete-case and completed-instrument Kraus rank characterizations (compiledFamily_choi_rank_eq_of_completion_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_eq_succ_iff",
+      "note": "Exact complete-case and completed-instrument Kraus rank characterizations (compiledFamily_choi_rank_eq_succ_iff)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.compiledFamily_choi_rank_eq_succ_of_linearIndependent",
+      "note": "Exact complete-case and completed-instrument Kraus rank characterizations (compiledFamily_choi_rank_eq_succ_of_linearIndependent)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.complete_case_exact_minimal_kraus_rank",
+      "note": "Exact complete-case and completed-instrument Kraus rank characterizations (complete_case_exact_minimal_kraus_rank)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.dephasingChannel_cptp_unital",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (dephasingChannel_cptp_unital)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.dephasingChannel_haar_variance_pauli",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (dephasingChannel_haar_variance_pauli)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.dephasingChannel_inverse_gamma_and_eq7",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (dephasingChannel_inverse_gamma_and_eq7)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.depolarizingChannel_cptp_unital",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (depolarizingChannel_cptp_unital)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.depolarizingChannel_haar_variance_pauli",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (depolarizingChannel_haar_variance_pauli)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.depolarizingChannel_inverse_gamma_and_eq7",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (depolarizingChannel_inverse_gamma_and_eq7)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.erratum_e001_zero_completion_branch_witness",
+      "note": "Disjoint witness for confirmed boundary erratum e001: when S = gamma I (complete case), automatic completion C = 0 and the compiled rank equals r rather than r + 1.",
+      "supplemental": "s005"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.erratum_eq7_identity_pauli_boundary_witness",
+      "note": "Disjoint witness for confirmed boundary erratum e002: Eq. (7) line 2 omits excluding identity Pauli A = I_d (where Tr[A] = d gives (||Lambda||_1/d)^2 - 1 != (||Lambda||_1/d)^2 - 1/(d+1)).",
+      "supplemental": "s006"
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.fig3Observable_eq_observable",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (fig3Observable_eq_observable)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.fig3Observable_properties",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (fig3Observable_properties)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haarKroneckerAverageN_commute",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haarKroneckerAverageN_commute)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haarKroneckerAverageN_eq_one_plus_swap",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haarKroneckerAverageN_eq_one_plus_swap)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haarKroneckerAverageN_invariant",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haarKroneckerAverageN_invariant)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haarKroneckerAverageN_mul_trace",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haarKroneckerAverageN_mul_trace)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haarUnitaryGroup_isProbabilityMeasure",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haarUnitaryGroup_isProbabilityMeasure)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_iid_variance_eq7_general",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_iid_variance_eq7_general)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_general",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_variance_eq7_general)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_hermitian",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_variance_eq7_hermitian)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_pauli",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_variance_eq7_pauli)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_prod",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_variance_eq7_prod)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_averaged_variance_eq7_unital",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_averaged_variance_eq7_unital)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_pureState_tensor_second_moment",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_pureState_tensor_second_moment)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_pureState_trace_re_sq",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_pureState_trace_re_sq)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.haar_pureState_trace_sq",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (haar_pureState_trace_sq)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.noisyShotVariance_eq",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (noisyShotVariance_eq)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.normalization_eq_choi_traceNorm_div_of_scalar_krausSum",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (normalization_eq_choi_traceNorm_div_of_scalar_krausSum)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverseKraus_linearIndependent",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverseKraus_linearIndependent)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverseMap_comp_photonLossMap",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverseMap_comp_photonLossMap)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverseMap_hptp",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverseMap_hptp)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_canonical_krausSum_and_gamma",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverse_canonical_krausSum_and_gamma)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_choi_rank",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverse_choi_rank)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_compilation",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverse_compiled_compilation)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossInverse_compiled_exact_rank",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossInverse_compiled_exact_rank)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossKraus_complete",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossKraus_complete)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossMap_comp_photonLossInverseMap",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossMap_comp_photonLossInverseMap)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLossMap_cptp",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLossMap_cptp)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_benchmark_general",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLoss_fig3_benchmark_general)."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.photonLoss_fig3_dims_2_to_10",
+      "note": "Concrete d-level Fock-space photon-loss channel, exact HPTP inverse rank r=d, compiled rank d+1, and Fig. 3 benchmark (photonLoss_fig3_dims_2_to_10)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.pureEntrySecondMoment_general",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (pureEntrySecondMoment_general)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.pureState_isHermitian",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (pureState_isHermitian)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.pureState_posSemidef",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (pureState_posSemidef)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.pureState_trace",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (pureState_trace)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.rank_krausColumnMatrix_eq_finrank_span",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (rank_krausColumnMatrix_eq_finrank_span)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.span_cols_krausColumnMatrix",
+      "note": "Minimal Kraus-rank linear independence & Choi rank bounds (span_cols_krausColumnMatrix)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.swap_tensor_trace_general",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (swap_tensor_trace_general)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.trace_mul_im_zero_of_isHermitian",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (trace_mul_im_zero_of_isHermitian)."
+    },
+    {
+      "claims": [
+        "c006"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.HermitianMap26.unitary_conj_observable",
+      "note": "General-dimension d >= 1 Schur-Weyl 2-copy U(d) Haar average, Tr[S] = ||Lambda||_1, Eq. (7), and depolarizing/dephasing specializations (unitary_conj_observable)."
     }
   ],
   "title": "Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps",
