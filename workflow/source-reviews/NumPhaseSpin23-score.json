@@ -1,0 +1,248 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c006 are proved unconditionally for arbitrary finite-dimensional angular-momentum triples and fixed/fluctuating-number bipartite spin ensembles, including explicit Dicke-2 and polarized entangled state violations and confirmed typo erratum e001 on printed Eq. (110).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.heisenberg_ensemble_eq21": {
+              "coverage": "full",
+              "note": "Fluctuating-number ensemble chain (Eqs. 21-22)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.heisenberg_robertson_eq20": {
+              "coverage": "full",
+              "note": "Heisenberg-Robertson inequality (Eq. 20)."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.heisenberg_angular_eq23": {
+              "coverage": "full",
+              "note": "Angular-momentum Heisenberg relations (Eq. 23)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.heisenberg_angular_sum_eq24": {
+              "coverage": "full",
+              "note": "Sum of angular-momentum relations (Eq. 24)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.number_phase_eq12": {
+              "coverage": "full",
+              "note": "Observation 1 number-phase relation (Eq. 12)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.sqrt_sum_lower_bound_eq36": {
+              "coverage": "full",
+              "note": "Weighted Cauchy-Schwarz steering lower bound (Eq. 36)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.steering_chain_eq35": {
+              "coverage": "full",
+              "note": "Observation 2 steering chain (Eqs. 13, 35)."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.optimal_gain_eq40": {
+              "coverage": "full",
+              "note": "Variance of A + gB quadratic formula (Eq. 40)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.variance_optimal_gain": {
+              "coverage": "full",
+              "note": "Optimal-gain minimal variance (Eq. 40)."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.linearize_eq52_eq53": {
+              "coverage": "full",
+              "note": "Linearization alpha x^2 + beta y^2 >= 2c sqrt(alpha beta) (Eqs. 52-53)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.linearized_eq54": {
+              "coverage": "full",
+              "note": "Linearized inequality (Eq. 54)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.polarized_saturates_eq12": {
+              "coverage": "full",
+              "note": "Spin-1/2 polarized state saturates Eq. (12)."
+            }
+          },
+          "extent": "full"
+        },
+        "c006": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_abs_criterion_eq59": {
+              "coverage": "full",
+              "note": "Observation 6 Eq. (59) <|J_x|> + <|J_y|> criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_abs_criterion_fluctuating_eq59": {
+              "coverage": "full",
+              "note": "Observation 6 Eq. (59) fluctuating-number <|J_x|> + <|J_y|> criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_entanglement_eq18_fixed": {
+              "coverage": "full",
+              "note": "Observation 5 Eq. (18) fixed-number bipartite entanglement criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_entanglement_eq18_fluctuating": {
+              "coverage": "full",
+              "note": "Observation 5 Eq. (18) fluctuating-number bipartite entanglement criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_first_moment_eq43": {
+              "coverage": "full",
+              "note": "Observation 3 Eq. (43) separable first-moment criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_first_moment_fluctuating_eq46": {
+              "coverage": "full",
+              "note": "Observation 3 Eq. (46) fluctuating-number first-moment criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_sqrt_criterion_eq47": {
+              "coverage": "full",
+              "note": "Observation 4 Eq. (47) square-root separable criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.bipartite_sqrt_criterion_fluctuating_eq47": {
+              "coverage": "full",
+              "note": "Observation 4 Eq. (47) fluctuating-number square-root criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.dicke2_not_separable": {
+              "coverage": "full",
+              "note": "Dicke-2 entanglement certification via Eqs. (18), (47), (59), (93), (95)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.giovannetti_eq44": {
+              "coverage": "full",
+              "note": "Giovannetti et al. Eq. (44) separable variance product bound."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.normalized_abs_criterion_eq95": {
+              "coverage": "full",
+              "note": "Observation 9 Eq. (95) normalized |J_x| + |J_y| criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.normalized_entanglement_eq93": {
+              "coverage": "full",
+              "note": "Observation 8 Eq. (93) normalized entanglement criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.normalized_entanglement_fluctuating_eq93": {
+              "coverage": "full",
+              "note": "Observation 8 Eq. (93) fluctuating-number normalized criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.normalized_sqrt_criterion_eq94": {
+              "coverage": "full",
+              "note": "Observation 9 Eq. (94) normalized square-root criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.normalized_steering_eq89_eq90": {
+              "coverage": "full",
+              "note": "Observation 7 Eqs. (89)-(90) normalized steering criterion."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.polarizedEntangled_not_separable": {
+              "coverage": "full",
+              "note": "Polarized entangled state certification via Eq. (43)."
+            },
+            "QatlibQuantumInformation.Papers.NumPhaseSpin23.transversal_entanglement_repaired_eq110": {
+              "coverage": "full",
+              "note": "Repaired Eq. (110) transversal entanglement criterion."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete number-phase uncertainty relations, local-hidden-state steering bounds, optimal gain, linearization, and all separable-state bipartite entanglement criteria (Observations 1-9, Eqs. 12-13, 18, 20-24, 32-36, 40, 43-47, 50-55, 59, 61-62, 89-95, 110 repaired, 113, 150-151)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. 2.1 Eqs. (20)-(22) assert Heisenberg-Robertson and the fluctuating-number ensemble variance chain."
+      },
+      "c002": {
+        "math": "Observation 1 Eqs. (12), (23)-(24) assert the angular-momentum number-phase-like uncertainty relation."
+      },
+      "c003": {
+        "math": "Observation 2 Sec. 2.2 Eqs. (13), (32)-(36) assert the local-hidden-state steering inequality."
+      },
+      "c004": {
+        "math": "Sec. 3 Eq. (40) asserts the quadratic optimal-gain variance minimization formula."
+      },
+      "c005": {
+        "math": "Sec. 3 Eqs. (52)-(54) assert product-to-sum linearization and spin-1/2 saturation of Eq. (12)."
+      },
+      "c006": {
+        "math": "Sec. 4 Observations 3-9 Eqs. (18), (43)-(47), (59), (89)-(90), (92)-(95), App. F Eqs. (150)-(151) assert separable-state bipartite spin entanglement criteria for fixed and fluctuating particle numbers."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Heisenberg-Robertson and fluctuating-number ensemble chain Eqs. (20)-(22)."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Observation 1 angular-momentum number-phase inequality Eqs. (12), (23)-(24)."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified Observation 2 local-hidden-state steering chain Eqs. (13), (32)-(36)."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Eq. (40) optimal-gain variance minimization."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Verified Eqs. (52)-(54) linearization and spin-1/2 saturation."
+      },
+      "c006": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Observations 3-9, Giovannetti Eq. (44)-(45), Eqs. (18), (43)-(47), (59), (89)-(95), App. F Eqs. (150)-(151), Dicke-2 & polarized entangled witnesses; confirmed printed Eq. (110) missing outer square typo e001 and proved repaired Eq. (110)."
+      }
+    },
+    "contributions": {
+      "Eq. (40), Sec. 3": [
+        "c004"
+      ],
+      "Eqs. (20)-(22), Sec. 2.1": [
+        "c001"
+      ],
+      "Eqs. (52)-(54), Sec. 3, spin-1/2 example": [
+        "c005"
+      ],
+      "Observation 1, Eqs. (12), (23)-(24)": [
+        "c002"
+      ],
+      "Observation 2, Eqs. (13), (32)-(36), Sec. 2.2": [
+        "c003"
+      ],
+      "Observations 3-6 and 8-9, Eqs. (18), (43)-(47), (59), (93)-(95), Sec. 4": [
+        "c006"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "paper_id": "NumPhaseSpin23",
+  "source_sha256": "b9a1d20d59d2fce3f03e55682c058b9a798d9cfad1dce3a6765e55197e094ecb"
+}

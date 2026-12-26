@@ -304,10 +304,11 @@
     "claims": 4,
     "file": "metadata/papers/DesignEUR23.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR"
+      "QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR",
+      "QatlibQuantumInformation.Papers.DesignEUR23.QuantumDesignCoincidenceAndExtremal"
     ],
     "supplemental_results": 0,
-    "theorems": 16,
+    "theorems": 52,
     "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
     "year": "2023"
   },
@@ -755,10 +756,11 @@
     "doi": "10.1103/physrevlett.113.160403",
     "file": "metadata/papers/JMClassical14.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.JMClassical14.JMClassicality"
+      "QatlibQuantumInformation.Papers.JMClassical14.JMClassicality",
+      "QatlibQuantumInformation.Papers.JMClassical14.WJDThresholdFermatAndBell"
     ],
     "supplemental_results": 0,
-    "theorems": 21,
+    "theorems": 42,
     "title": "Joint measurability of generalized measurements implies classicality",
     "year": "2014"
   },
@@ -1158,10 +1160,11 @@
     "doi": "10.22331/q-2023-02-09-914",
     "file": "metadata/papers/NumPhaseSpin23.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.NumPhaseSpin23.BipartiteSpinEntanglement",
       "QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty"
     ],
-    "supplemental_results": 0,
-    "theorems": 34,
+    "supplemental_results": 1,
+    "theorems": 76,
     "title": "Number-phase uncertainty relations and bipartite entanglement detection in spin ensembles",
     "year": "2023"
   },
@@ -1370,10 +1373,11 @@
     "doi": "10.1103/physrevlett.134.200201",
     "file": "metadata/papers/QubitIncompNL25.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality"
+      "QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality",
+      "QatlibQuantumInformation.Papers.QubitIncompNL25.StormerWoronowiczAndHahnBanach"
     ],
-    "supplemental_results": 0,
-    "theorems": 26,
+    "supplemental_results": 1,
+    "theorems": 37,
     "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
     "year": "2025"
   },
@@ -1481,10 +1485,11 @@
     "doi": "10.1103/physrevlett.106.110506",
     "file": "metadata/papers/SmoothEUR11.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.SmoothEUR11.PurifiedDistanceAndSmoothDuality",
       "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyUR"
     ],
-    "supplemental_results": 0,
-    "theorems": 26,
+    "supplemental_results": 3,
+    "theorems": 127,
     "title": "The Uncertainty Relation for Smooth Entropies",
     "year": "2011"
   },

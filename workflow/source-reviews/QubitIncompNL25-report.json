@@ -1,0 +1,50 @@
+{
+  "paper_id": "QubitIncompNL25",
+  "source_sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1",
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004"
+  ],
+  "passed": true
+}

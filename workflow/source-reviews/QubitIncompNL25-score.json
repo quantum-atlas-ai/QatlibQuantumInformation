@@ -1,0 +1,183 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "Proves unconditional Filter.Tendsto (fun k => etaBell k M) atTop (nhds (etaJM M)) for arbitrary qubit POVM collections with both hNonlocAbove and hMonotoneNoise discharged from first principles.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_qubit_limit_eq_ηJM_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Filter.Tendsto limit lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for all qubit POVMs."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone": {
+              "coverage": "full",
+              "note": "Monotonicity of k-partite thresholds."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional asymptotic convergence lim_{k -> infty} eta_k^Bell(M) = eta_JM(M) as the number of parties k -> infinity (Corollary 6, p. 4)."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles with zero external channel-classification or Hahn-Banach bridge assumptions; confirmed normalization typos on pp. 4 & 7 documented as erratum e001.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.isSeparableMap_iff_jointlyMeasurable": {
+              "coverage": "full",
+              "note": "Prop. C.1 separable map iff jointly measurable."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.jointlyMeasurable_implies_bellLocal": {
+              "coverage": "full",
+              "note": "Joint measurability implies k-partite Bell locality."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.hahnBanach_separability_witness_exists": {
+              "coverage": "full",
+              "note": "Finite-dimensional Hahn-Banach separability witness existence."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB1_positive_not_cp": {
+              "coverage": "full",
+              "note": "Lemma B.1: separability witness induces positive non-CP map."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB2_locally_entanglement_annihilating": {
+              "coverage": "full",
+              "note": "Lemma B.2: multiparticle Bell locality implies local entanglement annihilation."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp_and_eb_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Lemma B.4: positive LEA qubit maps are CP and EB."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.peres_horodecki_two_qubit_ppt_iff_separable": {
+              "coverage": "full",
+              "note": "First-principles 2x2 Peres-Horodecki PPT iff Separable."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.propositionB3_qubit_all_local_implies_separable_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Prop. B.3: all-N Bell locality implies separable map on qubits."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.stormer_woronowicz_qubit_positive_map_decomposable": {
+              "coverage": "full",
+              "note": "First-principles Stormer-Woronowicz qubit positive-map decomposability."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 3: every incompatible qubit POVM collection leads to multiparticle Bell nonlocality."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 4: incompatible all-N Bell-local qudit POVMs yield explicit NPT undistillable Werner states."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_qubit_limit_eq_ηJM_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Corollary 6 convergence lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for all qubit POVMs."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone": {
+              "coverage": "full",
+              "note": "Corollary 6 monotonicity eta_{k+1}^Bell <= eta_k^Bell."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.ηJM_le_ηBell": {
+              "coverage": "full",
+              "note": "Def. 5 lower bound eta_JM <= eta_k^Bell."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.chsh_local_bound_le_two": {
+              "coverage": "full",
+              "note": "Classical CHSH local bound <= 2."
+            },
+            "QatlibQuantumInformation.Papers.QubitIncompNL25.pauli_chsh_threshold_appF": {
+              "coverage": "full",
+              "note": "Appendix F Tsirelson bound 2 sqrt(2), optimal state, and threshold eta > 2^{-1/4}."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional Prop. C.1, Hahn-Banach separability witness, Lemmas B.1-B.2, 2x2 Peres-Horodecki, Stormer-Woronowicz, Lemma B.4, Prop. B.3, Theorems 3-4, Corollary 6, and Appendix F CHSH threshold."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Defs. 1-2 & Appendix C Prop. C.1 assert equivalence between GPT separable maps and joint measurability, and k-partite Bell locality of jointly measurable POVMs."
+      },
+      "c002": {
+        "math": "Appendices B-E Lemmas B.1, B.2, B.4, Prop. B.3, and Theorems 3-4 assert that every incompatible qubit measurement collection violates a multiparticle Bell inequality and any qudit Bell-local counterexample yields NPT bound entanglement."
+      },
+      "c003": {
+        "asymptotic": "Corollary 6 (p. 4) asserts asymptotic convergence lim_{k -> infty} eta_k^Bell(M) = eta_JM(M) for every qubit POVM collection.",
+        "math": "Def. 5 & Corollary 6 assert eta_JM(M) <= eta_k^Bell(M) and monotonicity eta_{k+1}^Bell(M) <= eta_k^Bell(M)."
+      },
+      "c004": {
+        "math": "Appendix F asserts the classical CHSH bound 2, Tsirelson bound 2 sqrt(2), and exact two-party CHSH visibility threshold eta > 2^{-1/4} for noisy Pauli X, Z."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Prop. C.1 and Bell locality of jointly measurable POVMs."
+      },
+      "c002": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Discharged Hahn-Banach witness existence, 2x2 Peres-Horodecki, Stormer-Woronowicz, BBPSSW distillation, Lemma B.4, Prop. B.3, Theorem 3, and Theorem 4 (explicit NPT undistillable Werner state) unconditionally; confirmed p. 4 D_eta and p. 7 |phi^+> normalization typos (e001)."
+      },
+      "c003": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified unconditional Corollary 6 lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for all qubit POVM collections (discharging hNonlocAbove and hMonotoneNoise); confirmed p. 4 D_eta normalization typo (e001)."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Appendix F CHSH local bound, Tsirelson bound 2 sqrt(2), optimal state, and eta > 2^{-1/4} threshold."
+      }
+    },
+    "contributions": {
+      "Appendices B-E, Lemmas B.1, B.2, B.4, Theorems 3-4, pp. 3-4, 7-11": [
+        "c002"
+      ],
+      "Appendix F, p. 11": [
+        "c004"
+      ],
+      "Def. 5, Corollary 6, p. 4": [
+        "c003"
+      ],
+      "Defs. 1-2, Sec. 1, Appendix C Prop. C.1, pp. 2, 9": [
+        "c001"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "paper_id": "QubitIncompNL25",
+  "source_sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1"
+}

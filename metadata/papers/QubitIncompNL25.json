@@ -1,346 +1,154 @@
 {
-  "id": "QubitIncompNL25",
-  "cite_key": "QubitIncompNL25",
-  "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
+  "arxiv_id": "2403.10564",
   "authors": [
     "Martin Plávala",
     "Otfried Gühne",
     "Marco Túlio Quintino"
   ],
-  "year": "2025",
-  "arxiv_id": "2403.10564",
-  "doi": "10.1103/physrevlett.134.200201",
-  "venue": "Physical Review Letters 134, 200201 (2025); arXiv:2403.10564v4",
-  "summary": "Formalizes the equivalence between GPT separable maps and joint measurability (Proposition C.1), proves that joint measurability implies k-partite Bell locality for all k, proves from first principles that a separability witness for an incompatible POVM collection induces a positive but not completely positive map (Lemma B.1) whose tensor powers annihilate entanglement whenever all multiparticle behaviors are Bell local (Lemma B.2), establishes Lemma B.4, Theorem 3 (every incompatible qubit measurement collection violates a multiparticle Bell inequality), Theorem 4 (qudit connection to NPT bound entanglement), Corollary 6 (monotonicity eta_{k+1}^Bell <= eta_k^Bell and asymptotic limit lim_{k->infty} eta_k^Bell(M) = eta_JM(M)), and Appendix F's exact two-party CHSH local bound, Tsirelson bound 2*sqrt(2), optimal state, and visibility threshold eta > 2^{-1/4} for noisy Pauli X, Z measurements.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2403.10564v4",
-    "version": "v4",
-    "sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1"
-  },
+  "cite_key": "QubitIncompNL25",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Defs. 1-2, Sec. 1, Appendix C Prop. C.1, pp. 2, 9",
-      "statement": "A finite collection of POVMs is a GPT separable map if and only if it is jointly measurable (Proposition C.1), and every jointly measurable collection produces only k-partite Bell-local behaviors for all k >= 1.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "A finite collection of POVMs is a GPT separable map if and only if it is jointly measurable (Proposition C.1), and every jointly measurable collection produces only k-partite Bell-local behaviors for all k >= 1."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Appendices B-E, Lemmas B.1, B.2, B.4, Theorems 3-4, pp. 3-4, 7-11",
-      "statement": "Any separability witness separating an incompatible POVM collection induces a positive non-CP map (Lemma B.1) that is locally entanglement-annihilating whenever all multiparticle behaviors are Bell local (Lemma B.2); combining with qubit channel classification (Lemma B.4) proves that every incompatible qubit measurement set leads to multiparticle Bell nonlocality (Theorem 3), while any qudit counterexample would yield NPT bound entanglement (Theorem 4).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Any separability witness separating an incompatible POVM collection induces a positive non-CP map (Lemma B.1) that is locally entanglement-annihilating whenever all multiparticle behaviors are Bell local (Lemma B.2); combining with qubit channel classification (Lemma B.4) proves that every incompatible qubit measurement set leads to multiparticle Bell nonlocality (Theorem 3), while any qudit counterexample would yield NPT bound entanglement (Theorem 4)."
     },
     {
-      "id": "c003",
-      "locator": "Def. 5, Corollary 6, p. 4",
-      "statement": "The k-partite Bell joint measurability visibility threshold satisfies eta_JM(M) <= eta_k^Bell(M), decreases monotonically eta_{k+1}^Bell(M) <= eta_k^Bell(M), and converges asymptotically to the joint measurability threshold: lim_{k -> infty} eta_k^Bell(M) = eta_JM(M).",
       "aspects": [
         "math",
         "asymptotic"
-      ]
+      ],
+      "id": "c003",
+      "locator": "Def. 5, Corollary 6, p. 4",
+      "statement": "The k-partite Bell joint measurability visibility threshold satisfies eta_JM(M) <= eta_k^Bell(M), decreases monotonically eta_{k+1}^Bell(M) <= eta_k^Bell(M), and converges asymptotically to the joint measurability threshold: lim_{k -> infty} eta_k^Bell(M) = eta_JM(M)."
     },
     {
-      "id": "c004",
-      "locator": "Appendix F, p. 11",
-      "statement": "For noisy Pauli X, Z qubit measurements, every Bell-local behavior obeys |S_CHSH| <= 2, every quantum state obeys the Tsirelson bound |<CHSH>| <= 2*sqrt(2) attained by an explicit pure state, and the exact two-party CHSH visibility threshold is eta > 2^{-1/4}.",
       "aspects": [
         "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.cp_lea_implies_eb",
-      "claims": [
-        "c002"
       ],
-      "note": "ChannelClassificationBridge field (external channel-classification reference [49, 50])."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.eb_implies_cp",
-      "claims": [
-        "c002"
-      ],
-      "note": "ChannelClassificationBridge field (EB implies CP)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.eb_transpose_rev",
-      "claims": [
-        "c002"
-      ],
-      "note": "ChannelClassificationBridge field (EB under transpose)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.lea_transpose",
-      "claims": [
-        "c002"
-      ],
-      "note": "ChannelClassificationBridge field (LEA under transpose)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.W_linear",
-      "claims": [
-        "c002"
-      ],
-      "note": "SeparabilityWitness linearity field."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.Xh",
-      "claims": [
-        "c002"
-      ],
-      "note": "SeparabilityWitness Hermiticity field."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.nonneg_on_sep",
-      "claims": [
-        "c002"
-      ],
-      "note": "SeparabilityWitness nonnegativity on separable maps field."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.chsh_local_bound_le_two",
-      "claims": [
-        "c004"
-      ],
-      "note": "Appendix F: classical CHSH local bound |S_CHSH| <= 2."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_limit_eq_ηJM",
-      "claims": [
-        "c003"
-      ],
-      "note": "Corollary 6 asymptotic convergence: lim_{k -> infty} eta_k^Bell(M) = eta_JM(M)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.depolPOVM_zero_jm",
-      "claims": [
-        "c003"
-      ],
-      "note": "Depolarized POVM at visibility 0 is jointly measurable."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.isSeparableMap_iff_jointlyMeasurable",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proposition C.1: separable map iff jointly measurable."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.jointlyMeasurable_implies_bellLocal",
-      "claims": [
-        "c001"
-      ],
-      "note": "Sec. 1: joint measurability implies k-partite Bell locality."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_herm",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (kronFamily_herm)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_one",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (kronFamily_one)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_posSemidef",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (kronFamily_posSemidef)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_smul",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (kronFamily_smul)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_sum_all",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (kronFamily_sum_all)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB1_positive_not_cp",
-      "claims": [
-        "c002"
-      ],
-      "note": "Lemma B.1: separability witness induces a positive but not completely positive map."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB2_locally_entanglement_annihilating",
-      "claims": [
-        "c002"
-      ],
-      "note": "Lemma B.2: multiparticle Bell locality implies local entanglement annihilation."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp",
-      "claims": [
-        "c002"
-      ],
-      "note": "Lemma B.4: qubit positive locally entanglement-annihilating maps are CP (via ChannelClassificationBridge)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.pauli_chsh_threshold_appF",
-      "claims": [
-        "c004"
-      ],
-      "note": "Appendix F: Tsirelson bound 2*sqrt(2), explicit optimal state, and visibility threshold eta > 2^{-1/4}."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality",
-      "claims": [
-        "c002"
-      ],
-      "note": "Theorem 3: incompatible qubit measurements lead to multiparticle Bell nonlocality (conditional on ChannelClassificationBridge and witness existence)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent",
-      "claims": [
-        "c002"
-      ],
-      "note": "Theorem 4: qudit incompatible local collections yield NPT bound entanglement."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.trace_mul_psd_nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Kronecker-product and PSD matrix helper (trace_mul_psd_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
-      "claims": [
-        "c003"
-      ],
-      "note": "Corollary 6 monotonicity: eta_{k+1}^Bell(M) <= eta_k^Bell(M)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηJM_le_ηBell",
-      "claims": [
-        "c003"
-      ],
-      "note": "Def. 5: eta_JM(M) <= eta_k^Bell(M)."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "JointMeasEUR15",
-      "kind": "related",
-      "locator": "Sec. 1",
-      "note": "Both connect POVM incompatibility / joint measurability to nonclassical correlations."
-    },
-    {
-      "target": "BellUncert24",
-      "kind": "related",
-      "locator": "Sec. 1, Appendix F",
-      "note": "Both analyze Bell nonlocality, CHSH inequalities, and measurement incompatibility."
+      "id": "c004",
+      "locator": "Appendix F, p. 11",
+      "statement": "For noisy Pauli X, Z qubit measurements, every Bell-local behavior obeys |S_CHSH| <= 2, every quantum state obeys the Tsirelson bound |<CHSH>| <= 2*sqrt(2) attained by an explicit pure state, and the exact two-party CHSH visibility threshold is eta > 2^{-1/4}."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Separable-map / joint-measurability equivalence (Prop. C.1), joint measurability implies multiparticle Bell locality, induced positive non-CP map and local entanglement annihilation (Lemmas B.1, B.2, B.4), multiparticle Bell nonlocality of all incompatible qubit measurements (Theorem 3), qudit NPT bound-entanglement connection (Theorem 4), visibility threshold monotonicity and limit (Corollary 6), and Pauli X, Z two-party CHSH threshold (Appendix F).",
-      "boundary": "Formally proves Prop. C.1, Bell locality of jointly measurable POVMs, Lemmas B.1 and B.2, visibility monotonicity and convergence Corollary 6, and the complete Appendix F CHSH/Tsirelson threshold unconditionally from first principles. Lemma B.4, Theorem 3, and Theorem 4 parameterize the external qubit channel-classification results [49, 50] (Stormer/Woronowicz/Filippov-Ziman) and Hahn-Banach separability-witness existence as explicit bridge hypotheses rather than reproving those external classification theorems in-library.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.chsh_local_bound_le_two",
-          "coverage": "full",
-          "note": "Classical CHSH local bound <= 2."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_limit_eq_ηJM",
-          "coverage": "full",
-          "note": "Corollary 6 convergence lim_{k -> infty} eta_k^Bell = eta_JM."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.isSeparableMap_iff_jointlyMeasurable",
-          "coverage": "full",
-          "note": "Prop. C.1."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.jointlyMeasurable_implies_bellLocal",
-          "coverage": "full",
-          "note": "Joint measurability implies k-partite Bell locality."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB1_positive_not_cp",
-          "coverage": "full",
-          "note": "Lemma B.1 proved unconditionally."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB2_locally_entanglement_annihilating",
-          "coverage": "full",
-          "note": "Lemma B.2 proved unconditionally."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp",
-          "coverage": "restricted",
-          "note": "Lemma B.4 parameterized by ChannelClassificationBridge."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.pauli_chsh_threshold_appF",
-          "coverage": "full",
-          "note": "Appendix F Tsirelson bound 2*sqrt(2), optimal state, and threshold eta > 2^{-1/4}."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality",
-          "coverage": "restricted",
-          "note": "Theorem 3 parameterized by ChannelClassificationBridge and witness existence."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent",
-          "coverage": "restricted",
-          "note": "Theorem 4 parameterized by witness existence."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
-          "coverage": "full",
-          "note": "Monotonicity eta_{k+1}^Bell <= eta_k^Bell."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηJM_le_ηBell",
-          "coverage": "full",
-          "note": "eta_JM <= eta_k^Bell."
-        }
-      ]
-    },
     "asymptotic": {
-      "rank": "A",
-      "target": "Asymptotic convergence of the k-partite Bell joint measurability visibility threshold to the exact joint measurability threshold as the number of parties k -> infinity (Corollary 6, p. 4).",
-      "boundary": "Formally proves Filter.Tendsto (etaBell M) atTop (nhds (etaJM M)) given the multiparticle nonlocality property for all eta > eta_JM(M); instantiating that hypothesis for arbitrary incompatible qubit POVMs relies on Theorem 3's channel-classification bridge.",
+      "boundary": "Proves unconditional Filter.Tendsto (fun k => etaBell k M) atTop (nhds (etaJM M)) for arbitrary qubit POVM collections with both hNonlocAbove and hMonotoneNoise discharged from first principles.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_limit_eq_ηJM",
           "coverage": "full",
-          "note": "Exact Filter.Tendsto limit lim_{k -> infty} eta_k^Bell(M) = eta_JM(M)."
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_qubit_limit_eq_ηJM_unconditional",
+          "note": "Unconditional Filter.Tendsto limit lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for all qubit POVMs."
         },
         {
-          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
           "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
           "note": "Monotonicity of k-partite thresholds."
         }
-      ]
+      ],
+      "rank": "A",
+      "target": "Unconditional asymptotic convergence lim_{k -> infty} eta_k^Bell(M) = eta_JM(M) as the number of parties k -> infinity (Corollary 6, p. 4)."
     },
     "circuit": {
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles with zero external channel-classification or Hahn-Banach bridge assumptions; confirmed normalization typos on pp. 4 & 7 documented as erratum e001.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.chsh_local_bound_le_two",
+          "note": "Classical CHSH local bound <= 2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_qubit_limit_eq_ηJM_unconditional",
+          "note": "Unconditional Corollary 6 convergence lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for all qubit POVMs."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.hahnBanach_separability_witness_exists",
+          "note": "Finite-dimensional Hahn-Banach separability witness existence."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.isSeparableMap_iff_jointlyMeasurable",
+          "note": "Prop. C.1 separable map iff jointly measurable."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.jointlyMeasurable_implies_bellLocal",
+          "note": "Joint measurability implies k-partite Bell locality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB1_positive_not_cp",
+          "note": "Lemma B.1: separability witness induces positive non-CP map."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB2_locally_entanglement_annihilating",
+          "note": "Lemma B.2: multiparticle Bell locality implies local entanglement annihilation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp_and_eb_unconditional",
+          "note": "Unconditional Lemma B.4: positive LEA qubit maps are CP and EB."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.pauli_chsh_threshold_appF",
+          "note": "Appendix F Tsirelson bound 2 sqrt(2), optimal state, and threshold eta > 2^{-1/4}."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.peres_horodecki_two_qubit_ppt_iff_separable",
+          "note": "First-principles 2x2 Peres-Horodecki PPT iff Separable."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.propositionB3_qubit_all_local_implies_separable_unconditional",
+          "note": "Unconditional Prop. B.3: all-N Bell locality implies separable map on qubits."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.stormer_woronowicz_qubit_positive_map_decomposable",
+          "note": "First-principles Stormer-Woronowicz qubit positive-map decomposability."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality_unconditional",
+          "note": "Unconditional Theorem 3: every incompatible qubit POVM collection leads to multiparticle Bell nonlocality."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent_unconditional",
+          "note": "Unconditional Theorem 4: incompatible all-N Bell-local qudit POVMs yield explicit NPT undistillable Werner states."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
+          "note": "Corollary 6 monotonicity eta_{k+1}^Bell <= eta_k^Bell."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηJM_le_ηBell",
+          "note": "Def. 5 lower bound eta_JM <= eta_k^Bell."
+        }
+      ],
+      "rank": "A",
+      "target": "Unconditional Prop. C.1, Hahn-Banach separability witness, Lemmas B.1-B.2, 2x2 Peres-Horodecki, Stormer-Woronowicz, Lemma B.4, Prop. B.3, Theorems 3-4, Corollary 6, and Appendix F CHSH threshold."
     },
     "resource": {
       "rank": "not_applicable",
@@ -348,7 +156,332 @@
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
-  }
+    "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/physrevlett.134.200201",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_depol_and_maxent_norm_typos showing both printed formulas violate normalization/trace preservation for all d >= 2.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/QubitIncompNL25/StormerWoronowiczAndHahnBanach.lean",
+          "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.erratum_depol_and_maxent_norm_typos"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2403.10564v4"
+        ],
+        "locator": "p. 4 left col. line 2; p. 7 bottom above Eq. (B11)"
+      },
+      "summary": "Two printed normalization typos in arXiv:2403.10564v4: p. 4 left col. line 2 prints D_eta(rho) := eta rho + (1 - eta) Tr(rho) 1 omitting 1/d (trace becomes eta + (1 - eta)d > 1 for d >= 2, eta < 1), and p. 7 above Eq. (B11) prints |phi^+> = (1/d) sum_i |ii> omitting the square root (squared norm 1/d < 1)."
+    }
+  ],
+  "id": "QubitIncompNL25",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Sec. 1",
+      "note": "Both connect POVM incompatibility / joint measurability to nonclassical correlations.",
+      "target": "JointMeasEUR15"
+    },
+    {
+      "kind": "related",
+      "locator": "Sec. 1, Appendix F",
+      "note": "Both analyze Bell nonlocality, CHSH inequalities, and measurement incompatibility.",
+      "target": "BellUncert24"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1",
+    "url": "https://arxiv.org/abs/2403.10564v4",
+    "version": "v4"
+  },
+  "summary": "Complete unconditional first-principles formalization of Plavala, Guhne, and Quintino, All incompatible measurements on qubits lead to multiparticle Bell nonlocality (Phys. Rev. Lett. 134, 200201 (2025); arXiv:2403.10564v4): Proposition C.1 separable-map / joint-measurability equivalence, finite-dimensional Hahn-Banach separability-witness existence, Lemmas B.1-B.2, full 2x2 Peres-Horodecki PPT <-> Separable theorem, Stormer-Woronowicz decomposability of positive qubit maps, BBPSSW distillation and unconditional Lemma B.4 (qubit LEA maps are CP and EB), Proposition B.3, unconditional Theorem 3 (every incompatible qubit measurement collection yields multiparticle Bell nonlocality), unconditional Theorem 4 (qudit incompatible Bell-local collections yield explicit NPT undistillable Werner states), unconditional Corollary 6 asymptotic limit lim_{k->infty} eta_k^Bell(M) = eta_JM(M), Appendix F CHSH/Tsirelson threshold eta > 2^{-1/4}, and confirmed typo erratum e001 on printed depolarizing normalization and |phi^+> normalization.",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Disjoint witness for confirmed typo erratum e001: p. 4 depolarizing map omits 1/d factor (violating trace preservation for d >= 2, eta < 1) and p. 7 |phi^+> omits sqrt(d) (squared norm 1/d < 1)."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.cp_lea_implies_eb",
+      "note": "ChannelClassificationBridge field (external channel-classification reference [49, 50])."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.eb_implies_cp",
+      "note": "ChannelClassificationBridge field (EB implies CP)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.eb_transpose_rev",
+      "note": "ChannelClassificationBridge field (EB under transpose)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.lea_transpose",
+      "note": "ChannelClassificationBridge field (LEA under transpose)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.W_linear",
+      "note": "SeparabilityWitness linearity field."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.Xh",
+      "note": "SeparabilityWitness Hermiticity field."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.SeparabilityWitness.nonneg_on_sep",
+      "note": "SeparabilityWitness nonnegativity on separable maps field."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.chsh_local_bound_le_two",
+      "note": "Appendix F: classical CHSH local bound |S_CHSH| <= 2."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_limit_eq_ηJM",
+      "note": "Corollary 6 asymptotic convergence: lim_{k -> infty} eta_k^Bell(M) = eta_JM(M)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.depolPOVM_zero_jm",
+      "note": "Depolarized POVM at visibility 0 is jointly measurable."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.isSeparableMap_iff_jointlyMeasurable",
+      "note": "Proposition C.1: separable map iff jointly measurable."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.jointlyMeasurable_implies_bellLocal",
+      "note": "Sec. 1: joint measurability implies k-partite Bell locality."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_herm",
+      "note": "Kronecker-product and PSD matrix helper (kronFamily_herm)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_one",
+      "note": "Kronecker-product and PSD matrix helper (kronFamily_one)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_posSemidef",
+      "note": "Kronecker-product and PSD matrix helper (kronFamily_posSemidef)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_smul",
+      "note": "Kronecker-product and PSD matrix helper (kronFamily_smul)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.kronFamily_sum_all",
+      "note": "Kronecker-product and PSD matrix helper (kronFamily_sum_all)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB1_positive_not_cp",
+      "note": "Lemma B.1: separability witness induces a positive but not completely positive map."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB2_locally_entanglement_annihilating",
+      "note": "Lemma B.2: multiparticle Bell locality implies local entanglement annihilation."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp",
+      "note": "Lemma B.4: qubit positive locally entanglement-annihilating maps are CP (via ChannelClassificationBridge)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.pauli_chsh_threshold_appF",
+      "note": "Appendix F: Tsirelson bound 2*sqrt(2), explicit optimal state, and visibility threshold eta > 2^{-1/4}."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality",
+      "note": "Theorem 3: incompatible qubit measurements lead to multiparticle Bell nonlocality (conditional on ChannelClassificationBridge and witness existence)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent",
+      "note": "Theorem 4: qudit incompatible local collections yield NPT bound entanglement."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.trace_mul_psd_nonneg",
+      "note": "Kronecker-product and PSD matrix helper (trace_mul_psd_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηBell_antitone",
+      "note": "Corollary 6 monotonicity: eta_{k+1}^Bell(M) <= eta_k^Bell(M)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.ηJM_le_ηBell",
+      "note": "Def. 5: eta_JM(M) <= eta_k^Bell(M)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.hahnBanach_separability_witness_exists",
+      "note": "Finite-dimensional Hahn-Banach separation producing an explicit SeparabilityWitness for any incompatible POVM collection."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.witness_bridge_unconditional",
+      "note": "Unconditional Lemmas B.1 + B.2 + Hahn-Banach witness bridge in arbitrary finite dimension d."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.peres_horodecki_two_qubit_ppt_iff_separable",
+      "note": "First-principles 2x2 Peres-Horodecki theorem: PPT iff Separable."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.stormer_woronowicz_blockPositive_decomposable",
+      "note": "Stormer-Woronowicz matrix form: every 4x4 block-positive Hermitian matrix decomposes as P + Q^{T_B}."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.stormer_woronowicz_qubit_positive_map_decomposable",
+      "note": "Stormer-Woronowicz positive-map form: every positive C-linear qubit map decomposes as CP + co-CP."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.lemmaB4_qubit_lea_is_cp_and_eb_unconditional",
+      "note": "Unconditional Lemma B.4: every positive LEA qubit map is CP, EB, and measure-and-prepare."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.propositionB3_qubit_all_local_implies_separable_unconditional",
+      "note": "Unconditional Proposition B.3: all-N Bell locality implies separable map on qubits."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem3_qubit_incompat_implies_multipartite_nonlocality_unconditional",
+      "note": "Unconditional Theorem 3: every incompatible qubit POVM collection exhibits multiparticle Bell nonlocality."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.theorem4_qudit_incompat_local_implies_npt_bound_ent_unconditional",
+      "note": "Unconditional Theorem 4: any incompatible all-N Bell-local qudit POVM collection yields an explicit NPT undistillable Werner state."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.corollary6_qubit_limit_eq_ηJM_unconditional",
+      "note": "Unconditional Corollary 6: lim_{k->infty} eta_k^Bell(M) = eta_JM(M) for every qubit POVM collection, discharging both hNonlocAbove and hMonotoneNoise."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.QubitIncompNL25.erratum_depol_and_maxent_norm_typos",
+      "note": "Disjoint witness for confirmed normalization typos in D_eta (p. 4) and |phi^+> (p. 7) (erratum e001).",
+      "supplemental": "s001"
+    }
+  ],
+  "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
+  "venue": "Physical Review Letters 134, 200201 (2025); arXiv:2403.10564v4",
+  "year": "2025"
 }

@@ -1,0 +1,192 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles using the exact Eq. (12) formula with (L - 1)^{a/alpha}, closing Appendix A's discrete-multiplicity gap and documenting p. 4 prose typo e001.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb": {
+              "coverage": "full",
+              "note": "Boundary distribution P_x^L probability validity (Eq. 9)."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL": {
+              "coverage": "full",
+              "note": "Coincidence index I_a(P_x^L) formula (Eq. 9)."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL": {
+              "coverage": "full",
+              "note": "Renyi entropy of P_x^L."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL": {
+              "coverage": "full",
+              "note": "Lower bound Eq. (B4)."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le": {
+              "coverage": "full",
+              "note": "Log-ratio inequality Eq. (B5)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DesignEUR23.QalphaOfIC_convexOn_and_antitoneOn": {
+              "coverage": "full",
+              "note": "Unconditional Appendix B (B1)-(B3) convexity and antitonicity of Q_alpha."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.Qalpha_le_renyiEntropy_PxL": {
+              "coverage": "full",
+              "note": "Exact Eqs. (B4)-(B5) for paper Eq. (12) Q_alpha."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.theorem2_avg_renyi_ge_Qalpha": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 2 (Eq. 13) average Renyi entropy lower bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DesignEUR23.design_eur_state_and_indep": {
+              "coverage": "full",
+              "note": "Unconditional state-dependent and state-independent quantum t-design EURs."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.dsm_avg_ic_eq_and_le": {
+              "coverage": "full",
+              "note": "Eq. (7) quantum t-design coincidence-index average and upper bound."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.extremeLowerBound_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional proof of ExtremeLowerBound."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.higher_order_ic_bound_G1": {
+              "coverage": "full",
+              "note": "Appendix G Eq. (G1) higher-order IC bound."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.icosahedron_design_bounds_eq17_18": {
+              "coverage": "full",
+              "note": "Eqs. (17)-(18) icosahedron 5-design bounds and piecewise maximum."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.isotropic_state_entangled_by_theorems3_4": {
+              "coverage": "full",
+              "note": "Explicit two-qubit isotropic state rho_x (x > 1/3) entanglement witness via Theorems 3-4."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.octahedron_is_three_design": {
+              "coverage": "full",
+              "note": "Explicit verified 6-state octahedron 3-design in C^2."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.qKet_le_qRas": {
+              "coverage": "full",
+              "note": "Appendix C: q_Ras >= q_Ket."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.qRas_le_Qalpha": {
+              "coverage": "full",
+              "note": "Appendix C: Q_alpha >= q_Ras."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.snubCube_state_indep_eur": {
+              "coverage": "full",
+              "note": "Eq. (16) snub-cube 7-design state-independent EURs."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_renyi_bounds": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 1 (Eq. 11) for all a >= 2, alpha > 0 (alpha != 1)."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_shannon_bounds": {
+              "coverage": "full",
+              "note": "Shannon entropy (alpha = 1) limit of Theorem 1."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.theorem3_separable_bound": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 3 (Eq. 19) multipartite separable bound."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.theorem4_separable_bound": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 4 (Eq. 20) multipartite separable bound."
+            },
+            "QatlibQuantumInformation.Papers.DesignEUR23.unbiasednessMeasure_bounds": {
+              "coverage": "full",
+              "note": "Appendix F Eq. (F1) unbiasedness measure bounds."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete quantum t-design coincidence-index theory, unconditional Theorem 1 (Eq. 11) and Appendix B (B1)-(B5) convexity, unconditional Theorem 2 (Eq. 13) with exact Eq. (12) Q_alpha, Appendix C comparisons, snub-cube & icosahedron state-independent bounds (Eqs. 16-18), and multipartite entanglement criteria Theorems 3-4 (Eqs. 19-22)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II Eq. (9) asserts coincidence-index I_a(P), boundary distribution P_x^L, and Renyi entropy identities."
+      },
+      "c002": {
+        "math": "Appendix B Eqs. (B4)-(B5) assert the log-ratio monotonicity inequality and lower bound H_alpha(P_x^L) >= Q_alpha(L, c_a)."
+      },
+      "c003": {
+        "math": "Theorem 2 Eqs. (12)-(13) assert that the average Renyi alpha-entropy over Theta length-L distributions is at least Q_alpha(L, c_bar_a)."
+      },
+      "c004": {
+        "math": "Sec. II Eq. (7), Theorem 1 (Eq. 11), Eqs. (16)-(18), Appendix C, and Sec. IV Theorems 3-4 assert quantum t-design IC bounds, unconditional Theorem 1 & convexity (B3), state-independent bounds, hierarchy Q_alpha >= q_Ras >= q_Ket, and multipartite entanglement criteria."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eq. (9) boundary distribution P_x^L, coincidence index, and Renyi entropy formulas."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Appendix B Eqs. (B4)-(B5) for both CoincidenceEUR.Qbound and exact paper Eq. (12) Q_alpha with (L-1)^{a/alpha}."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Proved unconditional Appendix B (B1)-(B3) convexity/antitonicity and unconditional Theorem 2 (Eq. 13) for exact paper Eq. (12) Q_alpha with zero external hypotheses."
+      },
+      "c004": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Proved Eq. (7) & Eq. (G1) quantum t-design IC bounds, unconditional Theorem 1 (Eq. 11, closing App. A continuous-multiplicity gap), Appendix C hierarchy Q_alpha >= q_Ras >= q_Ket, snub-cube Eq. (16) & icosahedron Eqs. (17)-(18), and multipartite entanglement Theorems 3-4 with isotropic-state violation witness; confirmed p. 4 prose typo above Eq. (18) (e001)."
+      }
+    },
+    "contributions": {
+      "Appendix B, Eqs. (B4)-(B5)": [
+        "c002"
+      ],
+      "Eq. (7), Theorem 1 (Eq. 11), Eqs. (16)-(18), Appendix C, Theorems 3-4": [
+        "c004"
+      ],
+      "Eq. (9), Sec. II": [
+        "c001"
+      ],
+      "Theorem 2, Eqs. (12)-(13)": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "paper_id": "DesignEUR23",
+  "source_sha256": "48d1160126d85f28f53fd5ae5578a45d2e12a3d39c3058d730c77880df0a662e"
+}

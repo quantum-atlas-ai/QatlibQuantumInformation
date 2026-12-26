@@ -1,0 +1,241 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles on finite-dimensional sub-normalized states with zero SmoothEntropyFramework axioms; three sharp boundary errata (e001: eps < sqrt(Tr rho), e002: p. 3 purification rank obstruction, e003: Eq. 13 delta <= 1/2) are documented via strictly disjoint witnesses and repaired in Lean.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V": {
+              "coverage": "full",
+              "note": "Partial isometry W = U V^dagger satisfies W V = U."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry": {
+              "coverage": "full",
+              "note": "POVM Stinespring isometry U."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry": {
+              "coverage": "full",
+              "note": "POVM Stinespring isometry V."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ": {
+              "coverage": "full",
+              "note": "Partial-trace recovery of post-measurement CQ state."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma": {
+              "coverage": "full",
+              "note": "Exact partial trace identity Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound": {
+              "coverage": "full",
+              "note": "Core operator inequality Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication": {
+              "coverage": "full",
+              "note": "Min-entropy operator implication Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7": {
+              "coverage": "full",
+              "note": "Exact pure-state Theorem 1 (Eqs. 6-7)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2": {
+              "coverage": "full",
+              "note": "Memoryless POVM Renyi (infinity, 1/2) uncertainty relation."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob": {
+              "coverage": "full",
+              "note": "Memoryless POVM probability bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_overlapBound": {
+              "coverage": "full",
+              "note": "Concrete BB84 Pauli X/Z overlap c = 1/2 (q = 1)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_positive_key_rate_at_11pct": {
+              "coverage": "full",
+              "note": "Positive BB84 secret key rate certified at QBER delta = 11%."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional BB84 finite-key length bound l >= n(1 - 2 h(delta))."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.overlapBound_piTensorPOVM_const": {
+              "coverage": "full",
+              "note": "n-round tensor-product POVM overlap bound c^n."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_nround_smooth_eur_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional n-round smooth entropic uncertainty relation for QKD."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_secret_key_length_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional general QKD finite-key length bound Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_le_binaryEntropy": {
+              "coverage": "full",
+              "note": "First-principles Eq. (13) Hamming-ball bound H_max^eps(X|X') <= n h(delta) for 0 <= delta <= 1/2."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_tail_le_binaryEntropy": {
+              "coverage": "full",
+              "note": "Eq. (13) smooth Hamming-ball bound with tail weight eta (sqrt(2 eta) <= eps)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_mstate": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 1 (Eq. 4) on normalized tripartite MState for 0 <= eps < 1."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional general mixed-state epsilon-smooth Theorem 1 (Eq. 4) on SubState under sharp 0 <= eps < sqrt(Tr rho_ABC)."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_eq_one_iff": {
+              "coverage": "full",
+              "note": "Generalized fidelity equals 1 iff rho = tau on SubState."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_eq_sInf_traceDist": {
+              "coverage": "full",
+              "note": "Uhlmann's theorem: purifiedDist equals minimum trace distance between purifications."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_krausMap_le": {
+              "coverage": "full",
+              "note": "Property (i): contraction of purified distance under arbitrary trace-non-increasing Kraus maps."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_triangle": {
+              "coverage": "full",
+              "note": "Triangle inequality for purified distance on SubState."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_cptp": {
+              "coverage": "full",
+              "note": "Data processing of concrete smooth max-entropy under CPTP maps."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_traceThird": {
+              "coverage": "full",
+              "note": "Partial-trace DPI H_max^eps(Z|CD) <= H_max^eps(Z|C) (p. 3)."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_eq_neg_smoothHmin_of_purification": {
+              "coverage": "full",
+              "note": "Eq. (5) purification independence of concrete smooth max-entropy."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_data_processing_cptp": {
+              "coverage": "full",
+              "note": "Data processing of concrete smooth min-entropy under CPTP maps."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_mixed_extension": {
+              "coverage": "full",
+              "note": "Property (ii): Uhlmann mixed extension preserving purified-distance closeness."
+            },
+            "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_pure_extension": {
+              "coverage": "full",
+              "note": "Property (ii): Uhlmann pure extension preserving purified-distance closeness."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional finite-dimensional POVM Stinespring dilations, core operator inequality Eqs. (8)-(11), memoryless Renyi (infinity, 1/2) bound, complete purified-distance smooth entropy framework (Uhlmann, triangle inequality, Kraus DPI, Uhlmann extensions, Eq. 5 purification independence, smooth DPI), unconditional general mixed-state epsilon-smooth Theorem 1 (Eq. 4), and unconditional n-round QKD / BB84 finite-key security bound (Eqs. 12-14)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "p. 2 asserts POVM Stinespring isometries U, V, partial isometry W = U V^dagger, and post-measurement partial-trace recovery."
+      },
+      "c002": {
+        "math": "Theorem 1 pure epsilon = 0 case Eqs. (6)-(11) assert the core operator inequality and exact pure-state min-entropy uncertainty relation."
+      },
+      "c003": {
+        "math": "p. 2 asserts the memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation H_infty(X) + H_{1/2}(Z) >= log_2(1/c)."
+      },
+      "c004": {
+        "math": "Theorem 1 (Eq. 4) and Sec. 'Application to Quantum Key Distribution' (Eqs. 12-14) assert the general mixed-state epsilon-smooth entropic uncertainty relation and BB84 finite-key length lower bound."
+      },
+      "c005": {
+        "math": "pp. 2-3 assert the purified-distance smooth entropy framework (Uhlmann's theorem, Kraus contraction, Uhlmann extensions, Eq. 5 duality independence, and data-processing inequalities) on finite-dimensional sub-normalized states."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Stinespring dilations U, V, W = U V^dagger, and partial-trace recovery."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified core operator inequality Eqs. (8)-(11) and pure exact Theorem 1 Eqs. (6)-(7)."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified memoryless POVM Renyi (infinity, 1/2) bound on p. 2."
+      },
+      "c004": {
+        "errata": [
+          "e001",
+          "e002",
+          "e003"
+        ],
+        "test": "Proved general mixed-state epsilon-smooth Theorem 1 (Eq. 4) and n-round QKD / BB84 finite-key length bound (Eqs. 12-14, positive key rate at 11%) unconditionally without SmoothEntropyFramework; confirmed missing eps < sqrt(Tr rho) boundary e001, p. 3 purification rank obstruction e002, and Eq. (13) delta <= 1/2 boundary e003."
+      },
+      "c005": {
+        "errata": [
+          "e001",
+          "e002"
+        ],
+        "test": "Constructed purified distance on SubState unconditionally from first principles (Uhlmann's theorem, triangle inequality, Kraus monotonicity, Uhlmann pure/mixed extensions, concrete smoothHmin/smoothHmax, Eq. 5 purification independence, and DPI); confirmed boundaries e001 and e002."
+      }
+    },
+    "contributions": {
+      "Theorem 1 (Eq. 4) and QKD corollary (Eqs. 12-14)": [
+        "c004"
+      ],
+      "Theorem 1 (pure epsilon = 0 case), Eqs. (6)-(11)": [
+        "c002"
+      ],
+      "Unconditional purified-distance smoothing construction and general QKD noise discussion": [
+        "c005"
+      ],
+      "p. 2, Stinespring dilations and partial trace": [
+        "c001"
+      ],
+      "p. 2, memoryless Renyi (infinity, 1/2) bound": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "paper_id": "SmoothEUR11",
+  "source_sha256": "bdca1006c2f7f684133b531f8201985d74f87954358dbcc3f245e1a2b694783c"
+}

@@ -1,268 +1,46 @@
 {
-  "id": "DesignEUR23",
-  "cite_key": "DesignEUR23",
-  "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
+  "arxiv_id": "2312.09765",
   "authors": [
     "Yundu Zhao",
     "Shan Huang",
     "Shengjun Wu"
   ],
-  "year": "2023",
-  "arxiv_id": "2312.09765",
-  "venue": "arXiv:2312.09765v1",
-  "summary": "Formalizes the coincidence-index Renyi entropy lower bound Q_alpha(L, c_a) (Eq. 12), the complete analytic proof of Appendix B Eqs. (B4)-(B5), and Theorem 2 (Eq. 13) via Jensen's inequality from Theorem 1 and convexity (B3) taken as explicit hypotheses; quantum-design IC bounds (Eq. 7) and entanglement criteria (Theorems 3-4) remain open.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2312.09765v1",
-    "version": "v1",
-    "sha256": "48d1160126d85f28f53fd5ae5578a45d2e12a3d39c3058d730c77880df0a662e"
-  },
+  "cite_key": "DesignEUR23",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Eq. (9), Sec. II",
-      "statement": "The a-th order coincidence index I_a(P) = sum_i p_i^a and boundary distribution P_x^L of length L = n + 1 satisfy P_x^L >= 0, sum P_x^L = 1, I_a(P_x^L) = p^a + n((1-p)/n)^a, and H_alpha(P) = log(I_alpha(P)) / (1 - alpha).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "The a-th order coincidence index I_a(P) = sum_i p_i^a and boundary distribution P_x^L of length L = n + 1 satisfy P_x^L >= 0, sum P_x^L = 1, I_a(P_x^L) = p^a + n((1-p)/n)^a, and H_alpha(P) = log(I_alpha(P)) / (1 - alpha)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Appendix B, Eqs. (B4)-(B5)",
-      "statement": "For M >= 1, x in [0, 1] and alpha >= a >= 1, the ratio log(1 + M x^alpha) / log(1 + M^a x^a) is nondecreasing on (0, 1], giving log(1 + M x^alpha) log(1 + M^a) <= log(1 + M^a x^a) log(1 + M) (B5) and consequently H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (B4) for p in [1/L, 1] and alpha >= a > 1.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For M >= 1, x in [0, 1] and alpha >= a >= 1, the ratio log(1 + M x^alpha) / log(1 + M^a x^a) is nondecreasing on (0, 1], giving log(1 + M x^alpha) log(1 + M^a) <= log(1 + M^a x^a) log(1 + M) (B5) and consequently H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (B4) for p in [1/L, 1] and alpha >= a > 1."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Theorem 2, Eqs. (12)-(13)",
-      "statement": "Assuming the extremal lower bound Theorem 1 (Eq. 11) and convexity of Q_alpha in c_a (Eq. B3), the average Renyi alpha-entropy over any Theta length-L probability distributions is at least Q_alpha(L, c_bar_a) with c_bar_a the average a-th order coincidence index.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Assuming the extremal lower bound Theorem 1 (Eq. 11) and convexity of Q_alpha in c_a (Eq. B3), the average Renyi alpha-entropy over any Theta length-L probability distributions is at least Q_alpha(L, c_bar_a) with c_bar_a the average a-th order coincidence index."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
       "locator": "Eq. (7), Theorem 1 (Eq. 11), Eqs. (16)-(18), Appendix C, Theorems 3-4",
-      "statement": "Quantum t-design coincidence-index upper bounds (Eq. 7), unconditional proof of Theorem 1 (Eq. 11) and convexity (B3), state-independent bounds (Eqs. 16-18), comparison q_2 >= q_Ras >= q_Ket (Appendix C), and bipartite/multipartite entanglement detection criteria (Theorems 3-4).",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_sum",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_sum)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_isProb)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (ic_PxL)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_eq_ic",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_eq_ic)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
-      "claims": [
-        "c001"
-      ],
-      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_PxL)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_hasDerivAt",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_hasDerivAt)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_mono",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_mono)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_continuousAt",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_continuousAt)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_hasDerivAt",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_hasDerivAt)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_deriv_nonneg",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_deriv_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_mono",
-      "claims": [
-        "c002"
-      ],
-      "note": "Monotonicity of x -> log(1 + M x^alpha) / log(1 + M^a x^a) on (0, 1] (Appendix B)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
-      "claims": [
-        "c002"
-      ],
-      "note": "Log-ratio inequality Eq. (B5)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
-      "claims": [
-        "c002"
-      ],
-      "note": "Lower bound H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (Eq. B4)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_jensen",
-      "claims": [
-        "c003"
-      ],
-      "note": "Multi-point Jensen inequality for Q_alpha in c_a from two-point convexity (Eq. B3)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.avg_renyi_ge_Qbound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a)."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "RenyiEUR06",
-      "kind": "related",
-      "locator": "Sec. II",
-      "note": "Reuses renyiEntropy from QatlibQuantumInformation.Papers.RenyiEUR06."
+      "statement": "Quantum t-design coincidence-index upper bounds (Eq. 7), unconditional proof of Theorem 1 (Eq. 11) and convexity (B3), state-independent bounds (Eqs. 16-18), comparison q_2 >= q_Ras >= q_Ket (Appendix C), and bipartite/multipartite entanglement detection criteria (Theorems 3-4)."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "Finite-dimensional a-th order information completeness (coincidence index) I_a(P), the boundary distribution P_x^L (Eq. 9) and lower-bound function Q_alpha(L, c_a) (Eq. 12); complete proof of the monotonicity inequality (B5) and H_alpha(P_x^L) >= Q_alpha(L, c_a) (B4) for alpha >= a > 1; and derivation of the multi-measurement average Renyi entropy uncertainty relation Theorem 2 (Eq. 13) via Jensen's inequality from Theorem 1 and convexity (B3) taken as explicit hypotheses.",
-      "boundary": "Eqs. (B4)-(B5) and the Jensen reduction to Theorem 2 (Eq. 13) are proved in full; Theorem 1 (Eq. 11) and convexity of Q_alpha in c_a (Eq. B3) are explicit hypotheses (the paper treats discrete integer counts N, N_t as continuous in Lagrange multipliers); quantum t-design IC bounds (Eq. 7), Appendix C, and entanglement detection Theorems 3-4 are open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_isProb)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_nonneg",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_sum",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_sum)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_jensen",
-          "coverage": "restricted",
-          "note": "Multi-point Jensen inequality for Q_alpha in c_a from two-point convexity (Eq. B3)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
-          "coverage": "full",
-          "note": "Lower bound H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (Eq. B4)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.avg_renyi_ge_Qbound",
-          "coverage": "restricted",
-          "note": "Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (ic_PxL)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_continuousAt",
-          "coverage": "full",
-          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_continuousAt)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_deriv_nonneg",
-          "coverage": "full",
-          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_deriv_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_hasDerivAt",
-          "coverage": "full",
-          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_hasDerivAt)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_mono",
-          "coverage": "full",
-          "note": "Monotonicity of x -> log(1 + M x^alpha) / log(1 + M^a x^a) on (0, 1] (Appendix B)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
-          "coverage": "full",
-          "note": "Log-ratio inequality Eq. (B5)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_PxL)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_eq_ic",
-          "coverage": "full",
-          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_eq_ic)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_hasDerivAt",
-          "coverage": "full",
-          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_hasDerivAt)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_mono",
-          "coverage": "full",
-          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_mono)."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "No asymptotic scaling claims appear in the paper."
@@ -271,13 +49,548 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles using the exact Eq. (12) formula with (L - 1)^{a/alpha}, closing Appendix A's discrete-multiplicity gap and documenting p. 4 prose typo e001.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
+          "note": "Boundary distribution P_x^L probability validity (Eq. 9)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.QalphaOfIC_convexOn_and_antitoneOn",
+          "note": "Unconditional Appendix B (B1)-(B3) convexity and antitonicity of Q_alpha."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qalpha_le_renyiEntropy_PxL",
+          "note": "Exact Eqs. (B4)-(B5) for paper Eq. (12) Q_alpha."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
+          "note": "Lower bound Eq. (B4)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.design_eur_state_and_indep",
+          "note": "Unconditional state-dependent and state-independent quantum t-design EURs."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.dsm_avg_ic_eq_and_le",
+          "note": "Eq. (7) quantum t-design coincidence-index average and upper bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.extremeLowerBound_unconditional",
+          "note": "Unconditional proof of ExtremeLowerBound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.higher_order_ic_bound_G1",
+          "note": "Appendix G Eq. (G1) higher-order IC bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
+          "note": "Coincidence index I_a(P_x^L) formula (Eq. 9)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.icosahedron_design_bounds_eq17_18",
+          "note": "Eqs. (17)-(18) icosahedron 5-design bounds and piecewise maximum."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.isotropic_state_entangled_by_theorems3_4",
+          "note": "Explicit two-qubit isotropic state rho_x (x > 1/3) entanglement witness via Theorems 3-4."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
+          "note": "Log-ratio inequality Eq. (B5)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.octahedron_is_three_design",
+          "note": "Explicit verified 6-state octahedron 3-design in C^2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.qKet_le_qRas",
+          "note": "Appendix C: q_Ras >= q_Ket."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.qRas_le_Qalpha",
+          "note": "Appendix C: Q_alpha >= q_Ras."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
+          "note": "Renyi entropy of P_x^L."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.snubCube_state_indep_eur",
+          "note": "Eq. (16) snub-cube 7-design state-independent EURs."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_renyi_bounds",
+          "note": "Unconditional Theorem 1 (Eq. 11) for all a >= 2, alpha > 0 (alpha != 1)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_shannon_bounds",
+          "note": "Shannon entropy (alpha = 1) limit of Theorem 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem2_avg_renyi_ge_Qalpha",
+          "note": "Unconditional Theorem 2 (Eq. 13) average Renyi entropy lower bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem3_separable_bound",
+          "note": "Unconditional Theorem 3 (Eq. 19) multipartite separable bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem4_separable_bound",
+          "note": "Unconditional Theorem 4 (Eq. 20) multipartite separable bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.unbiasednessMeasure_bounds",
+          "note": "Appendix F Eq. (F1) unbiasedness measure bounds."
+        }
+      ],
+      "rank": "A",
+      "target": "Complete quantum t-design coincidence-index theory, unconditional Theorem 1 (Eq. 11) and Appendix B (B1)-(B5) convexity, unconditional Theorem 2 (Eq. 13) with exact Eq. (12) Q_alpha, Appendix C comparisons, snub-cube & icosahedron state-independent bounds (Eqs. 16-18), and multipartite entanglement criteria Theorems 3-4 (Eqs. 19-22)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
-  }
+    "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+    "status": "reviewed"
+  },
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Exact evaluation in icosahedron_design_bounds_eq17_18 confirms Eq. (18)'s boundary (2 <= alpha < 3 vs alpha >= 3) is right and the preceding prose swaps the endpoint alpha = 3. Minor additional typos in PDF: p. 2 Eq. (3) integrand P_t(|psi_k>) for P_t(|psi>) and 'Harr measure', p. 7 after Eq. (A2) '-lambda_0 - lambda t x_i' for a.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2312.09765v1"
+        ],
+        "locator": "Section III, p. 4 prose immediately above Eq. (18)"
+      },
+      "summary": "Page 4 prose above Eq. (18) writes 'attained at a = 2 for 2 <= alpha <= 3 and at a = 3 for alpha > 3', contradicting Eq. (18)'s own 2 <= alpha < 3 and alpha >= 3; at alpha = 3, Q_3(a=3) = (1/2) ln 2 strictly exceeds Q_3(a=2)."
+    }
+  ],
+  "id": "DesignEUR23",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Reuses renyiEntropy from QatlibQuantumInformation.Papers.RenyiEUR06.",
+      "target": "RenyiEUR06"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "48d1160126d85f28f53fd5ae5578a45d2e12a3d39c3058d730c77880df0a662e",
+    "url": "https://arxiv.org/abs/2312.09765v1",
+    "version": "v1"
+  },
+  "summary": "Complete unconditional first-principles formalization of Zhao, Huang, and Wu, Entropic uncertainty relations and entanglement detection from quantum designs (arXiv:2312.09765v1): quantum t-design symmetric-projector moment identities and Eq. (7) / Appendix G Eq. (G1) coincidence-index bounds (including verified 6-state octahedron 3-design and MUB 2-design), unconditional Theorem 1 (Eq. 11) for all a >= 2 and alpha > 0 (including Shannon alpha = 1) closing Appendix A's discrete-multiplicity gap, exact Eq. (12) Q_alpha with (L - 1)^{a/alpha}, unconditional Appendix B (B1)-(B5) convexity and antitone monotonicity, unconditional Theorem 2 (Eq. 13) and state-dependent / state-independent quantum t-design EURs, Appendix C hierarchy Q_alpha >= q_Ras >= q_Ket with equalities and alpha -> infty limits, Appendix D snub-cube 7-design (Eq. 16) and icosahedron 5-design (Eqs. 17-18) bounds, and unconditional multipartite entanglement criteria Theorems 3-4 (Eqs. 19-22) with explicit two-qubit isotropic-state violation witness (x > 1/3) and Appendix F unbiasedness measure bounds.",
+  "supplemental_results": [],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_nonneg",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_sum",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_sum)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_isProb)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (ic_PxL)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_eq_ic",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_eq_ic)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_PxL)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_hasDerivAt",
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_hasDerivAt)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_mono",
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_mono)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_continuousAt",
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_continuousAt)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_hasDerivAt",
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_hasDerivAt)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_deriv_nonneg",
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_deriv_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_mono",
+      "note": "Monotonicity of x -> log(1 + M x^alpha) / log(1 + M^a x^a) on (0, 1] (Appendix B)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
+      "note": "Log-ratio inequality Eq. (B5)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
+      "note": "Lower bound H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (Eq. B4)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_jensen",
+      "note": "Multi-point Jensen inequality for Q_alpha in c_a from two-point convexity (Eq. B3)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.avg_renyi_ge_Qbound",
+      "note": "Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qalpha_le_renyiEntropy_PxL",
+      "note": "Exact Eqs. (B4)-(B5) lower bound H_alpha(P_x^L) >= Q_alpha(L, c_a) using exact Eq. (12) (L-1)^{a/alpha}."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.QalphaOfIC_convexOn_and_antitoneOn",
+      "note": "Unconditional Appendix B (B1)-(B3) convexity and antitone monotonicity of c_a -> Q_alpha(L, c_a) on [L^{1-a}, 1]."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem2_avg_renyi_ge_Qalpha",
+      "note": "Unconditional Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a) with zero external hypotheses."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.extremeLowerBound_unconditional",
+      "note": "Direct unconditional proof discharging CoincidenceEUR.ExtremeLowerBound."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.symProjector_trace",
+      "note": "Symmetric subspace projector trace Tr(Pi_sym^{(t)}) = C(d+t-1, t)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.isQuantumTDesign_le",
+      "note": "Downward closure of quantum t-designs to all orders a <= t."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.symTraceMoment_bounds",
+      "note": "Spectral/PSD bounds 0 <= F_t(rho) <= 1 for symmetric trace moments."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.symTraceMoment_pure",
+      "note": "Pure-state tightness F_t(|phi><phi|) = 1."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.symTraceMoment_two",
+      "note": "Exact order-2 symmetric trace moment F_2(rho) = (1 + Tr(rho^2))/2."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.symTraceMoment_three",
+      "note": "Exact order-3 symmetric trace moment F_3(rho) = (1 + 3 Tr(rho^2) + 2 Tr(rho^3))/6."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.quantumTDesign_moment_eq",
+      "note": "Eq. (6) quantum t-design moment identity."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.dsm_avg_ic_eq_and_le",
+      "note": "Eq. (7) design-structured measurement exact average coincidence index B_a(rho) and state-independent upper bound B_a."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.designICStateBound_pure",
+      "note": "Pure-state tightness B_a(|phi><phi|) = B_a."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.mub_two_design_total_ic",
+      "note": "(d+1) MUB 2-design total coincidence index = 1 + Tr(rho^2)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.octahedron_is_three_design",
+      "note": "Explicit verified 6-state octahedron 3-design in C^2."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.higher_order_ic_bound_G1",
+      "note": "Appendix G Eq. (G1) higher-order (a > t) coincidence-index upper bound."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Py_isProb_and_ic",
+      "note": "Eq. (10): normalization and coincidence-index formula for boundary distribution P_y."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.exists_unique_PxL_of_ic",
+      "note": "Eq. (9): unique existence of P_x^L matching any admissible coincidence index c_a."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.exists_Py_of_ic",
+      "note": "Eq. (10): existence of P_y matching any admissible coincidence index c_a."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_renyi_bounds",
+      "note": "Unconditional Theorem 1 (Eq. 11) for all a >= 2, alpha > 0 (alpha != 1), both alpha <= a and a <= alpha."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem1_shannon_bounds",
+      "note": "Shannon entropy (alpha = 1) limit of unconditional Theorem 1."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.design_eur_state_and_indep",
+      "note": "Unconditional state-dependent and state-independent quantum t-design EURs combining Eq. (7) + Eq. (13)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.qKet_le_qRas",
+      "note": "Eqs. (14)-(15) / Appendix C: q_Ras >= q_Ket."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.qRas_le_Qalpha",
+      "note": "Appendix C: q_2 = Q_alpha >= q_Ras."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.appendixC_equalities",
+      "note": "Appendix C equalities at alpha = a and L = 2."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.appendixC_limits_atTop",
+      "note": "Appendix C alpha -> infty limits for q_Ket, q_Ras, Q_alpha."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.designICBound_snubCube",
+      "note": "Snub-cube 7-design coincidence-index bound B_a^{cube} = 24 / ((a+1) 12^a)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.snubCube_appendixD_calculations",
+      "note": "Appendix D Eq. (D1) exact a = 2 (ln 18) and a = 3 evaluations."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.snubCube_state_indep_eur",
+      "note": "Eq. (16) state-independent EURs for 24-outcome qubit 7-design."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.icosahedron_design_bounds_eq17_18",
+      "note": "Eqs. (17)-(18) icosahedron 5-design bounds and exact piecewise maximum over a in {2,3,4,5}."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.holder_multi_finset",
+      "note": "Appendix E multipartite Holder inequality on finite sets."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem3_separable_bound",
+      "note": "Unconditional Theorem 3 (Eq. 19) multipartite separable bound on J(rho)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.traceless_even_moment_le",
+      "note": "Spectral + Jensen pure-state maximization of sum_i (Tr(M_tilde_i rho))^a <= B_tilde_a for even a <= t."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.theorem4_separable_bound",
+      "note": "Unconditional Theorem 4 (Eq. 20) multipartite separable bound on J_tilde(rho)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.isotropic_state_entangled_by_theorems3_4",
+      "note": "Explicit two-qubit isotropic state rho_x (x > 1/3, Eq. F2) certified entangled via octahedron 3-design and Theorems 3-4."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.unbiasednessMeasure_bounds",
+      "note": "Appendix F Eq. (F1) multi-basis unbiasedness measure bounds 0 <= U <= (Theta - 1)(d - 1) with equality iff pairwise MUB."
+    }
+  ],
+  "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
+  "venue": "arXiv:2312.09765v1",
+  "year": "2023"
 }

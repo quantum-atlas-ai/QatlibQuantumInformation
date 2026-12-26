@@ -1,402 +1,53 @@
 {
-  "doi": "10.1103/physrevlett.106.110506",
-  "id": "SmoothEUR11",
-  "cite_key": "SmoothEUR11",
-  "title": "The Uncertainty Relation for Smooth Entropies",
+  "arxiv_id": "1009.2015",
   "authors": [
     "Marco Tomamichel",
     "Renato Renner"
   ],
-  "year": "2011",
-  "arxiv_id": "1009.2015",
-  "venue": "Phys. Rev. Lett. 106, 110506 (2011)",
-  "summary": "Unconditionally proves the finite-dimensional POVM Stinespring dilation, the core operator inequality Eqs. (8)-(11), exact pure-state Theorem 1 (Eqs. 6-7), and the memoryless POVM Renyi (infinity, 1/2) uncertainty relation; derives general mixed-state epsilon-smooth Theorem 1 (Eq. 4) and the BB84 finite-key bound (Eqs. 12-14) from an explicit SmoothEntropyFramework interface.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/1009.2015v3",
-    "version": "v3",
-    "sha256": "bdca1006c2f7f684133b531f8201985d74f87954358dbcc3f245e1a2b694783c"
-  },
+  "cite_key": "SmoothEUR11",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "p. 2, Stinespring dilations and partial trace",
-      "statement": "Sub-normalized states, partial trace monotonicity and trace preservation, POVM Stinespring isometries U, V (U^dagger U = I = V^dagger V), partial isometry W = U V^dagger satisfying W V = U, and post-measurement recovery Tr_{X'A}(U rho_{AB} U^dagger) = rho_{XB}.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Sub-normalized states, partial trace monotonicity and trace preservation, POVM Stinespring isometries U, V (U^dagger U = I = V^dagger V), partial isometry W = U V^dagger satisfying W V = U, and post-measurement recovery Tr_{X'A}(U rho_{AB} U^dagger) = rho_{XB}."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Theorem 1 (pure epsilon = 0 case), Eqs. (6)-(11)",
-      "statement": "For any two POVMs M, N with overlap c > 0 and any positive semidefinite sigma_{Z'AB}, Tr_{X'A}(W (I_Z otimes sigma_{Z'AB}) W^dagger) <= c (I_X otimes sigma_B) (Eqs. 10-11), implying the min-entropy implication Eq. (8) and H_min(X|B)_rho + (-H_min(Z|Z'AB)_rho) >= q (Eqs. 6-7) unconditionally without extra assumptions.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any two POVMs M, N with overlap c > 0 and any positive semidefinite sigma_{Z'AB}, Tr_{X'A}(W (I_Z otimes sigma_{Z'AB}) W^dagger) <= c (I_X otimes sigma_B) (Eqs. 10-11), implying the min-entropy implication Eq. (8) and H_min(X|B)_rho + (-H_min(Z|Z'AB)_rho) >= q (Eqs. 6-7) unconditionally without extra assumptions."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "p. 2, memoryless Renyi (infinity, 1/2) bound",
-      "statement": "For any density matrix rho and any two POVMs M, N with overlap c > 0, p_x <= c (sum_z sqrt(q_z))^2 and hence H_infinity(X) + H_{1/2}(Z) >= log_2(1/c), generalizing Maassen-Uffink to arbitrary mixed states and POVMs.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any density matrix rho and any two POVMs M, N with overlap c > 0, p_x <= c (sum_z sqrt(q_z))^2 and hence H_infinity(X) + H_{1/2}(Z) >= log_2(1/c), generalizing Maassen-Uffink to arbitrary mixed states and POVMs."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
       "locator": "Theorem 1 (Eq. 4) and QKD corollary (Eqs. 12-14)",
-      "statement": "Under the SmoothEntropyFramework axioms (duality H_max^eps = -H_min^eps, data processing, Uhlmann/purified-distance smoothing contraction), any tripartite state rho_{ABC} satisfies H_min^eps(X|B) + H_max^eps(Z|C) >= q (Eq. 4), and BB84 (c = 1/2, q = 1) yields the finite-key secret length lower bound Eqs. (12)-(14).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Under the SmoothEntropyFramework axioms (duality H_max^eps = -H_min^eps, data processing, Uhlmann/purified-distance smoothing contraction), any tripartite state rho_{ABC} satisfies H_min^eps(X|B) + H_max^eps(Z|C) >= q (Eq. 4), and BB84 (c = 1/2, q = 1) yields the finite-key secret length lower bound Eqs. (12)-(14)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c005",
       "locator": "Unconditional purified-distance smoothing construction and general QKD noise discussion",
-      "statement": "Constructing SmoothEntropyFramework unconditionally from purified distance on general finite-dimensional sub-states and full experimental QKD protocol discussion beyond Eqs. (12)-(14).",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_qBound",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_qBound)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_add_qBound",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_add_qBound)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_isHermitian",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_isHermitian)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_posSemidef",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_posSemidef)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_trace",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_trace)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringU_isometry)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringV_isometry)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_mul_V)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_apply",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_apply)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_isHermitian",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_isHermitian)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_posSemidef",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_posSemidef)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'A_conjU_eq_postMeasCQ)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
-      "claims": [
-        "c002"
-      ],
-      "note": "Exact partial trace identity Eq. (10) for Tr_{X'A}(W (I_Z otimes sigma) W^dagger)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
-      "claims": [
-        "c002"
-      ],
-      "note": "Core operator inequality Eq. (11): c (I_X otimes sigma_B) - Tr_{X'A}(W (I_Z otimes sigma) W^dagger) >= 0."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
-      "claims": [
-        "c002"
-      ],
-      "note": "Min-entropy operator implication Eq. (8)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
-      "claims": [
-        "c002"
-      ],
-      "note": "Theorem 1 exact epsilon = 0 pure-state form (Eqs. 6-7)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
-      "claims": [
-        "c003"
-      ],
-      "note": "Memoryless POVM probability bound p_x <= c (sum_z sqrt(q_z))^2 (p. 2)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
-      "claims": [
-        "c003"
-      ],
-      "note": "Memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation (p. 2)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_eq4",
-      "claims": [
-        "c004"
-      ],
-      "note": "Theorem 1 general mixed-state epsilon-smooth uncertainty relation Eq. (4)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_eq12_14",
-      "claims": [
-        "c004"
-      ],
-      "note": "BB84 secret key length lower bound Eqs. (12)-(14)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_qBound_eq_one",
-      "claims": [
-        "c004"
-      ],
-      "note": "Exact complementarity q = log_2(1/(1/2)) = 1 for BB84."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.exists_smooth_purified_witness",
-      "claims": [
-        "c004"
-      ],
-      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.exists_smooth_purified_witness)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.le_smoothHmin_of_close",
-      "claims": [
-        "c004"
-      ],
-      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.le_smoothHmin_of_close)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.nonneg)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.tr_le_one",
-      "claims": [
-        "c001"
-      ],
-      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.tr_le_one)."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "RenyiEUR06",
-      "kind": "extends",
-      "locator": "p. 2",
-      "note": "Extends Maassen-Uffink / Renyi entropic uncertainty relations to POVMs and quantum side information."
-    },
-    {
-      "target": "UnivMemEUR13",
-      "kind": "related",
-      "locator": "Theorem 1",
-      "note": "Companion smooth/quantum-memory entropic uncertainty framework."
+      "statement": "Constructing SmoothEntropyFramework unconditionally from purified distance on general finite-dimensional sub-states and full experimental QKD protocol discussion beyond Eqs. (12)-(14)."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "Finite-dimensional POVM Stinespring isometries U, V and partial isometry W = U V^dagger recovering post-measurement classical-quantum states; unconditional proofs of the core operator inequality Eqs. (8)-(11) (Tr_{X'A}(W (I_Z otimes sigma) W^dagger) <= c I_X otimes sigma_B), the exact epsilon = 0 pure-state min-entropy uncertainty relation Theorem 1 (Eqs. 6-7), and the memoryless POVM Renyi (infinity, 1/2) bound (p. 2); plus general mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 finite-key length corollary (Eqs. 12-14) over an explicit SmoothEntropyFramework interface.",
-      "boundary": "The core finite-dimensional Stinespring operator inequality Eqs. (8)-(11), exact pure-state Theorem 1 (Eqs. 6-7), and memoryless POVM Renyi (infinity, 1/2) bound are proved unconditionally; general mixed-state epsilon-smoothing (Eq. 4) and BB84 key length (Eqs. 12-14) are proved relative to the explicit SmoothEntropyFramework axioms (purified-distance contraction, Uhlmann extension, smooth min/max duality, and data processing).",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.exists_smooth_purified_witness",
-          "coverage": "restricted",
-          "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.exists_smooth_purified_witness)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.le_smoothHmin_of_close",
-          "coverage": "restricted",
-          "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.le_smoothHmin_of_close)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.nonneg",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.tr_le_one",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.tr_le_one)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_qBound_eq_one",
-          "coverage": "restricted",
-          "note": "Exact complementarity q = log_2(1/(1/2)) = 1 for BB84."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_eq12_14",
-          "coverage": "restricted",
-          "note": "BB84 secret key length lower bound Eqs. (12)-(14)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
-          "coverage": "full",
-          "note": "Exact partial trace identity Eq. (10) for Tr_{X'A}(W (I_Z otimes sigma) W^dagger)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
-          "coverage": "full",
-          "note": "Core operator inequality Eq. (11): c (I_X otimes sigma_B) - Tr_{X'A}(W (I_Z otimes sigma) W^dagger) >= 0."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
-          "coverage": "full",
-          "note": "Min-entropy operator implication Eq. (8)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
-          "coverage": "full",
-          "note": "Memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation (p. 2)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
-          "coverage": "full",
-          "note": "Memoryless POVM probability bound p_x <= c (sum_z sqrt(q_z))^2 (p. 2)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_apply",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_apply)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_mul_V)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_isHermitian",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_isHermitian)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_posSemidef",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_posSemidef)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_nonneg",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_nonneg)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_trace",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_trace)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_add_qBound",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_add_qBound)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_qBound",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_qBound)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringU_isometry)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringV_isometry)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
-          "coverage": "full",
-          "note": "Theorem 1 exact epsilon = 0 pure-state form (Eqs. 6-7)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_eq4",
-          "coverage": "restricted",
-          "note": "Theorem 1 general mixed-state epsilon-smooth uncertainty relation Eq. (4)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_isHermitian",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_isHermitian)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_posSemidef",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_posSemidef)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
-          "coverage": "full",
-          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'A_conjU_eq_postMeasCQ)."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "No asymptotic scaling claims appear in the paper."
@@ -405,13 +56,1198 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles on finite-dimensional sub-normalized states with zero SmoothEntropyFramework axioms; three sharp boundary errata (e001: eps < sqrt(Tr rho), e002: p. 3 purification rank obstruction, e003: Eq. 13 delta <= 1/2) are documented via strictly disjoint witnesses and repaired in Lean.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_overlapBound",
+          "note": "Concrete BB84 Pauli X/Z overlap c = 1/2 (q = 1)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_positive_key_rate_at_11pct",
+          "note": "Positive BB84 secret key rate certified at QBER delta = 11%."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_unconditional",
+          "note": "Unconditional BB84 finite-key length bound l >= n(1 - 2 h(delta))."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
+          "note": "Exact partial trace identity Eq. (10)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
+          "note": "Core operator inequality Eq. (11)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
+          "note": "Min-entropy operator implication Eq. (8)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_eq_one_iff",
+          "note": "Generalized fidelity equals 1 iff rho = tau on SubState."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
+          "note": "Memoryless POVM Renyi (infinity, 1/2) uncertainty relation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
+          "note": "Memoryless POVM probability bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.overlapBound_piTensorPOVM_const",
+          "note": "n-round tensor-product POVM overlap bound c^n."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
+          "note": "Partial isometry W = U V^dagger satisfies W V = U."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_eq_sInf_traceDist",
+          "note": "Uhlmann's theorem: purifiedDist equals minimum trace distance between purifications."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_krausMap_le",
+          "note": "Property (i): contraction of purified distance under arbitrary trace-non-increasing Kraus maps."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_triangle",
+          "note": "Triangle inequality for purified distance on SubState."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_nround_smooth_eur_unconditional",
+          "note": "Unconditional n-round smooth entropic uncertainty relation for QKD."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_secret_key_length_unconditional",
+          "note": "Unconditional general QKD finite-key length bound Eq. (14)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_cptp",
+          "note": "Data processing of concrete smooth max-entropy under CPTP maps."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_traceThird",
+          "note": "Partial-trace DPI H_max^eps(Z|CD) <= H_max^eps(Z|C) (p. 3)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_eq_neg_smoothHmin_of_purification",
+          "note": "Eq. (5) purification independence of concrete smooth max-entropy."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_le_binaryEntropy",
+          "note": "First-principles Eq. (13) Hamming-ball bound H_max^eps(X|X') <= n h(delta) for 0 <= delta <= 1/2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_tail_le_binaryEntropy",
+          "note": "Eq. (13) smooth Hamming-ball bound with tail weight eta (sqrt(2 eta) <= eps)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_data_processing_cptp",
+          "note": "Data processing of concrete smooth min-entropy under CPTP maps."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
+          "note": "POVM Stinespring isometry U."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
+          "note": "POVM Stinespring isometry V."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
+          "note": "Exact pure-state Theorem 1 (Eqs. 6-7)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_mstate",
+          "note": "Unconditional Theorem 1 (Eq. 4) on normalized tripartite MState for 0 <= eps < 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_unconditional",
+          "note": "Unconditional general mixed-state epsilon-smooth Theorem 1 (Eq. 4) on SubState under sharp 0 <= eps < sqrt(Tr rho_ABC)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
+          "note": "Partial-trace recovery of post-measurement CQ state."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_mixed_extension",
+          "note": "Property (ii): Uhlmann mixed extension preserving purified-distance closeness."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_pure_extension",
+          "note": "Property (ii): Uhlmann pure extension preserving purified-distance closeness."
+        }
+      ],
+      "rank": "A",
+      "target": "Unconditional finite-dimensional POVM Stinespring dilations, core operator inequality Eqs. (8)-(11), memoryless Renyi (infinity, 1/2) bound, complete purified-distance smooth entropy framework (Uhlmann, triangle inequality, Kraus DPI, Uhlmann extensions, Eq. 5 purification independence, smooth DPI), unconditional general mixed-state epsilon-smooth Theorem 1 (Eq. 4), and unconditional n-round QKD / BB84 finite-key security bound (Eqs. 12-14)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
-  }
+    "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/physrevlett.106.110506",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_purifiedDist_zero_eq_sqrt_trace, erratum_large_epsilon_contains_zero, and erratum_zero_state_unbounded_achievable; theorem1_smooth_mixed_unconditional proves Theorem 1 under the sharp condition 0 <= eps < sqrt(Tr rho_ABC).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004",
+        "c005"
+      ],
+      "classification": "boundary",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/SmoothEUR11/PurifiedDistanceAndSmoothDuality.lean",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_purifiedDist_zero_eq_sqrt_trace"
+        },
+        {
+          "file": "QatlibQuantumInformation/Papers/SmoothEUR11/PurifiedDistanceAndSmoothDuality.lean",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_large_epsilon_contains_zero"
+        },
+        {
+          "file": "QatlibQuantumInformation/Papers/SmoothEUR11/PurifiedDistanceAndSmoothDuality.lean",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_zero_state_unbounded_achievable"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1009.2015v3"
+        ],
+        "locator": "p. 2, 'Smooth Entropies' & Theorem 1 (Eq. 4)"
+      },
+      "summary": "Theorem 1 (p. 2, Eq. 4) is stated for all eps >= 0 and all sub-normalized states Tr rho <= 1 without requiring eps < sqrt(Tr rho_ABC); whenever sqrt(Tr rho) <= eps (including rho = 0 or normalized states with eps >= 1), 0 lies in B^eps(rho), making H_min^eps = +infty and H_min^eps + H_max^eps indeterminate."
+    },
+    {
+      "assessment": {
+        "basis": "Concrete counterexample with dA = dB = Z = Fin 1, dC = Fin 2, rho_ZC = |0><0| has rank-2 eps-close state admitting no purification in Z'AB (erratum_p3_rank_obstruction_witness). Theorem 1 itself holds unconditionally in all finite dimensions via the dual proof in theorem1_smooth_mixed_unconditional.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004",
+        "c005"
+      ],
+      "classification": "boundary",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/SmoothEUR11/PurifiedDistanceAndSmoothDuality.lean",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_p3_rank_obstruction_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1009.2015v3"
+        ],
+        "locator": "p. 3, col. 1, lines 6-18 (proof of Theorem 1 for eps > 0)"
+      },
+      "summary": "The p. 3 proof of Theorem 1 for eps > 0 invokes pure Uhlmann extension on an optimizer rho_tilde_ZC in B^eps(rho_ZC) to construct a pure rho_tilde_ZZ'ABC without checking the rank requirement |supp(rho_tilde_ZC)| <= dim(Z'AB), which fails whenever dim C > |Z| dim A dim B."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_eq13_fails_above_half; under 0 <= delta <= 1/2, exact bounds are proved in smoothHmax_hammingBall_le_binaryEntropy and smoothHmax_hammingBall_tail_le_binaryEntropy.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/SmoothEUR11/PurifiedDistanceAndSmoothDuality.lean",
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_eq13_fails_above_half"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1009.2015v3"
+        ],
+        "locator": "p. 3, col. 2, Eq. (13)"
+      },
+      "summary": "Eq. (13) on p. 3 states H_max^eps(X|X') <= n h(delta) for n-bit strings disagreeing on at most a fraction delta without stating 0 <= delta <= 1/2; for delta > 1/2 (e.g., n = 1, delta = 1), uniform X with constant X' = 0 has H_max^0(X|X') >= 1 > 0 = n h(1)."
+    }
+  ],
+  "id": "SmoothEUR11",
+  "relations": [
+    {
+      "kind": "extends",
+      "locator": "p. 2",
+      "note": "Extends Maassen-Uffink / Renyi entropic uncertainty relations to POVMs and quantum side information.",
+      "target": "RenyiEUR06"
+    },
+    {
+      "kind": "related",
+      "locator": "Theorem 1",
+      "note": "Companion smooth/quantum-memory entropic uncertainty framework.",
+      "target": "UnivMemEUR13"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "bdca1006c2f7f684133b531f8201985d74f87954358dbcc3f245e1a2b694783c",
+    "url": "https://arxiv.org/abs/1009.2015v3",
+    "version": "v3"
+  },
+  "summary": "Complete unconditional first-principles formalization of Tomamichel and Renner, The Uncertainty Relation for Smooth Entropies (Phys. Rev. Lett. 106, 110506 (2011); arXiv:1009.2015v3): finite-dimensional POVM Stinespring dilations and core operator inequality Eqs. (8)-(11), exact pure-state Theorem 1 (Eqs. 6-7), memoryless POVM Renyi (infinity, 1/2) bound (p. 2), generalized fidelity and purified distance on sub-normalized states, Uhlmann's theorem, triangle inequality, Kraus-map monotonicity (Property i), Uhlmann pure/mixed extensions (Property ii), concrete smooth min/max entropies with Eq. (5) purification independence and data-processing inequalities, unconditional general mixed-state epsilon-smooth Theorem 1 (Eq. 4) with zero SmoothEntropyFramework axioms, n-round tensor-product POVM complementarity, classical Hamming-ball Chernoff bound (Eq. 13), and unconditional QKD / BB84 finite-key length bound (Eqs. 12-14, positive key rate at delta = 11%), together with three machine-checked boundary errata (e001-e003).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Disjoint witnesses for confirmed boundary erratum e001: missing eps < sqrt(Tr rho_ABC) non-degeneracy hypothesis in Theorem 1."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint witness for confirmed boundary erratum e002: unchecked purification rank condition |supp(rho_tilde_ZC)| <= dim(Z'AB) in p. 3 proof of Theorem 1."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Disjoint witness for confirmed boundary erratum e003: missing delta <= 1/2 hypothesis in Eq. (13)."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_qBound",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_qBound)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_add_qBound",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_add_qBound)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_isHermitian",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_isHermitian)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_posSemidef",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_nonneg",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_trace",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_trace)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringU_isometry)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringV_isometry)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_mul_V)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_apply",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_apply)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_isHermitian",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_isHermitian)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_posSemidef",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'A_conjU_eq_postMeasCQ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
+      "note": "Exact partial trace identity Eq. (10) for Tr_{X'A}(W (I_Z otimes sigma) W^dagger)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
+      "note": "Core operator inequality Eq. (11): c (I_X otimes sigma_B) - Tr_{X'A}(W (I_Z otimes sigma) W^dagger) >= 0."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
+      "note": "Min-entropy operator implication Eq. (8)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
+      "note": "Theorem 1 exact epsilon = 0 pure-state form (Eqs. 6-7)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
+      "note": "Memoryless POVM probability bound p_x <= c (sum_z sqrt(q_z))^2 (p. 2)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
+      "note": "Memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation (p. 2)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_eq4",
+      "note": "Theorem 1 general mixed-state epsilon-smooth uncertainty relation Eq. (4)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_eq12_14",
+      "note": "BB84 secret key length lower bound Eqs. (12)-(14)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_qBound_eq_one",
+      "note": "Exact complementarity q = log_2(1/(1/2)) = 1 for BB84."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.exists_smooth_purified_witness",
+      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.exists_smooth_purified_witness)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.le_smoothHmin_of_close",
+      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.le_smoothHmin_of_close)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.nonneg",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.tr_le_one",
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.tr_le_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.KrausMap.apply_trace_of_isTP",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (KrausMap.apply_trace_of_isTP)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.KrausMap.tensorLeftId_isTP",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (KrausMap.tensorLeftId_isTP)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.KrausMap.traceLeft_apply",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (KrausMap.traceLeft_apply)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.KrausMap.trace_noninc",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (KrausMap.trace_noninc)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.ext_M",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (SubState.ext_M)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.pureVec_trace",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (SubState.pureVec_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.trace_nonneg",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (SubState.trace_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_binaryEntropy_11pct_lt_half",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (bb84_binaryEntropy_11pct_lt_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_overlapBound",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (bb84_overlapBound)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_positive_key_rate_at_11pct",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (bb84_positive_key_rate_at_11pct)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_unconditional",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (bb84_secret_key_length_unconditional)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.canonPurif_norm_sq_le_one",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (canonPurif_norm_sq_le_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.card_hammingBall",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (card_hammingBall)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.classicalSubState_trace",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (classicalSubState_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.condMinEntropyAchievable_bddAbove_of_trace_pos",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (condMinEntropyAchievable_bddAbove_of_trace_pos)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.condMinEntropyAchievable_le_of_trace_pos",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (condMinEntropyAchievable_le_of_trace_pos)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.condMinEntropyAchievable_nonempty_of_trace_pos",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (condMinEntropyAchievable_nonempty_of_trace_pos)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.condMinEntropy_le_of_trace_pos",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (condMinEntropy_le_of_trace_pos)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.dilatedZZ'ABSub_M",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (dilatedZZ'ABSub_M)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.dilatedZZ'ABSub_trace",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (dilatedZZ'ABSub_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.dot_ketOfPurifMat",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (dot_ketOfPurifMat)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_eq13_fails_above_half",
+      "note": "Disjoint witness for erratum e003: Eq. (13) fails for delta > 1/2 (n=1, delta=1).",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_large_epsilon_contains_zero",
+      "note": "Disjoint witness for erratum e001: zero operator lies in B^eps(rho) whenever sqrt(Tr rho) <= eps.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_p3_rank_obstruction_witness",
+      "note": "Disjoint witness for erratum e002: p. 3 purification rank obstruction |supp(rho_tilde_ZC)| > dim(Z'AB).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_purifiedDist_zero_eq_sqrt_trace",
+      "note": "Disjoint witness for erratum e001: P(rho, 0) = sqrt(Tr rho).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.erratum_zero_state_unbounded_achievable",
+      "note": "Disjoint witness for erratum e001: H_min(A|B)_0 is unbounded above (+infty).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.exists_partialIsom_between_purifications",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (exists_partialIsom_between_purifications)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_eq_one_iff",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_eq_one_iff)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_eq_pad",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_eq_pad)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_krausMap_ge",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_krausMap_ge)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_le_one",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_le_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_nonneg",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_pureVec",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_pureVec)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_reindex",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_reindex)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_self",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_self)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.genFidelity_symm",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (genFidelity_symm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.le_smoothHmin_of_mem",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (le_smoothHmin_of_mem)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.optBlockMat_posSemidef",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (optBlockMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.overlapBound_piTensorPOVM",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (overlapBound_piTensorPOVM)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.overlapBound_piTensorPOVM_const",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (overlapBound_piTensorPOVM_const)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.padState_injective",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (padState_injective)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorHerm_nonneg",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorHerm_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorHerm_sqrt",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorHerm_sqrt)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_apply",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_apply)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_conjTranspose",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_conjTranspose)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_mul",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_mul)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_one",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_posSemidef",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.piTensorMat_sum",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (piTensorMat_sum)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.postMeasCQSub_trace",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (postMeasCQSub_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.pureVecHerm_nonneg",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (pureVecHerm_nonneg)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifMarginalAC_apply",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifMarginalAC_apply)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifMarginalAC_trace",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifMarginalAC_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_conj_contraction_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_conj_contraction_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_eq_sInf_traceDist",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_eq_sInf_traceDist)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_eq_zero_iff",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_eq_zero_iff)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_isometry_eq",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_isometry_eq)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_krausMap_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_krausMap_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_le_of_genFidelity_ge",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_le_of_genFidelity_ge)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_le_one",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_le_one)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_le_traceDist_of_purifications",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_le_traceDist_of_purifications)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_nonneg",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_postMeasCQ_le",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (purifiedDist_postMeasCQ_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_reindex",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_reindex)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_self",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_self)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_symm",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_symm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_traceLeft_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_traceLeft_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_traceRight_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_traceRight_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.purifiedDist_triangle",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (purifiedDist_triangle)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.qBound_pow",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (qBound_pow)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_nround_smooth_eur_unconditional",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (qkd_nround_smooth_eur_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.qkd_secret_key_length_unconditional",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (qkd_secret_key_length_unconditional)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.self_mem_purifiedBall",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (self_mem_purifiedBall)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_classical_le_log_support",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (smoothHmax_classical_le_log_support)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_cptp",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmax_data_processing_cptp)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_data_processing_traceThird",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmax_data_processing_traceThird)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_eq_neg_smoothHmin_of_purification",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmax_eq_neg_smoothHmin_of_purification)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_le_binaryEntropy",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (smoothHmax_hammingBall_le_binaryEntropy)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmax_hammingBall_tail_le_binaryEntropy",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (smoothHmax_hammingBall_tail_le_binaryEntropy)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_bddAbove",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_bddAbove)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_data_processing_cptp",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_data_processing_cptp)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_data_processing_kraus",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_data_processing_kraus)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_data_processing_traceThird",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_data_processing_traceThird)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_mono_eps",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_mono_eps)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_purif_eq",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_purif_eq)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.smoothHmin_zero_eq",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (smoothHmin_zero_eq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.sum_choose_le_rpow_binaryEntropy",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (sum_choose_le_rpow_binaryEntropy)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_mstate",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (theorem1_smooth_mixed_mstate)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_unconditional",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (theorem1_smooth_mixed_unconditional)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceDist_pure_eq",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (traceDist_pure_eq)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceDist_symm",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (traceDist_symm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceNorm_sqrt_mul_sqrt_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (traceNorm_sqrt_mul_sqrt_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceRight_pure_ketOfPurifMat",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (traceRight_pure_ketOfPurifMat)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.trace_lower_bound_of_purifiedDist_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (trace_lower_bound_of_purifiedDist_le)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.tripartiteAB_trace",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (tripartiteAB_trace)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.tripartiteAC_trace",
+      "note": "Unconditional mixed-state smooth Theorem 1 (Eq. 4) and n-round QKD/BB84 finite-key bound (Eqs. 12-14) (tripartiteAC_trace)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_exists_purification_fixed",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (uhlmann_exists_purification_fixed)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_mat_overlap_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (uhlmann_mat_overlap_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_mixed_extension",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (uhlmann_mixed_extension)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_overlap_le",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (uhlmann_overlap_le)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.uhlmann_pure_extension",
+      "note": "Unconditional purified-distance metric, Uhlmann theorem/extensions, Kraus monotonicity, concrete smooth entropies, purification independence, and DPI (uhlmann_pure_extension)."
+    }
+  ],
+  "title": "The Uncertainty Relation for Smooth Entropies",
+  "venue": "Phys. Rev. Lett. 106, 110506 (2011)",
+  "year": "2011"
 }

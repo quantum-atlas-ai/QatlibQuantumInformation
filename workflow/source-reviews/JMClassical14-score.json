@@ -1,0 +1,168 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles (discharging the external WJD threshold via complex-Gaussian continuous + Caratheodory finite-Lambda LHS models and Haar-averaging converse, and proving universal Bell locality up to lambda <= 1/sqrt(2) across all Eq. (13)-(14) states).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.observation1_incompat_iff_steerable": {
+              "coverage": "full",
+              "note": "Observation 1 contrapositive: incompatibility iff steerability."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation1_jm_iff_unsteerable": {
+              "coverage": "full",
+              "note": "Observation 1: JointlyMeasurable iff Unsteerable on all bipartite states."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.observation2_coexistent_not_jm": {
+              "coverage": "full",
+              "note": "Observation 2: explicit coexistent yet incompatible qutrit POVM pair."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.eq9_noise_transfer": {
+              "coverage": "full",
+              "note": "Eqs. (9)-(11) white-noise state/POVM transfer."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation3_unconditional_pvm_threshold": {
+              "coverage": "full",
+              "note": "Unconditional Observation 3 PVM white-noise threshold."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.wjd_isotropic_continuousUnsteerable_all": {
+              "coverage": "full",
+              "note": "Unconditional complex-Gaussian continuous LHS model up to lambda*."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.wjd_isotropic_steerable_above_threshold": {
+              "coverage": "full",
+              "note": "Unconditional explicit finite rank-1 PVM steerability for every lambda in (lambda*, 1]."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.wjd_isotropic_unsteerable_fin": {
+              "coverage": "full",
+              "note": "Unconditional finite-Lambda LHS model up to lambda*."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSymmExtension_implies_bellLocal": {
+              "coverage": "full",
+              "note": "Alice-side k-symmetric extension LHV model."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.bobSymmExtension_implies_bellLocal": {
+              "coverage": "full",
+              "note": "Bob-side n-symmetric extension LHV model."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.eq12_fermatTorricelli_steering_iff": {
+              "coverage": "full",
+              "note": "Eq. (12) Fermat-Torricelli steering iff."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.eq13_noisyPauliTriple_bellLocal_all_states": {
+              "coverage": "full",
+              "note": "Universal Bell locality up to lambda <= 1/sqrt(2) across all Eq. (13) states and dichotomic Bob POVMs."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.eq14_convex_combination_bellLocal": {
+              "coverage": "full",
+              "note": "Eq. (14) convex closure of Bell-local states."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.eq1_smeared_xz_jointlyMeasurable": {
+              "coverage": "full",
+              "note": "Eq. (1) smeared Pauli X, Z joint POVM."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.incompatibility_vs_bellNonlocality_separation": {
+              "coverage": "full",
+              "note": "Flagship separation of measurement incompatibility from Bell nonlocality on (1/sqrt(3), 1/sqrt(2)]."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.noisyPauliTriple_jm_iff": {
+              "coverage": "full",
+              "note": "Exact lambda <= 1/sqrt(3) compatibility threshold for noisy Pauli X, Y, Z."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.unbiasedQubitTriple_jm_iff_fermatTorricelli": {
+              "coverage": "full",
+              "note": "Exact Fermat-Torricelli joint measurability iff for three unbiased qubit POVMs."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional Observation 1 (JM iff unsteerable), Observation 2 (qutrit coexistence vs JM), Eqs. (9)-(11) & unconditional Observation 3 (WJD threshold lambda* = (H_d - 1)/(d - 1)), Eq. (1), Eq. (12) Fermat-Torricelli steering iff, and Eqs. (13)-(14) incompatibility-vs-Bell-nonlocality separation."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Eqs. (2)-(8) and Observation 1 assert bidirectional equivalence between POVM joint measurability and unsteerability on all bipartite states / |Phi^+>."
+      },
+      "c002": {
+        "math": "Observation 2 asserts an explicit qutrit coexistent-but-incompatible POVM pair in C^3."
+      },
+      "c003": {
+        "math": "Eqs. (9)-(11) and Observation 3 assert white-noise state/POVM transfer and the exact PVM compatibility threshold lambda* = (H_d - 1)/(d - 1)."
+      },
+      "c004": {
+        "math": "Eqs. (1), (12)-(14) and Fig. 1 assert the smeared Pauli example, exact Fermat-Torricelli steering iff for three unbiased qubit POVMs, and Bell-locality separation from measurement incompatibility."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Observation 1 equivalence (Eqs. 2-8) in JMClassicality.lean."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified Observation 2 coexistent-but-incompatible qutrit construction."
+      },
+      "c003": {
+        "errata": [
+          "e001"
+        ],
+        "test": "Verified Eqs. (9)-(11) and proved the WJD isotropic-state threshold lambda* = (H_d - 1)/(d - 1) unconditionally (both directions, all d >= 2); confirmed p. 3 prose typo lambda >= lambda* vs strict lambda > lambda* (e001)."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified Eq. (1), exact Eq. (12) Fermat-Torricelli iff and 1/sqrt(3) threshold, symmetric-extension LHV models, and universal Bell locality up to lambda <= 1/sqrt(2) across all Eq. (13)-(14) states separating incompatibility from Bell nonlocality."
+      }
+    },
+    "contributions": {
+      "Eqs. (1), (12)-(14), Fig. 1": [
+        "c004"
+      ],
+      "Eqs. (2)-(8), Observation 1": [
+        "c001"
+      ],
+      "Eqs. (9)-(11), Observation 3": [
+        "c003"
+      ],
+      "Sec. 'Coexistence is nonclassical', Observation 2": [
+        "c002"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "38a111c6511aaf82c1853cb6caed524c9edced1d",
+  "paper_id": "JMClassical14",
+  "source_sha256": "5f210682c3bb9083a367853752410d6df8f17156a1f2fc012603fa08ec772c3f"
+}
