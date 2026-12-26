@@ -1,308 +1,1079 @@
 {
-  "id": "JointMeasEUR15",
-  "cite_key": "JointMeasEUR15",
-  "title": "Joint measurability, steering and entropic uncertainty",
+  "arxiv_id": "1410.1148",
   "authors": [
     "H. S. Karthik",
     "A. R. Usha Devi",
     "A. K. Rajagopal"
   ],
-  "year": "2015",
-  "arxiv_id": "1410.1148",
-  "doi": "10.1103/PhysRevA.91.012115",
-  "venue": "Phys. Rev. A 91, 012115",
-  "summary": "Connects incompatibility (failure of joint measurability) of Bob's POVMs with bipartite entropic steering inequalities and Berta-style QKD key-rate bounds. Shows that jointly measurable Bob POVMs always induce a local hidden state decomposition and satisfy Alice's single-system entropic uncertainty bound on conditional entropies, instantiates the two-qubit singlet with sharp Alice and unsharp Bob Pauli X/Z measurements across the Busch-Stano threshold 1/sqrt(2), and deduces that the Berta QKD key-rate lower bound cannot be positive in the joint measurability regime.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/1410.1148v2",
-    "version": "v2",
-    "sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c"
-  },
+  "cite_key": "JointMeasEUR15",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. III, Eq. (6), p. 2",
-      "statement": "Whenever Bob's pair of POVMs is jointly measurable, the sum of conditional Shannon entropies H(X|X') + H(Z|Z') for any bipartite quantum state obeys Alice's single-system entropic uncertainty bound c, so no entropic steering violation is possible.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Whenever Bob's pair of POVMs is jointly measurable, the sum of conditional Shannon entropies H(X|X') + H(Z|Z') for any bipartite quantum state obeys Alice's single-system entropic uncertainty bound c, so no entropic steering violation is possible."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. III.A, Eqs. (7)–(8), p. 2",
-      "statement": "Sharp single-qubit Pauli X and Z projective measurements obey the entropic uncertainty bound H_2(X) + H_2(Z) >= 1 on every qubit state, and Bob's unsharp Pauli X' and Z' POVMs of sharpness eta in [0, 1] are jointly measurable if and only if eta <= 1/sqrt(2).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Sharp single-qubit Pauli X and Z projective measurements obey the entropic uncertainty bound H_2(X) + H_2(Z) >= 1 on every qubit state, and Bob's unsharp Pauli X' and Z' POVMs of sharpness eta in [0, 1] are jointly measurable if and only if eta <= 1/sqrt(2)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Sec. III.A, Eqs. (9)–(11), pp. 2–3",
-      "statement": "On the two-qubit singlet state under sharp Alice and unsharp Bob Pauli X and Z measurements of sharpness eta, the joint distributions are p(x, x') = (1 - eta x x')/4 and p(z, z') = (1 - eta z z')/4, the conditional entropy sum equals 2 h_2((1 + eta)/2), and the entropic steering inequality H_2(X|X') + H_2(Z|Z') >= 1 holds throughout the entire joint measurability regime 0 <= eta <= 1/sqrt(2).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "On the two-qubit singlet state under sharp Alice and unsharp Bob Pauli X and Z measurements of sharpness eta, the joint distributions are p(x, x') = (1 - eta x x')/4 and p(z, z') = (1 - eta z z')/4, the conditional entropy sum equals 2 h_2((1 + eta)/2), and the entropic steering inequality H_2(X|X') + H_2(Z|Z') >= 1 holds throughout the entire joint measurability regime 0 <= eta <= 1/sqrt(2)."
     },
     {
-      "id": "c004",
-      "locator": "Sec. III.B, Eqs. (12)–(15), p. 3",
-      "statement": "Combining the Devetak-Winter secret-key-rate lower bound with the tripartite entropic uncertainty relation yields K >= c - (H(X|X') + H(Z|Z')), and this lower bound is nonpositive whenever Bob's measurements are jointly measurable.",
       "aspects": [
         "math",
         "resource"
-      ]
+      ],
+      "id": "c004",
+      "locator": "Sec. III.B, Eqs. (12)–(15), p. 3",
+      "statement": "Combining the Devetak-Winter secret-key-rate lower bound with the tripartite entropic uncertainty relation yields K >= c - (H(X|X') + H(Z|Z')), and this lower bound is nonpositive whenever Bob's measurements are jointly measurable."
     },
     {
-      "id": "c005",
-      "locator": "Sec. III.C, Eq. (17) and Table I, pp. 3–4",
-      "statement": "For two-qubit Werner states of visibility p under sharp Alice and unsharp Bob Pauli measurements, steering violation requires eta * p > eta_s (approximately 0.78), and analogous bounds apply to isotropic states and three-observable Pauli sets.",
       "aspects": [
         "math"
-      ]
+      ],
+      "id": "c005",
+      "locator": "Sec. III.A & Endnote [28], pp. 3, 6",
+      "statement": "For two-qubit Werner states of visibility p under sharp Alice and unsharp Bob Pauli measurements, steering violation requires eta * p > eta_s (approximately 0.78), and analogous bounds apply to isotropic states and three-observable Pauli sets."
+    }
+  ],
+  "coverage_claims": {
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact fixed-dimension entropic steering, incompatibility, and key-rate inequalities without asymptotic scaling rates."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "Measurements and states are formulated abstractly as POVMs and density matrices without gate-level circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles in arbitrary finite dimension d, discharging all prior external EUR/QKD/Werner gaps; confirmed errata e001-e004 are documented via strictly disjoint witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.berta_quantum_memory_eur_rankOne",
+          "note": "Unconditional rank-1 Berta quantum-memory EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_unconditional",
+          "note": "Unconditional Eq. (6) entropic steering directly from Krishna-Parthasarathy EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_bounds_tight",
+          "note": "Tight rational bounds 46/59 < eta_s < 39/50 (0.779 < eta_s < 0.781)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_entropic_steering_violation_iff",
+          "note": "Arbitrary d-dim two-qudit isotropic MUB steering threshold etaIso d."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.krishna_parthasarathy_povm_eur",
+          "note": "Unconditional d-dim Krishna-Parthasarathy POVM EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_measured_key_rate_unconditional",
+          "note": "Unconditional measured Berta QKD key-rate lower bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional",
+          "note": "Unconditional nonpositivity of Berta key-rate bound under joint measurability."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur",
+          "note": "Sharp qubit Pauli X/Z EUR H_2(X)+H_2(Z) >= 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff",
+          "note": "Busch-Stano iff threshold eta <= 1/sqrt(2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq",
+          "note": "Exact singlet conditional entropy sum 2 h_2((1+eta)/2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range",
+          "note": "Singlet steering inequality across 0 <= eta <= 1/sqrt(2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_violation_iff",
+          "note": "Exact singlet steering violation iff eta > eta_s."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_linearSteering_violation_iff",
+          "note": "Endnote [28] linear steering violation characterization."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.tripartite_mixed_vonNeumann_eur",
+          "note": "Unconditional tripartite mixed-state von Neumann EUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_entropic_steering_violation_iff",
+          "note": "Exact two-qubit Werner steering violation iff eta * p > eta_s."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_xyz_entropic_steering_violation_iff",
+          "note": "Exact 3-Pauli {X,Y,Z} Werner steering threshold eta_s3."
+        }
+      ],
+      "rank": "A",
+      "target": "Unconditional general d-dim Krishna-Parthasarathy POVM EUR, rank-1 Berta quantum-memory EUR, Eq. (6) entropic steering, two-qubit singlet & Busch-Stano threshold, tripartite von Neumann EUR & Devetak-Winter QKD vanishing, and complete Werner / 3-Pauli / d-dim isotropic MUB / linear steering thresholds."
+    },
+    "resource": {
+      "boundary": "Proves the tripartite von Neumann EUR, Devetak-Winter key-rate formula, finite-key smooth QKD rate bound, unconditional nonpositivity under joint measurability, and positive key rate for Werner states above eta_s.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_key_rate_unconditional",
+          "note": "Unconditional Devetak-Winter + tripartite EUR QKD key-rate bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_finite_key_smooth_rate_unconditional",
+          "note": "Unconditional finite-key smooth QKD secret-key-rate bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional",
+          "note": "Unconditional nonpositivity of QKD key-rate bound under joint measurability."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_qkd_key_rate_pos_of_gt_etaS",
+          "note": "Positive QKD key rate for Werner states with eta * p > eta_s."
+        }
+      ],
+      "rank": "A",
+      "target": "Unconditional asymptotic Devetak-Winter and finite-key smooth QKD secret-key-rate lower bounds, vanishing under joint measurability and strict positivity above eta_s (Sec. III.B)."
+    }
+  },
+  "coverage_review": {
+    "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/PhysRevA.91.012115",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Direct inspection of arXiv:1410.1148v2 LaTeX source (line 74) and Lean witness eq3_trace_norm_weaker_witness: for the trivial 1-outcome identity POVM on C^2, the operator norm gives -2 log_2 1 = 0 while the trace norm gives -2 log_2 2 = -2.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.eq3_trace_norm_weaker_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1410.1148v2"
+        ],
+        "locator": "Sec. II, parenthetical remark after Eq. (3), p. 2"
+      },
+      "summary": "Parenthetical norm definition after Eq. (3) writes the trace norm Tr[sqrt(A^dagger A)] instead of the operator norm used in Krishna-Parthasarathy's POVM overlap bound."
+    },
+    {
+      "assessment": {
+        "basis": "Direct inspection of arXiv:1410.1148v2 LaTeX source (line 255): the displayed sum writes -sum_{x,x'} log_2 p(x|x') without the factor p(x, x'). The Lean formalization uses the standard weighted conditional Shannon entropy condEntropyBit.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1410.1148v2"
+        ],
+        "locator": "Endnote [27], p. 6"
+      },
+      "summary": "Endnote [27] omits the joint-probability weight p(x, x') in the definition of the conditional Shannon entropy H(X|X')."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_eq4_fails_for_general_povm; for rank-1 projective measurements, berta_quantum_memory_eur_rankOne holds unconditionally, and for general POVMs the Krishna-Parthasarathy bound holds unconditionally (krishna_parthasarathy_povm_eur).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "boundary",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/KrishnaParthasarathyAndWernerSteering.lean",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.erratum_eq4_fails_for_general_povm"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1410.1148v2"
+        ],
+        "locator": "Sec. II, Eq. (4), p. 2"
+      },
+      "summary": "Eq. (4) states the Berta quantum-memory entropic uncertainty relation for general POVMs without restricting to rank-1 projective measurements; on coin-flip qubit POVMs {I/2, I/2} the inequality fails (2 < 3)."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_p3_overlap_bound_exceeds_log_d_for_povm.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c001"
+      ],
+      "classification": "boundary",
+      "id": "e004",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/KrishnaParthasarathyAndWernerSteering.lean",
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.erratum_p3_overlap_bound_exceeds_log_d_for_povm"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/1410.1148v2"
+        ],
+        "locator": "Sec. III.A, p. 3 col. 1"
+      },
+      "summary": "Page 3 col. 1 asserts -2 log_2 C <= log_2 d for POVM overlap C without restricting to rank-1 projective measurements; on coin-flip qubit POVMs {I/2, I/2}, C = 1/2 gives -2 log_2 C = 2 > 1 = log_2 2."
+    }
+  ],
+  "id": "JointMeasEUR15",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c",
+    "url": "https://arxiv.org/abs/1410.1148v2",
+    "version": "v2"
+  },
+  "summary": "Complete unconditional first-principles formalization of Karthik, Usha Devi, and Rajagopal, Joint measurability, steering and entropic uncertainty (Phys. Rev. A 91, 012115 (2015); arXiv:1410.1148v2): unconditional general d-dimensional Krishna-Parthasarathy POVM EUR (qBound and operator-norm forms), unconditional rank-1 Berta quantum-memory EUR, unconditional Eq. (6) entropic steering under joint measurability (c001), sharp Pauli X/Z/Y EURs and Busch-Stano thresholds (c002-c003), unconditional tripartite von Neumann EUR, Devetak-Winter, and smooth finite-key QKD secret-key-rate bounds (c004), and complete two-qubit Werner states with exact threshold eta_s (46/59 < eta_s < 39/50, 0.779 < eta_s < 0.781), 3-Pauli {X,Y,Z} threshold eta_s3 (28/43 < eta_s3 < 15/23), arbitrary d-dimensional two-qudit isotropic states and MUBs (etaIso d), and Endnote [28] linear steering (c005), together with four confirmed errata (e001-e004).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "A real linear combination a I + b X + c Z of qubit identity and Pauli X, Z matrices is positive semidefinite whenever a >= 0 and b^2 + c^2 <= a^2."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Every single-qubit density matrix satisfies <X>^2 + <Z>^2 <= 1."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "For the 2x2 identity matrix, Tr(I_2) = 2 so -2 log_2(Tr(I_2)) = -2 whereas -2 log_2(1) = 0, witnessing that replacing the operator norm by the trace norm in the parenthetical definition following Eq. (3) yields a strictly weaker negative bound for the trivial identity POVM."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s004",
+      "statement": "Disjoint witness for confirmed boundary erratum e003: Eq. (4) Berta quantum-memory EUR fails for general non-projective POVMs."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s005",
+      "statement": "Disjoint witness for confirmed boundary erratum e004: p. 3 col. 1 bound -2 log_2 C <= log_2 d fails for general non-projective POVMs."
     }
   ],
   "theorem_bindings": [
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable",
       "claims": [
         "c001"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable",
       "note": "Proves Eq. (6) for arbitrary finite-dimensional bipartite states, arbitrary Alice POVMs satisfying a single-system entropic uncertainty bound c, and arbitrary jointly measurable Bob POVMs via the local hidden state decomposition and Markov conditional-entropy data processing."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur",
       "claims": [
         "c002"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur",
       "note": "Proves the unconditional single-qubit Maassen-Uffink bound H_2(X) + H_2(Z) >= 1 for sharp Pauli X and Z projective measurements on every qubit density matrix via the Bloch-ball constraint and the quadratic binary entropy lower bound."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff",
       "claims": [
         "c002"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff",
       "note": "Proves both directions of the Busch-Stano threshold eta <= 1/sqrt(2) for joint measurability of unsharp qubit Pauli X and Z POVMs, using an explicit 4-outcome parent POVM for sufficiency and four positive semidefinite witness operators for necessity."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_X",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_X",
       "note": "Evaluates the exact joint probability p(x, x') = (1 - eta x x')/4 of Eq. (9) on the two-qubit singlet state for sharp X and unsharp X'."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Z",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Z",
       "note": "Evaluates the exact joint probability p(z, z') = (1 - eta z z')/4 of Eq. (9) on the two-qubit singlet state for sharp Z and unsharp Z'."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq",
       "note": "Evaluates the exact conditional entropy sum H_2(X|X') + H_2(Z|Z') = 2 h_2((1 + eta)/2) of Eq. (10) on the two-qubit singlet state."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_entropic_steering_of_jointly_measurable",
       "claims": [
         "c001",
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_entropic_steering_of_jointly_measurable",
       "note": "Instantiates Eq. (6) with the proved single-qubit bound c = 1 for sharp Pauli X and Z measurements on Alice and arbitrary jointly measurable POVMs on Bob."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range",
       "claims": [
         "c003"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range",
       "note": "Proves the singlet entropic steering inequality H_2(X|X') + H_2(Z|Z') >= 1 of Eq. (11) across the entire joint measurability regime 0 <= eta <= 1/sqrt(2)."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_bound_le",
       "claims": [
         "c004"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_bound_le",
       "note": "Proves the algebraic reduction in Eqs. (12)-(15) from the Devetak-Winter key-rate inequality, the tripartite uncertainty bound, and measurement entropy monotonicity to K >= c - (H(X|X') + H(Z|Z'))."
     },
     {
-      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable",
       "claims": [
         "c004"
       ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable",
       "note": "Proves that the Berta-style QKD key-rate lower bound c - (H_2(A_1|B_1) + H_2(A_2|B_2)) is nonpositive whenever Bob's POVMs are jointly measurable."
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.hermitian_pauliXZ_nonneg",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Positivity criterion for real 2x2 Hermitian operators a I + b X + c Z used to construct unsharp POVMs, the joint parent POVM, and the necessity witnesses."
+      "note": "Positivity criterion for real 2x2 Hermitian operators a I + b X + c Z used to construct unsharp POVMs, the joint parent POVM, and the necessity witnesses.",
+      "supplemental": "s001"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_bloch_xz_sq_le_one",
-      "claims": [],
-      "supplemental": "s002",
-      "note": "Bloch-ball inequality <X>^2 + <Z>^2 <= 1 for every qubit density matrix, used to derive the single-qubit Maassen-Uffink bound."
+      "note": "Bloch-ball inequality <X>^2 + <Z>^2 <= 1 for every qubit density matrix, used to derive the single-qubit Maassen-Uffink bound.",
+      "supplemental": "s002"
     },
     {
+      "claims": [],
       "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.eq3_trace_norm_weaker_witness",
+      "note": "Explicit numerical witness on Fin 2 documenting the trace-norm typo in the parenthetical definition following Eq. (3) of arXiv:1410.1148v2.",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.berta_quantum_memory_eur_rankOne",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (berta_quantum_memory_eur_rankOne)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.berta_quantum_memory_eur_rankOne_measured",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (berta_quantum_memory_eur_rankOne_measured)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_eq_smoothBinaryEntropy",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_eq_smoothBinaryEntropy threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_gt_half_at_46_59",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_gt_half_at_46_59 threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_gt_twoThirds_at_28_43",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_gt_twoThirds_at_28_43 threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_half_one_add_one",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_half_one_add_one threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_half_one_add_zero",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_half_one_add_zero threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_lt_half_at_39_50",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_lt_half_at_39_50 threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.binaryEntropyBit_lt_twoThirds_at_15_23",
+      "note": "Werner, isotropic, MUB, 3-Pauli binaryEntropyBit_lt_twoThirds_at_15_23 threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.classicalBobDevetakWinterKeyRateBits_eq_condEnt_sub",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (classicalBobDevetakWinterKeyRateBits_eq_condEnt_sub)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.classicalBobDevetakWinterKeyRateBits_le_devetakWinterKeyRateBits",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (classicalBobDevetakWinterKeyRateBits_le_devetakWinterKeyRateBits)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.condEntropyBit_antiCorr_law",
+      "note": "Werner, isotropic, MUB, 3-Pauli condEntropyBit_antiCorr_law threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.continuous_binaryEntropyBit_half_one_add",
+      "note": "Werner, isotropic, MUB, 3-Pauli continuous_binaryEntropyBit_half_one_add threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.continuous_quditCorrEntropyBit",
+      "note": "Werner, isotropic, MUB, 3-Pauli continuous_quditCorrEntropyBit threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.devetakWinterKeyRateBits_eq_condEnt_sub",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (devetakWinterKeyRateBits_eq_condEnt_sub)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.dftVec_complete",
+      "note": "Werner, isotropic, MUB, 3-Pauli dftVec_complete threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.dftVec_orthonormal",
+      "note": "Werner, isotropic, MUB, 3-Pauli dftVec_orthonormal threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_family_of_jointly_measurable",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (entropic_steering_family_of_jointly_measurable)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_unconditional",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (entropic_steering_unconditional)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_unconditional_opNorm",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (entropic_steering_unconditional_opNorm)."
+    },
+    {
       "claims": [],
-      "supplemental": "s003",
-      "note": "Explicit numerical witness on Fin 2 documenting the trace-norm typo in the parenthetical definition following Eq. (3) of arXiv:1410.1148v2."
-    }
-  ],
-  "supplemental_results": [
-    {
-      "id": "s001",
-      "statement": "A real linear combination a I + b X + c Z of qubit identity and Pauli X, Z matrices is positive semidefinite whenever a >= 0 and b^2 + c^2 <= a^2.",
-      "aspects": [
-        "math"
-      ]
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.erratum_eq4_fails_for_general_povm",
+      "note": "Disjoint witness for confirmed boundary erratum e003: Eq. (4) Berta quantum-memory EUR fails (2 < 3) on general coin-flip qubit POVMs without the rank-1 projective hypothesis.",
+      "supplemental": "s004"
     },
     {
-      "id": "s002",
-      "statement": "Every single-qubit density matrix satisfies <X>^2 + <Z>^2 <= 1.",
-      "aspects": [
-        "math"
-      ]
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.erratum_p3_overlap_bound_exceeds_log_d_for_povm",
+      "note": "Disjoint witness for confirmed boundary erratum e004: p. 3 col. 1 -2 log_2 C <= log_2 d fails (2 > 1) on general coin-flip qubit POVMs.",
+      "supplemental": "s005"
     },
     {
-      "id": "s003",
-      "statement": "For the 2x2 identity matrix, Tr(I_2) = 2 so -2 log_2(Tr(I_2)) = -2 whereas -2 log_2(1) = 0, witnessing that replacing the operator norm by the trace norm in the parenthetical definition following Eq. (3) yields a strictly weaker negative bound for the trivial identity POVM.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "errata": [
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaIso_mem_Ioo",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaIso_mem_Ioo threshold & linear steering characterization."
+    },
     {
-      "id": "e001",
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaIso_spec",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaIso_spec threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaIso_two_eq_etaS",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaIso_two_eq_etaS threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS3_bounds",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS3_bounds threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS3_bounds_tight",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS3_bounds_tight threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS3_mem_Ioo",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS3_mem_Ioo threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS3_spec",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS3_spec threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS3_unique",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS3_unique threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_bounds",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS_bounds threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_bounds_tight",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS_bounds_tight threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_mem_Ioo",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS_mem_Ioo threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_spec",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS_spec threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_unique",
+      "note": "Werner, isotropic, MUB, 3-Pauli etaS_unique threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.existsUnique_etaIso",
+      "note": "Werner, isotropic, MUB, 3-Pauli existsUnique_etaIso threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.existsUnique_etaS",
+      "note": "Werner, isotropic, MUB, 3-Pauli existsUnique_etaS threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.existsUnique_etaS3",
+      "note": "Werner, isotropic, MUB, 3-Pauli existsUnique_etaS3 threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.hermitian_pauliXYZ_nonneg",
+      "note": "Werner, isotropic, MUB, 3-Pauli hermitian_pauliXYZ_nonneg threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.inv_sqrt_three_lt_etaS3_lt_etaS",
+      "note": "Werner, isotropic, MUB, 3-Pauli inv_sqrt_three_lt_etaS3_lt_etaS threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.inv_sqrt_two_lt_etaS",
+      "note": "Werner, isotropic, MUB, 3-Pauli inv_sqrt_two_lt_etaS threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_cond_entropy_sum_eq",
+      "note": "Werner, isotropic, MUB, 3-Pauli isotropic_cond_entropy_sum_eq threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_entropic_steering_violation_iff",
+      "note": "Werner, isotropic, MUB, 3-Pauli isotropic_entropic_steering_violation_iff threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_expectation",
+      "note": "Werner, isotropic, MUB, 3-Pauli isotropic_expectation threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_joint_prob_X",
+      "note": "Werner, isotropic, MUB, 3-Pauli isotropic_joint_prob_X threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_joint_prob_Z",
+      "note": "Werner, isotropic, MUB, 3-Pauli isotropic_joint_prob_Z threshold & linear steering characterization."
+    },
+    {
       "claims": [
         "c001"
       ],
-      "classification": "typo",
-      "summary": "Parenthetical norm definition after Eq. (3) writes the trace norm Tr[sqrt(A^dagger A)] instead of the operator norm used in Krishna-Parthasarathy's POVM overlap bound.",
-      "source": {
-        "locator": "Sec. II, parenthetical remark after Eq. (3), p. 2",
-        "evidence_urls": [
-          "https://arxiv.org/abs/1410.1148v2"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Direct inspection of arXiv:1410.1148v2 LaTeX source (line 74) and Lean witness eq3_trace_norm_weaker_witness: for the trivial 1-outcome identity POVM on C^2, the operator norm gives -2 log_2 1 = 0 while the trace norm gives -2 log_2 2 = -2."
-      },
-      "repair": {
-        "status": "unrepaired"
-      },
-      "lean_evidence": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.eq3_trace_norm_weaker_witness",
-          "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean"
-        }
-      ]
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.krishna_parthasarathy_povm_eur",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (krishna_parthasarathy_povm_eur)."
     },
     {
-      "id": "e002",
       "claims": [
         "c001"
       ],
-      "classification": "typo",
-      "summary": "Endnote [26] omits the joint-probability weight p(x, x') in the definition of the conditional Shannon entropy H(X|X').",
-      "source": {
-        "locator": "Endnote [26], p. 5",
-        "evidence_urls": [
-          "https://arxiv.org/abs/1410.1148v2"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Direct inspection of arXiv:1410.1148v2 LaTeX source (line 255): the displayed sum writes -sum_{x,x'} log_2 p(x|x') without the factor p(x, x'). The Lean formalization uses the standard weighted conditional Shannon entropy condEntropyBit."
-      },
-      "repair": {
-        "status": "unrepaired"
-      }
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.krishna_parthasarathy_povm_eur_opNorm",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (krishna_parthasarathy_povm_eur_opNorm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.linearSteeringCorr_le_of_jointly_measurable",
+      "note": "Werner, isotropic, MUB, 3-Pauli linearSteeringCorr_le_of_jointly_measurable threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.master_bipartite_relEnt_eur",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (master_bipartite_relEnt_eur)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.measurement_condEntropy_mono",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (measurement_condEntropy_mono)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.overlapBound_symm",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (overlapBound_symm)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.povmOpNormOverlapBound_iff_overlapBound",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (povmOpNormOverlapBound_iff_overlapBound)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.povm_sandwich_sum_posSemidef",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (povm_sandwich_sum_posSemidef)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_measured_key_rate_unconditional",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_berta_measured_key_rate_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_measured_key_rate_unconditional_opNorm",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_berta_measured_key_rate_unconditional_opNorm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_key_rate_unconditional",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_berta_quantum_key_rate_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_measured_key_rate_unconditional",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_berta_quantum_measured_key_rate_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_finite_key_smooth_rate_unconditional",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_finite_key_smooth_rate_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_key_bound_nonpos_unconditional)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional_opNorm",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (qkd_key_bound_nonpos_unconditional_opNorm)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_bloch_xyz_sq_le_one",
+      "note": "Werner, isotropic, MUB, 3-Pauli qubit_bloch_xyz_sq_le_one threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xyz_eur",
+      "note": "Werner, isotropic, MUB, 3-Pauli qubit_sharp_xyz_eur threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xyz_jointly_measurable_iff",
+      "note": "Werner, isotropic, MUB, 3-Pauli qubit_unsharp_xyz_jointly_measurable_iff threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_xyz_entropic_steering_of_jointly_measurable",
+      "note": "Werner, isotropic, MUB, 3-Pauli qubit_xyz_entropic_steering_of_jointly_measurable threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.quditCorrEntropyBit_one",
+      "note": "Werner, isotropic, MUB, 3-Pauli quditCorrEntropyBit_one threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.quditCorrEntropyBit_two_eq",
+      "note": "Werner, isotropic, MUB, 3-Pauli quditCorrEntropyBit_two_eq threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.quditCorrEntropyBit_zero",
+      "note": "Werner, isotropic, MUB, 3-Pauli quditCorrEntropyBit_zero threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qudit_mub_entropic_steering",
+      "note": "Werner, isotropic, MUB, 3-Pauli qudit_mub_entropic_steering threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qudit_mub_overlapBound",
+      "note": "Werner, isotropic, MUB, 3-Pauli qudit_mub_overlapBound threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qudit_unsharp_mub_incompatible_above_etaIso",
+      "note": "Werner, isotropic, MUB, 3-Pauli qudit_unsharp_mub_incompatible_above_etaIso threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.sharpXZ_overlapBound",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (sharpXZ_overlapBound)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_violation_iff",
+      "note": "Singlet exact steering threshold, gap, and 3-Pauli / linear steering characterizations (singlet_entropic_steering_violation_iff)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_incompatibility_entropic_gap",
+      "note": "Singlet exact steering threshold, gap, and 3-Pauli / linear steering characterizations (singlet_incompatibility_entropic_gap)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Y",
+      "note": "Singlet exact steering threshold, gap, and 3-Pauli / linear steering characterizations (singlet_joint_prob_Y)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_linearSteering_violation_iff",
+      "note": "Singlet exact steering threshold, gap, and 3-Pauli / linear steering characterizations (singlet_linearSteering_violation_iff)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_xyz_entropic_steering_in_jm_range",
+      "note": "Singlet exact steering threshold, gap, and 3-Pauli / linear steering characterizations (singlet_xyz_entropic_steering_in_jm_range)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.strictAntiOn_binaryEntropyBit_half_one_add",
+      "note": "Werner, isotropic, MUB, 3-Pauli strictAntiOn_binaryEntropyBit_half_one_add threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.strictAntiOn_quditCorrEntropyBit",
+      "note": "Werner, isotropic, MUB, 3-Pauli strictAntiOn_quditCorrEntropyBit threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.triMargAB_traceRight_eq_triMargAE_traceRight",
+      "note": "Unconditional Krishna-Parthasarathy POVM EUR, Berta rank-1 EUR, and Eq. (6) steering (triMargAB_traceRight_eq_triMargAE_traceRight)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.tripartite_mixed_vonNeumann_eur",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (tripartite_mixed_vonNeumann_eur)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.tripartite_pure_vonNeumann_eur",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (tripartite_pure_vonNeumann_eur)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.wernerState_one_eq_singlet",
+      "note": "Werner, isotropic, MUB, 3-Pauli wernerState_one_eq_singlet threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_cond_entropy_sum_eq",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_cond_entropy_sum_eq threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_entropic_steering_violation_iff",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_entropic_steering_violation_iff threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_expectation",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_expectation threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_joint_prob_X",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_joint_prob_X threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_joint_prob_Y",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_joint_prob_Y threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_joint_prob_Z",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_joint_prob_Z threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_linearSteeringCorr_eq",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_linearSteeringCorr_eq threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_qkd_key_rate_pos_of_gt_etaS",
+      "note": "Unconditional tripartite von Neumann EUR, Devetak-Winter, and finite-key smooth QKD bounds (werner_qkd_key_rate_pos_of_gt_etaS)."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_xyz_cond_entropy_sum_eq",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_xyz_cond_entropy_sum_eq threshold & linear steering characterization."
+    },
+    {
+      "claims": [
+        "c005"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_xyz_entropic_steering_violation_iff",
+      "note": "Werner, isotropic, MUB, 3-Pauli werner_xyz_entropic_steering_violation_iff threshold & linear steering characterization."
     }
   ],
-  "relations": [],
-  "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "General entropic steering inequality under joint measurability, two-qubit singlet Pauli analysis with Busch-Stano threshold, and QKD key-rate bound vanishing.",
-      "boundary": "Proves the general finite-dimensional entropic steering inequality Eq. (6) for any jointly measurable pair of Bob POVMs and any Alice POVM pair satisfying a single-system entropic uncertainty bound c, proves c = 1 unconditionally for sharp qubit Pauli X and Z measurements, proves both sufficiency and necessity of the Busch-Stano threshold eta <= 1/sqrt(2), proves the exact singlet probabilities and conditional entropy sum Eqs. (9)-(11), and proves the QKD key-rate lower-bound chain Eqs. (12)-(15). Does not formalize the general d-dimensional Krishna-Parthasarathy overlap inequality itself (taken as input c in the abstract theorem), the numerical steering threshold eta_s approx 0.78, or the Werner/isotropic/three-observable extensions in Sec. III.C.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable",
-          "coverage": "full",
-          "note": "Proves Eq. (6) for arbitrary finite-dimensional bipartite states and jointly measurable Bob POVMs."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur",
-          "coverage": "full",
-          "note": "Proves the single-qubit Maassen-Uffink bound H_2(X) + H_2(Z) >= 1."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff",
-          "coverage": "full",
-          "note": "Proves the exact Busch-Stano iff threshold eta <= 1/sqrt(2)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_X",
-          "coverage": "full",
-          "note": "Proves Eq. (9) for sharp X and unsharp X' on the singlet."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Z",
-          "coverage": "full",
-          "note": "Proves Eq. (9) for sharp Z and unsharp Z' on the singlet."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq",
-          "coverage": "full",
-          "note": "Proves Eq. (10) for the singlet conditional entropy sum."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range",
-          "coverage": "full",
-          "note": "Proves Eq. (11) on the singlet across the entire joint measurability range."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable",
-          "coverage": "full",
-          "note": "Proves the vanishing of the Berta-style key-rate lower bound under joint measurability."
-        }
-      ]
-    },
-    "asymptotic": {
-      "rank": "not_applicable",
-      "reason": "The formalized claims are exact fixed-dimension entropic steering and measurement compatibility inequalities without asymptotic complexity or scaling rates."
-    },
-    "circuit": {
-      "rank": "not_applicable",
-      "reason": "The paper formulates measurements and states abstractly as POVMs and density matrices without specifying gate-level quantum circuits."
-    },
-    "resource": {
-      "rank": "C",
-      "target": "QKD secret-key-rate lower bound in the joint measurability regime.",
-      "boundary": "Proves the algebraic reduction from the Devetak-Winter and tripartite entropic inequalities to the Berta key-rate bound and proves that this lower bound is nonpositive whenever Bob's POVMs are jointly measurable. Does not formalize the underlying asymptotic Devetak-Winter coding theorem itself.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_bound_le",
-          "coverage": "restricted",
-          "note": "Algebraic reduction from the stated Devetak-Winter and tripartite entropy bounds to Eq. (15)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable",
-          "coverage": "full",
-          "note": "Shows the Berta key-rate lower bound is nonpositive under joint measurability."
-        }
-      ]
-    }
-  },
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "9ac14c66f4c510738d607bcc85b280a913ca9438",
-    "note": "Core theorems Eq. (6), single-qubit EUR, Busch-Stano threshold iff, singlet Eqs. (9)-(11), and QKD key-rate bound vanishing Eqs. (12)-(15) are proved without extra axioms or sorry; two source typos (Eq. (3) trace-norm remark and endnote [26] missing joint-probability factor) are recorded in errata, and Sec. III.C Werner/isotropic extensions remain explicitly outside current coverage."
-  }
+  "title": "Joint measurability, steering and entropic uncertainty",
+  "venue": "Phys. Rev. A 91, 012115",
+  "year": "2015"
 }

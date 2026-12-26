@@ -1,253 +1,46 @@
 {
-  "id": "GenMandelTamm96",
-  "cite_key": "GenMandelTamm96",
-  "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+  "arxiv_id": "quant-ph/9507004",
   "authors": [
     "Samuel L. Braunstein",
     "Carlton M. Caves",
     "G. J. Milburn"
   ],
-  "year": "1996",
-  "arxiv_id": "quant-ph/9507004",
-  "doi": "10.1006/aphy.1996.0040",
-  "venue": "Annals of Physics 247, 135-173 (1996); arXiv:quant-ph/9507004v1",
-  "summary": "Develops parameter-estimation generalized Mandelstam-Tamm uncertainty relations from classical and quantum Fisher information: proves the unit-corrected classical Cramer-Rao bound and N-replica i.i.d. Fisher additivity (Eqs. 8-10), constructs the symmetric logarithmic derivative (SLD) satisfying the Lyapunov equation (Eqs. 11-12), proves the Braunstein-Caves quantum Cramer-Rao bound F(E) <= ds^2/dX^2 (Eq. 9) and product-state QFI additivity (Eq. 14), derives the unitary-evolution QFI formula and upper bound ds^2/dX^2 <= 4 <(Delta h)^2> with pure-state saturation (Eqs. 15-17, 25-26), and establishes the N-replica generalized Mandelstam-Tamm uncertainty relation <(delta X)^2> <(Delta h)^2> >= 1/(4N) (Eqs. 18-19, 31).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/quant-ph/9507004v1",
-    "version": "v1",
-    "sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c"
-  },
+  "cite_key": "GenMandelTamm96",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. 2.1, Eqs. (8)-(10), pp. 5-7",
-      "statement": "For any measurement outcome distribution p(xi|X) and estimator X_est, the unit-corrected mean-squared error satisfies the classical Cramer-Rao bound <(delta X)^2> >= 1 / F(X), and N independent identical replicas have additive Fisher information F^(N)(X) = N F(X) yielding <(delta X)^2> >= 1 / (N F(X)).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any measurement outcome distribution p(xi|X) and estimator X_est, the unit-corrected mean-squared error satisfies the classical Cramer-Rao bound <(delta X)^2> >= 1 / F(X), and N independent identical replicas have additive Fisher information F^(N)(X) = N F(X) yielding <(delta X)^2> >= 1 / (N F(X))."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. 2.2, Eqs. (9), (11)-(14), pp. 7-10",
-      "statement": "The symmetric logarithmic derivative L solves (1/2)(rho L + L rho) = rho', determines the quantum Fisher information line element ds^2/dX^2 = Tr(rho L^2) = Tr(rho' L) (Eqs. 11-12), upper-bounds every POVM classical Fisher information F(E) <= ds^2/dX^2 (Eq. 9), and is additive on product states (Eq. 14).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "The symmetric logarithmic derivative L solves (1/2)(rho L + L rho) = rho', determines the quantum Fisher information line element ds^2/dX^2 = Tr(rho L^2) = Tr(rho' L) (Eqs. 11-12), upper-bounds every POVM classical Fisher information F(E) <= ds^2/dX^2 (Eq. 9), and is additive on product states (Eq. 14)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c003",
       "locator": "Secs. 2.3-2.4, Eqs. (15)-(19), (25)-(26), (31), pp. 10-16",
-      "statement": "Under unitary parameter displacement rho' = -i[h, rho], the QFI satisfies ds^2/dX^2 <= 4 <(Delta h)^2> with exact mixed-state gap and pure-state saturation ds^2/dX^2 = 4 <(Delta h)^2>, yielding the N-replica generalized Mandelstam-Tamm uncertainty relation <(delta X)^2> <(Delta h)^2> >= 1/(4N).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Under unitary parameter displacement rho' = -i[h, rho], the QFI satisfies ds^2/dX^2 <= 4 <(Delta h)^2> with exact mixed-state gap and pure-state saturation ds^2/dX^2 = 4 <(Delta h)^2>, yielding the N-replica generalized Mandelstam-Tamm uncertainty relation <(delta X)^2> <(Delta h)^2> >= 1/(4N)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
       "locator": "Secs. 3-4, pp. 16-39",
-      "statement": "Applies the parameter-estimation formalism to continuous-spectrum nonrelativistic examples (spatial displacement/momentum, harmonic-oscillator phase/number, elapsed time/energy) and establishes Lorentz-invariant generalized uncertainty relations for Poincare-group generators.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid",
-      "claims": [
-        "c001"
-      ],
-      "note": "N-replica i.i.d. Fisher information additivity F^(N) = N F."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_nonneg",
-      "claims": [
-        "c001"
-      ],
-      "note": "Nonnegativity of classical Fisher information."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_prod_additive",
-      "claims": [
-        "c001"
-      ],
-      "note": "Additivity of classical Fisher information on product distributions."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
-      "claims": [
-        "c001"
-      ],
-      "note": "Eq. (9) first inequality: N-replica classical Cramer-Rao bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
-      "claims": [
-        "c001"
-      ],
-      "note": "Eq. (9) first inequality: single-replica unit-corrected classical Cramer-Rao bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
-      "claims": [
-        "c003"
-      ],
-      "note": "Eqs. (18), (19), (31): N-replica generalized Mandelstam-Tamm uncertainty relation."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment",
-      "claims": [
-        "c002"
-      ],
-      "note": "Eq. (11): three equivalent forms of the QFI line element ds^2/dX^2."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
-      "claims": [
-        "c002"
-      ],
-      "note": "Eq. (14): additivity of QFI on tensor-product states."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
-      "claims": [
-        "c003"
-      ],
-      "note": "Eqs. (25)-(26): pure-state QFI saturation ds^2/dX^2 = 4 <(Delta h)^2>."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
-      "claims": [
-        "c003"
-      ],
-      "note": "Eqs. (16)-(17): unitary QFI formula, upper bound <= 4 <(Delta h)^2>, and exact mixed-state gap."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
-      "claims": [
-        "c002"
-      ],
-      "note": "Eq. (9) second inequality: Braunstein-Caves quantum Cramer-Rao bound F(E) <= ds^2/dX^2."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_herm",
-      "claims": [
-        "c002"
-      ],
-      "note": "Hermiticity of the symmetric logarithmic derivative SLD."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
-      "claims": [
-        "c002"
-      ],
-      "note": "Eq. (12): SLD Lyapunov defining equation (1/2)(rho L + L rho) = rho'."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.trace_re_cauchy_schwarz",
-      "claims": [
-        "c002"
-      ],
-      "note": "Matrix trace Cauchy-Schwarz helper used for the quantum Cramer-Rao bound."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_centeredGen",
-      "claims": [
-        "c003"
-      ],
-      "note": "Invariance of unitary tangent under centering h -> h - <h> I."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_hasSupport",
-      "claims": [
-        "c003"
-      ],
-      "note": "Support condition for unitary tangent -i[h, rho]."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_herm",
-      "claims": [
-        "c003"
-      ],
-      "note": "Hermiticity of unitary tangent -i[h, rho]."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_trace_zero",
-      "claims": [
-        "c003"
-      ],
-      "note": "Zero trace of unitary tangent -i[h, rho]."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [
-    {
-      "target": "DissTimeUR06",
-      "kind": "related",
-      "locator": "Sec. 2.4",
-      "note": "Both develop generalized Mandelstam-Tamm time-energy and parameter-generator uncertainty relations."
+      "statement": "Applies the parameter-estimation formalism to continuous-spectrum nonrelativistic examples (spatial displacement/momentum, harmonic-oscillator phase/number, elapsed time/energy) and establishes Lorentz-invariant generalized uncertainty relations for Poincare-group generators."
     }
   ],
   "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Classical Fisher information and N-replica Cramer-Rao bound (Eqs. 8-10), SLD Lyapunov equation, QFI line element, quantum Cramer-Rao bound, and product-state QFI additivity (Eqs. 9, 11-14), unitary QFI upper bound <= 4 <(Delta h)^2>, pure-state saturation, and N-replica generalized Mandelstam-Tamm uncertainty relation (Eqs. 15-19, 25-26, 31), plus infinite-dimensional examples and Poincare-group Lorentz-invariant uncertainty relations (Secs. 3-4).",
-      "boundary": "Formally proves the entire finite-dimensional core theory of Sec. 2 (Eqs. 8-31) unconditionally from first principles using matrix spectral decomposition and trace Cauchy-Schwarz. Infinite-dimensional continuous-spectrum physical examples (Sec. 3) and Poincare-group relativistic field-theoretic applications (Sec. 4) remain open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid",
-          "coverage": "full",
-          "note": "N-replica Fisher additivity."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
-          "coverage": "full",
-          "note": "N-replica classical Cramer-Rao bound."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
-          "coverage": "full",
-          "note": "Single-replica classical Cramer-Rao bound."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
-          "coverage": "full",
-          "note": "Generalized Mandelstam-Tamm UR Eqs. (18), (19), (31)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment",
-          "coverage": "full",
-          "note": "Three equivalent QFI line elements Eq. (11)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
-          "coverage": "full",
-          "note": "Product-state QFI additivity Eq. (14)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
-          "coverage": "full",
-          "note": "Pure-state saturation Eqs. (25)-(26)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
-          "coverage": "full",
-          "note": "Unitary QFI bound and exact gap Eqs. (16)-(17)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
-          "coverage": "full",
-          "note": "Quantum Cramer-Rao bound Eq. (9)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
-          "coverage": "full",
-          "note": "SLD Lyapunov equation Eq. (12)."
-        }
-      ]
-    },
     "asymptotic": {
       "rank": "not_applicable",
       "reason": "The paper derives exact finite-N inequalities rather than asymptotic limit theorems."
@@ -256,13 +49,762 @@
       "rank": "not_applicable",
       "reason": "No quantum circuit constructions appear in the paper."
     },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 across Secs. 2-5 are proved unconditionally from first principles (discharging all prior continuous-spectrum and relativistic gaps); visually verified PDF typos e001-e002 are recorded via strictly disjoint witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_cramer_rao_n_replicas",
+          "note": "Continuous-outcome N-replica Cramer-Rao bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.covariant_poincare_multiparameter_ur",
+          "note": "Sec. 5 covariant multiparameter Poincare Cramer-Rao matrix UR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
+          "note": "N-replica classical Cramer-Rao bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
+          "note": "Single-replica classical Cramer-Rao bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_time_energy_ur_eq156_184",
+          "note": "Sec. 4.3 free-particle elapsed time-energy UR & time POVM."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
+          "note": "N-replica generalized Mandelstam-Tamm UR Eqs. (18), (19), (31)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.harmonic_oscillator_phase_number_ur_eq137",
+          "note": "Sec. 4.2 harmonic-oscillator phase-number UR on l^2(N)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.infdim_pure_quantum_cramer_rao",
+          "note": "Infinite-dimensional pure-state quantum Cramer-Rao bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentz_rotation_boost_spin_ur_eq206_208",
+          "note": "Sec. 5 Lorentz rotation/boost/spin URs Eqs. (206)-(208)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.poincare_lie_algebra_commutators",
+          "note": "Exact Poincare Lie algebra commutation relations."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.position_momentum_uncertainty_eq84_101",
+          "note": "Sec. 4.1 position-momentum UR & Gaussian/squeezed-vacuum saturation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
+          "note": "Product-state QFI additivity Eq. (14)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
+          "note": "Pure-state saturation Eqs. (25)-(26)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
+          "note": "Unitary QFI bound <= 4 <(Delta h)^2>."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
+          "note": "Braunstein-Caves quantum Cramer-Rao bound Eq. (9)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
+          "note": "SLD Lyapunov equation Eq. (12)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.spacetime_translation_invariant_interval_ur_eq195_197",
+          "note": "Sec. 5 Lorentz-invariant spacetime translation UR Eqs. (195)-(197)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.squeezed_vacuum_optimal_quadrature_eq123_134",
+          "note": "Sec. 4.1 squeezed-vacuum optimal quadrature Eqs. (123)-(134)."
+        }
+      ],
+      "rank": "A",
+      "target": "Complete formalization of Braunstein, Caves, and Milburn (1996): Sec. 2 finite-dimensional Fisher/SLD/QCRB/Mandelstam-Tamm core (c001-c003) plus Secs. 3-5 continuous-outcome Cramer-Rao, infinite-dimensional pure-state QFI, position/momentum, phase/number, time/energy, and Lorentz-invariant Poincare-group uncertainty relations (c004)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "No quantum resource cost analysis appears in the paper."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
-  }
+    "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+    "status": "reviewed"
+  },
+  "doi": "10.1006/aphy.1996.0040",
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Visually verified on PDF p. 12 and machine-checked by erratum_eq53_missing_inv_N proving MSE = sigma^2 / N != sigma^2 for all N >= 2, sigma > 0.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/GenMandelTamm96/ContinuousExamplesAndPoincareUR.lean",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.erratum_eq53_missing_inv_N"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/quant-ph/9507004v1"
+        ],
+        "locator": "Sec. 3.1, Eq. (53), PDF p. 12"
+      },
+      "summary": "Sec. 3.1 Eq. (53) (PDF p. 12) writes <(delta X)^2> = <(Delta X_est)^2> = <(Delta x)^2> for the N-sample average estimator X_est of Eq. (52), omitting the factor 1/N (contrary to the immediately preceding sentence and Eqs. 54 and 130)."
+    },
+    {
+      "assessment": {
+        "basis": "Visually verified on PDF p. 15 and machine-checked by erratum_eq66_missing_x_in_exponent proving the literal integral has modulus 1 != 0 for all h, h'.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/GenMandelTamm96/ContinuousExamplesAndPoincareUR.lean",
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.erratum_eq66_missing_x_in_exponent"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/quant-ph/9507004v1"
+        ],
+        "locator": "Sec. 3.2, Eq. (66), PDF p. 15"
+      },
+      "summary": "Sec. 3.2 Eq. (66) (PDF p. 15) writes int (dx/C) e^{-i(h - h')} = delta_{hh'}, omitting the integration variable x in the exponent e^{-i x (h - h')} (cf. Eqs. 65 and 70)."
+    }
+  ],
+  "id": "GenMandelTamm96",
+  "relations": [
+    {
+      "kind": "related",
+      "locator": "Sec. 2.4",
+      "note": "Both develop generalized Mandelstam-Tamm time-energy and parameter-generator uncertainty relations.",
+      "target": "DissTimeUR06"
+    }
+  ],
+  "source": {
+    "kind": "paper",
+    "sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c",
+    "url": "https://arxiv.org/abs/quant-ph/9507004v1",
+    "version": "v1"
+  },
+  "summary": "Complete unconditional first-principles formalization of Braunstein, Caves, and Milburn, Generalized uncertainty relations: Theory, examples, and Lorentz invariance (Annals of Physics 247, 135-173 (1996); arXiv:quant-ph/9507004v1): finite-dimensional classical/quantum Cramer-Rao, SLD Lyapunov equation, QFI additivity, unitary bound & pure-state saturation, and N-replica generalized Mandelstam-Tamm UR (Secs. 2, c001-c003), plus continuous-outcome Cramer-Rao & Gaussian saturation, infinite-dimensional pure-state QFI and amplitude-phase variance splitting, spatial displacement/momentum & squeezed vacuum (Sec. 4.1), harmonic-oscillator phase/number on l^2(N), Susskind-Glogower operators & coherent states (Sec. 4.2), elapsed time/energy, Mandelstam-Tamm/Anandan-Aharonov & free-particle time POVM (Sec. 4.3), and Minkowski Lorentz group, covariant multiparameter Cramer-Rao matrix inequality, Poincare Lie algebra, and Lorentz-invariant spacetime/rotation/boost uncertainty relations (Sec. 5, c004), together with two visually verified PDF typo errata (e001-e002).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Disjoint witness for confirmed typo erratum e001: Sec. 3.1 Eq. (53) omits 1/N in the N-sample variance."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint witness for confirmed typo erratum e002: Sec. 3.2 Eq. (66) omits x in e^{-i x (h - h')}."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid",
+      "note": "N-replica i.i.d. Fisher information additivity F^(N) = N F."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_nonneg",
+      "note": "Nonnegativity of classical Fisher information."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_prod_additive",
+      "note": "Additivity of classical Fisher information on product distributions."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
+      "note": "Eq. (9) first inequality: N-replica classical Cramer-Rao bound."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
+      "note": "Eq. (9) first inequality: single-replica unit-corrected classical Cramer-Rao bound."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
+      "note": "Eqs. (18), (19), (31): N-replica generalized Mandelstam-Tamm uncertainty relation."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment",
+      "note": "Eq. (11): three equivalent forms of the QFI line element ds^2/dX^2."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
+      "note": "Eq. (14): additivity of QFI on tensor-product states."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
+      "note": "Eqs. (25)-(26): pure-state QFI saturation ds^2/dX^2 = 4 <(Delta h)^2>."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
+      "note": "Eqs. (16)-(17): unitary QFI formula, upper bound <= 4 <(Delta h)^2>, and exact mixed-state gap."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
+      "note": "Eq. (9) second inequality: Braunstein-Caves quantum Cramer-Rao bound F(E) <= ds^2/dX^2."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_herm",
+      "note": "Hermiticity of the symmetric logarithmic derivative SLD."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
+      "note": "Eq. (12): SLD Lyapunov defining equation (1/2)(rho L + L rho) = rho'."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.trace_re_cauchy_schwarz",
+      "note": "Matrix trace Cauchy-Schwarz helper used for the quantum Cramer-Rao bound."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_centeredGen",
+      "note": "Invariance of unitary tangent under centering h -> h - <h> I."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_hasSupport",
+      "note": "Support condition for unitary tangent -i[h, rho]."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_herm",
+      "note": "Hermiticity of unitary tangent -i[h, rho]."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_trace_zero",
+      "note": "Zero trace of unitary tangent -i[h, rho]."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.circle_fourier_orthogonality",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (circle_fourier_orthogonality)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.coherentState_moments_and_qfi",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (coherentState_moments_and_qfi)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.contClassicalFisherInfo_nonneg",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (contClassicalFisherInfo_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_classicalFisherInfo_iid",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (cont_classicalFisherInfo_iid)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_classicalFisherInfo_prod_additive",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (cont_classicalFisherInfo_prod_additive)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_cramer_rao_n_replicas",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (cont_cramer_rao_n_replicas)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_cramer_rao_single",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (cont_cramer_rao_single)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.covariant_poincare_multiparameter_ur",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (covariant_poincare_multiparameter_ur)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.em_field_plane_wave_variance_eq198",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (em_field_plane_wave_variance_eq198)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.erratum_eq53_missing_inv_N",
+      "note": "Disjoint witness for confirmed typo erratum e001: Sec. 3.1 Eq. (53) omits 1/N in the N-sample unbiased estimator variance.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.erratum_eq66_missing_x_in_exponent",
+      "note": "Disjoint witness for confirmed typo erratum e002: Sec. 3.2 Eq. (66) omits integration variable x in e^{-i x (h - h')}.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.fockPhaseWavefn_inversion_and_parseval_eq139_150",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (fockPhaseWavefn_inversion_and_parseval_eq139_150)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.fockPhaseWavefn_shift",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (fockPhaseWavefn_shift)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.fock_global_optimality_symmetry_eq151_154",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (fock_global_optimality_symmetry_eq151_154)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_energy_symmetry_eq188_189",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (freeParticle_energy_symmetry_eq188_189)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_momentum_to_energy_isometry_eq167_169",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (freeParticle_momentum_to_energy_isometry_eq167_169)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_time_energy_ur_eq156_184",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (freeParticle_time_energy_ur_eq156_184)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_unitary_gauge_preserves_density_eq170_176",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (freeParticle_unitary_gauge_preserves_density_eq170_176)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.gaussianDensity_moments_and_saturation",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (gaussianDensity_moments_and_saturation)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.gaussian_wavepacket_saturation",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (gaussian_wavepacket_saturation)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.harmonic_oscillator_phase_number_ur_eq137",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (harmonic_oscillator_phase_number_ur_eq137)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.infdim_pure_quantum_cramer_rao",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (infdim_pure_quantum_cramer_rao)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.infdim_pure_state_qfi_eq26_29",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (infdim_pure_state_qfi_eq26_29)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integrable_mul_exp_neg_mul_sq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integrable_mul_exp_neg_mul_sq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integrable_sq_mul_exp_neg_mul_sq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integrable_sq_mul_exp_neg_mul_sq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integral_mul_exp_neg_mul_sq_zero",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integral_mul_exp_neg_mul_sq_zero)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integral_mul_sq_le_sq_mul_sq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integral_mul_sq_le_sq_mul_sq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integral_sq_mul_exp_neg_mul_sq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integral_sq_mul_exp_neg_mul_sq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.integrated_variance_split_eq49",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (integrated_variance_split_eq49)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.isLorentzMatrix_mul",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (isLorentzMatrix_mul)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.isLorentzMatrix_one",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (isLorentzMatrix_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.isLorentzMatrix_properties",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (isLorentzMatrix_properties)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentzBoostX_properties",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (lorentzBoostX_properties)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentzRotZ_properties",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (lorentzRotZ_properties)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentz_rotation_boost_spin_ur_eq206_208",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (lorentz_rotation_boost_spin_ur_eq206_208)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentz_rotation_contractions_and_ur_eq202_208",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (lorentz_rotation_contractions_and_ur_eq202_208)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.mandelstam_tamm_clock_and_anandan_aharonov_eq157_160",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (mandelstam_tamm_clock_and_anandan_aharonov_eq157_160)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.minkowskiInner_eq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (minkowskiInner_eq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.minkowskiMetric_det",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (minkowskiMetric_det)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.minkowskiMetric_sq",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (minkowskiMetric_sq)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.minkowskiMetric_symm",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (minkowskiMetric_symm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.multiparameter_cramer_rao_matrix",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (multiparameter_cramer_rao_matrix)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.periodic_fourier_inversion_and_parseval_eq75_76",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (periodic_fourier_inversion_and_parseval_eq75_76)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.periodic_fourier_orthogonality_eq70",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (periodic_fourier_orthogonality_eq70)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.poincare_lie_algebra_commutators",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (poincare_lie_algebra_commutators)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.pointwise_fisher_gap_identity",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (pointwise_fisher_gap_identity)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.polar_wavefunction_variance_split_eq49",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (polar_wavefunction_variance_split_eq49)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.position_momentum_uncertainty_eq84_101",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (position_momentum_uncertainty_eq84_101)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.real_posDef_det_le_of_le",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (real_posDef_det_le_of_le)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.real_posDef_inv",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (real_posDef_inv)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.real_posDef_inv_le_of_le",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (real_posDef_inv_le_of_le)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.real_posSemidef_cauchy_schwarz",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (real_posSemidef_cauchy_schwarz)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.real_trace_mul_posSemidef_nonneg",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (real_trace_mul_posSemidef_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sampleMean_unbiased_and_var",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (sampleMean_unbiased_and_var)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.shiftCovariant_mean_and_var",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (shiftCovariant_mean_and_var)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.spacetime_translation_invariant_interval_ur_eq195_197",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (spacetime_translation_invariant_interval_ur_eq195_197)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.spatialTranslate_hasDerivAt",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (spatialTranslate_hasDerivAt)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.squeezed_vacuum_identities_eq119_122",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (squeezed_vacuum_identities_eq119_122)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.squeezed_vacuum_optimal_quadrature_eq123_134",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (squeezed_vacuum_optimal_quadrature_eq123_134)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.susskind_glogower_inner_eq141",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (susskind_glogower_inner_eq141)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.susskind_glogower_nonunitary_and_gauge_eq147_148",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (susskind_glogower_nonunitary_and_gauge_eq147_148)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.time_state_halfline_kernel_eq179",
+      "note": "Secs. 3-5 continuous-spectrum nonrelativistic examples and Lorentz-invariant Poincare-group URs (time_state_halfline_kernel_eq179)."
+    }
+  ],
+  "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+  "venue": "Annals of Physics 247, 135-173 (1996); arXiv:quant-ph/9507004v1",
+  "year": "1996"
 }

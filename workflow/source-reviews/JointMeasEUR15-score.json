@@ -1,0 +1,208 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact fixed-dimension entropic steering, incompatibility, and key-rate inequalities without asymptotic scaling rates."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "Measurements and states are formulated abstractly as POVMs and density matrices without gate-level circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c005 are proved unconditionally from first principles in arbitrary finite dimension d, discharging all prior external EUR/QKD/Werner gaps; confirmed errata e001-e004 are documented via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.berta_quantum_memory_eur_rankOne": {
+              "coverage": "full",
+              "note": "Unconditional rank-1 Berta quantum-memory EUR."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Eq. (6) entropic steering directly from Krishna-Parthasarathy EUR."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.krishna_parthasarathy_povm_eur": {
+              "coverage": "full",
+              "note": "Unconditional d-dim Krishna-Parthasarathy POVM EUR."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur": {
+              "coverage": "full",
+              "note": "Sharp qubit Pauli X/Z EUR H_2(X)+H_2(Z) >= 1."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff": {
+              "coverage": "full",
+              "note": "Busch-Stano iff threshold eta <= 1/sqrt(2)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq": {
+              "coverage": "full",
+              "note": "Exact singlet conditional entropy sum 2 h_2((1+eta)/2)."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range": {
+              "coverage": "full",
+              "note": "Singlet steering inequality across 0 <= eta <= 1/sqrt(2)."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_violation_iff": {
+              "coverage": "full",
+              "note": "Exact singlet steering violation iff eta > eta_s."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_measured_key_rate_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional measured Berta QKD key-rate lower bound."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional nonpositivity of Berta key-rate bound under joint measurability."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.tripartite_mixed_vonNeumann_eur": {
+              "coverage": "full",
+              "note": "Unconditional tripartite mixed-state von Neumann EUR."
+            }
+          },
+          "extent": "full"
+        },
+        "c005": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.etaS_bounds_tight": {
+              "coverage": "full",
+              "note": "Tight rational bounds 46/59 < eta_s < 39/50 (0.779 < eta_s < 0.781)."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.isotropic_entropic_steering_violation_iff": {
+              "coverage": "full",
+              "note": "Arbitrary d-dim two-qudit isotropic MUB steering threshold etaIso d."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_linearSteering_violation_iff": {
+              "coverage": "full",
+              "note": "Endnote [28] linear steering violation characterization."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_entropic_steering_violation_iff": {
+              "coverage": "full",
+              "note": "Exact two-qubit Werner steering violation iff eta * p > eta_s."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_xyz_entropic_steering_violation_iff": {
+              "coverage": "full",
+              "note": "Exact 3-Pauli {X,Y,Z} Werner steering threshold eta_s3."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional general d-dim Krishna-Parthasarathy POVM EUR, rank-1 Berta quantum-memory EUR, Eq. (6) entropic steering, two-qubit singlet & Busch-Stano threshold, tripartite von Neumann EUR & Devetak-Winter QKD vanishing, and complete Werner / 3-Pauli / d-dim isotropic MUB / linear steering thresholds."
+    },
+    "resource": {
+      "boundary": "Proves the tripartite von Neumann EUR, Devetak-Winter key-rate formula, finite-key smooth QKD rate bound, unconditional nonpositivity under joint measurability, and positive key rate for Werner states above eta_s.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_quantum_key_rate_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Devetak-Winter + tripartite EUR QKD key-rate bound."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_finite_key_smooth_rate_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional finite-key smooth QKD secret-key-rate bound."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional nonpositivity of QKD key-rate bound under joint measurability."
+            },
+            "QatlibQuantumInformation.Papers.JointMeasEUR15.werner_qkd_key_rate_pos_of_gt_etaS": {
+              "coverage": "full",
+              "note": "Positive QKD key rate for Werner states with eta * p > eta_s."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Unconditional asymptotic Devetak-Winter and finite-key smooth QKD secret-key-rate lower bounds, vanishing under joint measurability and strict positivity above eta_s (Sec. III.B)."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II-III Eqs. (3)-(6) assert general d-dim Krishna-Parthasarathy POVM EUR, rank-1 Berta quantum-memory EUR, and Eq. (6) entropic steering under joint measurability."
+      },
+      "c002": {
+        "math": "Sec. III.A Eqs. (7)-(8) assert sharp qubit Pauli X/Z EUR H_2(X)+H_2(Z) >= 1 and Busch-Stano iff eta <= 1/sqrt(2)."
+      },
+      "c003": {
+        "math": "Sec. III.A Eqs. (9)-(11) assert exact singlet probabilities, conditional entropy sum 2 h_2((1+eta)/2), and steering compliance throughout 0 <= eta <= 1/sqrt(2)."
+      },
+      "c004": {
+        "math": "Sec. III.B Eqs. (12)-(15) combine tripartite von Neumann EUR and Devetak-Winter to obtain K >= c - (H(X|X') + H(Z|Z')) <= 0 under joint measurability.",
+        "resource": "Sec. III.B asserts asymptotic Devetak-Winter and finite-key smooth QKD secret-key-rate lower bounds (positive for Werner states above eta_s, nonpositive under joint measurability)."
+      },
+      "c005": {
+        "math": "Sec. III.A & Endnote [28] assert two-qubit Werner threshold eta*p > eta_s (approx 0.78), linear steering violation, 3-Pauli {X,Y,Z} threshold eta_s3, and d-dim isotropic/MUB steering thresholds."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e001",
+          "e002",
+          "e003",
+          "e004"
+        ],
+        "test": "Verified unconditional general d-dim Krishna-Parthasarathy POVM EUR, rank-1 Berta quantum-memory EUR, and unconditional Eq. (6) steering; confirmed Eq. (3) trace-norm typo e001, Endnote [27] missing weight typo e002, Eq. (4) general-POVM boundary e003, and p. 3 -2 log_2 C <= log_2 d boundary e004."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified unconditional single-qubit Maassen-Uffink EUR and Busch-Stano iff threshold eta <= 1/sqrt(2)."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified exact singlet joint probabilities, conditional entropy sum 2 h_2((1+eta)/2), steering compliance in [0, 1/sqrt(2)], and steering-violation iff."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified unconditional tripartite von Neumann EUR, Devetak-Winter, measured Berta key-rate lower bound, smooth finite-key QKD rate bound, nonpositivity under joint measurability, and positivity for Werner states above eta_s."
+      },
+      "c005": {
+        "errata": [],
+        "test": "Verified exact two-qubit Werner threshold 46/59 < eta_s < 39/50 (0.779 < eta_s < 0.781), Endnote [28] linear steering, 3-Pauli threshold 28/43 < eta_s3 < 15/23, and arbitrary d-dim isotropic/MUB threshold etaIso d."
+      }
+    },
+    "contributions": {
+      "Sec. III, Eq. (6), p. 2": [
+        "c001"
+      ],
+      "Sec. III.A & Endnote [28], pp. 3, 6": [
+        "c005"
+      ],
+      "Sec. III.A, Eqs. (7)–(8), p. 2": [
+        "c002"
+      ],
+      "Sec. III.A, Eqs. (9)–(11), pp. 2–3": [
+        "c003"
+      ],
+      "Sec. III.B, Eqs. (12)–(15), p. 3": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "paper_id": "JointMeasEUR15",
+  "source_sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c"
+}

@@ -1,0 +1,55 @@
+{
+  "paper_id": "BiasedEUR23",
+  "source_sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96",
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "scope": "paper",
+  "paper_rank": "A",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A"
+      },
+      "errata": [
+        "e001",
+        "e002",
+        "e005"
+      ]
+    },
+    "c004": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "asymptotic": "A",
+        "resource": "A"
+      },
+      "errata": [
+        "e003",
+        "e004"
+      ]
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c001",
+    "c002",
+    "c003",
+    "c004"
+  ],
+  "passed": true
+}

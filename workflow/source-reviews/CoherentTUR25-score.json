@@ -1,0 +1,202 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "Proves formal Filter.Tendsto asymptotics across T -> infty, tau -> 0+, R -> infty, R -> 0+, Sigma -> 0+, and Sigma -> infty directly on the continuous-time coherent Lindblad path measure.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_large_deviation_R_zero": {
+              "coverage": "full",
+              "note": "Large-deviation R -> 0+ scaling of Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_near_equilibrium_R_atTop": {
+              "coverage": "full",
+              "note": "Near-equilibrium R -> infty scaling of Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_large_sigma": {
+              "coverage": "full",
+              "note": "Large-Sigma asymptotics of hyperbolic vs exponential TUR."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_small_sigma": {
+              "coverage": "full",
+              "note": "Small-Sigma tightening of hyperbolic vs exponential TUR."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_barato_seifert_asymptotic": {
+              "coverage": "full",
+              "note": "T -> infty steady-state Barato-Seifert TUR limit."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_kur_asymptotic": {
+              "coverage": "full",
+              "note": "T -> infty steady-state coherent KUR limit."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_short_time_tur": {
+              "coverage": "full",
+              "note": "Short-time tau -> 0+ steady-state coherent TUR limit."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Formal Filter.Tendsto T -> infty steady-state KUR & Barato-Seifert TUR limits, short-time tau -> 0+ steady-state TUR limit, and near-equilibrium / large-deviation scaling limits of Eq. (27) and hyperbolic vs exponential TUR bounds (Sec. III)."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper studies continuous-measurement Lindblad master equations and thermodynamic uncertainty relations without gate-level quantum circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles on the exact continuous-time quantum-jump path measure (discharging all prior path-measure and classical TUR gaps); confirmed errata e001-e002 are recorded via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm": {
+              "coverage": "full",
+              "note": "Eq. (7) operator-exponential commutation."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor": {
+              "coverage": "full",
+              "note": "App. C Eq. (C1) effective no-jump propagator factorization."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_activity_and_entropyProduction_eq": {
+              "coverage": "full",
+              "note": "Exact CIC equality of dynamical activity and total entropy production."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_contExpect_and_var_eq": {
+              "coverage": "full",
+              "note": "Exact CIC equality of continuous-time counting expectations and variances."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_state_unitary_conjugation": {
+              "coverage": "full",
+              "note": "Continuous-time Lindblad unitary conjugation rho_coh(t) = U(t) rho_inc(t) U(t)^dag."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_vonNeumannEntropy_eq": {
+              "coverage": "full",
+              "note": "Unconditional von Neumann entropy invariance for all PSD rho_0."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_coh_hasSum_cohState": {
+              "coverage": "full",
+              "note": "Exact Dyson series convergence on the K-simplex path measure."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.barato_seifert_markov_and_cic_transfer": {
+              "coverage": "full",
+              "note": "First-principles Barato-Seifert quadratic TUR with unconditional CIC transfer."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq12_coherent_finite_time_activity_tur": {
+              "coverage": "full",
+              "note": "First-principles finite-time coherent KUR Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq14_coherent_steady_state_kur": {
+              "coverage": "full",
+              "note": "First-principles steady-state coherent KUR Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq20_kl_eq_incEntropyProduction": {
+              "coverage": "full",
+              "note": "Exact path-measure KL = total entropy production Eq. (20)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq24_and_eq27_coherent_transient_tur": {
+              "coverage": "full",
+              "note": "First-principles transient coherent TUR Eq. (24) & Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq26_and_eq27_coherent_steady_state_tur": {
+              "coverage": "full",
+              "note": "First-principles steady-state hyperbolic/exponential coherent TUR Eq. (26) & Eq. (27)."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.sixChannel_reversible_cic_ldb_and_eqS88": {
+              "coverage": "full",
+              "note": "6-channel reversible coherent model CIC, LDB & coherence EP decomposition (SM Eqs. S82-S88)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29": {
+              "coverage": "full",
+              "note": "3-level CIC & Eq. (29) coherent jump rate."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_steady_state_exact_and_coherence_tightening": {
+              "coverage": "full",
+              "note": "Exact analytic 3-level steady state (SM Eqs. S74-S81) & strict coherence KUR tightening."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete continuous-time path-measure proof of Nishiyama and Hasegawa (2025): algebraic CIC (c001), continuous-time Lindblad ODE, K-simplex Dyson path measure, von Neumann entropy invariance & counting-observable CIC (c002), first-principles derivations of all KURs, hyperbolic/exponential/Barato-Seifert TURs & Eq. (27) transferred via CIC (c003), and exact analytic 3-level & 6-channel models (c004)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II Eqs. (6)-(8) & App. C Eq. (C1) prove L_m U(t) = exp(-i omega_m t) U(t) L_m, [H, L_m^dag L_m] = 0, [H, D] = 0, and exp(-i H_eff t) = U(t) exp(-D t/2)."
+      },
+      "c002": {
+        "math": "Sec. II Eqs. (9)-(11), (16)-(17) prove continuous-time Lindblad unitary conjugation, K-simplex path-measure CIC equivalence, Dyson series convergence, von Neumann entropy invariance, and identical counting moments, activity, and entropy production."
+      },
+      "c003": {
+        "asymptotic": "Sec. III establishes T -> infty steady-state KUR/Barato-Seifert TUR limits, short-time tau -> 0+ TUR limit, and near-equilibrium / large-deviation scaling of Eq. (27) and hyperbolic vs exponential TUR bounds.",
+        "math": "Sec. III Eqs. (12)-(14), (20)-(27) & SM Eqs. (S27)-(S55) derive finite-time/steady-state/short-time KURs, transient/steady-state hyperbolic & exponential TURs, Barato-Seifert quadratic TUR, and Eq. (27) without quantum corrections via CIC."
+      },
+      "c004": {
+        "math": "Sec. IV Eqs. (28)-(29) & SM Eqs. (S74)-(S88) verify CIC and exact analytic steady states for the 3-level coherent model (with strict coherence KUR tightening) and the 6-channel reversible coherent model."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified Eq. (7), [H, L_m^dag L_m] = 0, [H, D] = 0, and App. C Eq. (C1) unconditionally."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified continuous-time Lindblad ODEs, rho_coh(t) = U(t) rho_inc(t) U(t)^dag, unconditional von Neumann entropy preservation for all PSD rho_0, K-simplex path measure, Dyson series convergence, and exact continuous-time CIC equivalence."
+      },
+      "c003": {
+        "errata": [
+          "e001",
+          "e002"
+        ],
+        "test": "Derived all KURs, KL = EP, transient/steady-state hyperbolic & exponential TURs, Barato-Seifert TUR, Eq. (27), and T -> infty / tau -> 0+ / R / Sigma asymptotics from first principles; confirmed SM Eq. (S56) missing theta typo e001 and Main p. 4 diffusive steady-state gamma = 2 boundary e002."
+      },
+      "c004": {
+        "errata": [],
+        "test": "Verified exact 3-level steady state (Tr=1, PSD, Lindbladian=0, Re(rho_12)>0, strict KUR tightening) and 6-channel reversible model (CIC, LDB, coherence EP decomposition)."
+      }
+    },
+    "contributions": {
+      "Sec. II, Eqs. (6)-(8) & Appendix C Eq. (C1), pp. 2-3, 8": [
+        "c001"
+      ],
+      "Sec. II, Eqs. (9)-(11), (16)-(17), pp. 2-3": [
+        "c002"
+      ],
+      "Sec. III, Eqs. (20)-(27), pp. 4-5": [
+        "c003"
+      ],
+      "Sec. IV, Eqs. (28)-(29) & Fig. 2, pp. 5-6": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "paper_id": "CoherentTUR25",
+  "source_sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c"
+}

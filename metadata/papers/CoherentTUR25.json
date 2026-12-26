@@ -1,221 +1,1521 @@
 {
-  "id": "CoherentTUR25",
-  "cite_key": "CoherentTUR25",
-  "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
+  "arxiv_id": "2505.09973",
   "authors": [
     "Tomohiro Nishiyama",
     "Yoshihiko Hasegawa"
   ],
-  "year": "2025",
-  "arxiv_id": "2505.09973",
-  "venue": "arXiv preprint arXiv:2505.09973v3",
-  "summary": "Introduces the coherent-incoherent correspondence (CIC) for continuous-measurement Lindblad dynamics satisfying [L_m, H] = omega_m L_m. Proves unconditionally the operator-exponential commutation law L_m U(t) = exp(-i omega_m t) U(t) L_m (Eq. 7), commutativity [H, L_m^dag L_m] = 0 and [H, D] = 0, exact effective no-jump propagator factorization exp(-i H_eff t) = U(t) exp(-D t/2) (Appendix C Eq. C1), trajectory-operator phase relation V_coh = exp(-i Phi) U(T) V_inc, exact identity of trajectory probabilities and all trajectory-observable moments between coherent and incoherent dynamics (Eqs. 9-10), identity of instantaneous jump-channel rates, dynamical activity, and environmental entropy flux (Eqs. 11, 16-17), the hyperbolic entropy-production lower bound (Eq. 27), and the 3-level coherent-jump model verification (Eqs. 28-29).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2505.09973v3",
-    "version": "v3",
-    "sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c"
-  },
+  "cite_key": "CoherentTUR25",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. II, Eqs. (6)-(8) & Appendix C Eq. (C1), pp. 2-3, 8",
-      "statement": "Under the eigenoperator condition [L_m, H] = omega_m L_m for Hermitian H and real omega_m, each jump operator satisfies L_m U(t) = exp(-i omega_m t) U(t) L_m (Eq. 7), [H, L_m^dag L_m] = 0, [H, D] = 0 where D = sum_m L_m^dag L_m, and the effective no-jump propagator factorizes exactly as exp(-i H_eff t) = U(t) exp(-D t / 2) (Eq. C1).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "Under the eigenoperator condition [L_m, H] = omega_m L_m for Hermitian H and real omega_m, each jump operator satisfies L_m U(t) = exp(-i omega_m t) U(t) L_m (Eq. 7), [H, L_m^dag L_m] = 0, [H, D] = 0 where D = sum_m L_m^dag L_m, and the effective no-jump propagator factorizes exactly as exp(-i H_eff t) = U(t) exp(-D t / 2) (Eq. C1)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. II, Eqs. (9)-(11), (16)-(17), pp. 2-3",
-      "statement": "For any finite jump trajectory, the coherent Kraus trajectory operator differs from the incoherent trajectory operator by a scalar phase factor times U(T), so every trajectory probability, every counting-observable moment, every jump-channel rate Tr(L_m rho(t) L_m^dag), the instantaneous dynamical activity, and the environmental entropy flux coincide identically between the coherent and incoherent systems.",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For any finite jump trajectory, the coherent Kraus trajectory operator differs from the incoherent trajectory operator by a scalar phase factor times U(T), so every trajectory probability, every counting-observable moment, every jump-channel rate Tr(L_m rho(t) L_m^dag), the instantaneous dynamical activity, and the environmental entropy flux coincide identically between the coherent and incoherent systems."
     },
     {
-      "id": "c003",
-      "locator": "Sec. III, Eqs. (20)-(27), pp. 4-5",
-      "statement": "Transferring classical finite-time and steady-state TURs via CIC yields quantum TURs without quantum correction terms, and inverting the hyperbolic TUR Var(N)/<N>^2 >= 1/sinh^2(y) with S_ep/2 = y tanh(y) yields the current-only entropy-production lower bound S_ep >= (2 / sqrt(R + 1)) arsinh(1 / sqrt(R)) (Eq. 27).",
       "aspects": [
         "math",
         "asymptotic"
-      ]
+      ],
+      "id": "c003",
+      "locator": "Sec. III, Eqs. (20)-(27), pp. 4-5",
+      "statement": "Transferring classical finite-time and steady-state TURs via CIC yields quantum TURs without quantum correction terms, and inverting the hyperbolic TUR Var(N)/<N>^2 >= 1/sinh^2(y) with S_ep/2 = y tanh(y) yields the current-only entropy-production lower bound S_ep >= (2 / sqrt(R + 1)) arsinh(1 / sqrt(R)) (Eq. 27)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c004",
       "locator": "Sec. IV, Eqs. (28)-(29) & Fig. 2, pp. 5-6",
-      "statement": "In the 3-level quantum thermal machine with coherent jump operator L_1 = sqrt(gamma_1)(|0><1| + |0><2|) and diagonal Hamiltonian H = diag(0, omega_E, omega_E), all four jump operators satisfy the CIC condition with omega_1 = omega_3 = omega_4 = omega_E and omega_2 = -omega_E, and the coherent jump rate depends explicitly on the off-diagonal coherence Re(rho_{12}) (Eq. 29).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "In the 3-level quantum thermal machine with coherent jump operator L_1 = sqrt(gamma_1)(|0><1| + |0><2|) and diagonal Hamiltonian H = diag(0, omega_E, omega_E), all four jump operators satisfy the CIC condition with omega_1 = omega_3 = omega_4 = omega_E and omega_2 = -omega_E, and the coherent jump rate depends explicitly on the off-diagonal coherence Re(rho_{12}) (Eq. 29)."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves Eq. (7) operator-exponential commutation law L_m U(t) = exp(-i omega_m t) U(t) L_m via power-series uniqueness."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves [H, L_m^dag L_m] = 0 from [L_m, H] = omega_m L_m and Hermiticity of H."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves [H, D] = 0 for the total decay operator D = sum_m L_m^dag L_m."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
-      "claims": [
-        "c001"
-      ],
-      "note": "Proves Appendix C Eq. (C1) factorization exp(-i H_eff t) = U(t) exp(-D t / 2)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves by induction on finite jump lists that V_coh = exp(-i Phi) U(T) V_inc."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves identical trajectory probabilities and identical expectation values of all trajectory observables (Eqs. 9-10)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves identical jump-channel rates, dynamical activity, and environmental entropy flux (Eqs. 11, 16-17)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves the closed-form hyperbolic entropy-production lower bound Eq. (27)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
-      "claims": [
-        "c004"
-      ],
-      "note": "Verifies the CIC eigenoperator conditions and exact coherent jump rates (Eq. 29) for the 3-level model."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_isUnitary",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Proves unitarity U(t)^dag U(t) = 1 of the matrix-exponential propagator."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_mul",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Proves semigroup composition U(t1) U(t2) = U(t1 + t2)."
-    }
-  ],
-  "supplemental_results": [
-    {
-      "id": "s001",
-      "statement": "Unitarity and semigroup composition properties of the finite-dimensional matrix-exponential propagator U(t) = exp(-i H t).",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
-  "errata": [],
-  "relations": [],
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
-    "note": "Unconditionally proves the finite-dimensional coherent-incoherent correspondence (Eq. 7, Eq. C1, trajectory-operator phase relation, exact equality of trajectory probabilities, observable moments, jump rates, dynamical activity, and entropy flux), the Eq. (27) hyperbolic entropy-production lower bound, and the 3-level coherent-jump model verification (Eq. 29). Continuous-time path-measure stochastic calculus and numerical steady-state simulations in Sec. IV are outside the formalization."
-  },
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "Coherent-incoherent correspondence for Lindblad dynamics under [L_m, H] = omega_m L_m (Eqs. 7, 9-11, 16-17, C1), transferred quantum TURs and Eq. (27) entropy-production bound, and the 3-level coherent-jump model (Eq. 29).",
-      "boundary": "Unconditionally proves all algebraic and matrix-exponential CIC theorems in finite dimension, Eq. (27) inversion, and the 3-level model CIC/jump-rate identities. Continuous-time quantum-jump measure-theoretic integration, classical Cramer-Rao/large-deviation derivations of the underlying classical TURs (Eqs. 20-26), and numerical steady-state plots are not formalized.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux",
-          "coverage": "full",
-          "note": "Exact equality of jump rates, dynamical activity, and entropy flux (Eqs. 11, 16-17)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation",
-          "coverage": "full",
-          "note": "Exact inductive trajectory-operator phase relation."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments",
-          "coverage": "full",
-          "note": "Exact equality of trajectory probabilities and observable moments (Eqs. 9-10)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL",
-          "coverage": "full",
-          "note": "Exact commutation [H, L_m^dag L_m] = 0."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp",
-          "coverage": "full",
-          "note": "Exact commutation [H, D] = 0."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
-          "coverage": "partial_support",
-          "note": "Proves exact algebraic inversion Eq. (27); underlying classical TUR derivations (Eqs. 20-26) are not re-proved."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
-          "coverage": "full",
-          "note": "Unconditional matrix-exponential proof of Eq. (7)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
-          "coverage": "full",
-          "note": "Exact Appendix C Eq. (C1) factorization."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
-          "coverage": "full",
-          "note": "Verifies all CIC conditions and Eq. (29) jump rates; numerical plots in Fig. 2 are outside scope."
-        }
-      ]
-    },
     "asymptotic": {
-      "rank": "C",
-      "target": "Long-time steady-state TUR limits and large-deviation scaling in Sec. III.",
-      "boundary": "Only the exact algebraic inversion Eq. (27) is formalized; steady-state T -> infinity large-deviation limits are not formalized.",
+      "boundary": "Proves formal Filter.Tendsto asymptotics across T -> infty, tau -> 0+, R -> infty, R -> 0+, Sigma -> 0+, and Sigma -> infty directly on the continuous-time coherent Lindblad path measure.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
-          "coverage": "partial_support",
-          "note": "Exact finite-time/steady-state inversion inequality Eq. (27)."
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_large_deviation_R_zero",
+          "note": "Large-deviation R -> 0+ scaling of Eq. (27)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_near_equilibrium_R_atTop",
+          "note": "Near-equilibrium R -> infty scaling of Eq. (27)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_large_sigma",
+          "note": "Large-Sigma asymptotics of hyperbolic vs exponential TUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_small_sigma",
+          "note": "Small-Sigma tightening of hyperbolic vs exponential TUR."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_barato_seifert_asymptotic",
+          "note": "T -> infty steady-state Barato-Seifert TUR limit."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_kur_asymptotic",
+          "note": "T -> infty steady-state coherent KUR limit."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_short_time_tur",
+          "note": "Short-time tau -> 0+ steady-state coherent TUR limit."
         }
-      ]
+      ],
+      "rank": "A",
+      "target": "Formal Filter.Tendsto T -> infty steady-state KUR & Barato-Seifert TUR limits, short-time tau -> 0+ steady-state TUR limit, and near-equilibrium / large-deviation scaling limits of Eq. (27) and hyperbolic vs exponential TUR bounds (Sec. III)."
     },
     "circuit": {
       "rank": "not_applicable",
       "reason": "The paper studies continuous-measurement Lindblad master equations and thermodynamic uncertainty relations without gate-level quantum circuits."
     },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved unconditionally from first principles on the exact continuous-time quantum-jump path measure (discharging all prior path-measure and classical TUR gaps); confirmed errata e001-e002 are recorded via strictly disjoint witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.barato_seifert_markov_and_cic_transfer",
+          "note": "First-principles Barato-Seifert quadratic TUR with unconditional CIC transfer."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_activity_and_entropyProduction_eq",
+          "note": "Exact CIC equality of dynamical activity and total entropy production."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_contExpect_and_var_eq",
+          "note": "Exact CIC equality of continuous-time counting expectations and variances."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_state_unitary_conjugation",
+          "note": "Continuous-time Lindblad unitary conjugation rho_coh(t) = U(t) rho_inc(t) U(t)^dag."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_vonNeumannEntropy_eq",
+          "note": "Unconditional von Neumann entropy invariance for all PSD rho_0."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_coh_hasSum_cohState",
+          "note": "Exact Dyson series convergence on the K-simplex path measure."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq12_coherent_finite_time_activity_tur",
+          "note": "First-principles finite-time coherent KUR Eq. (12)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq14_coherent_steady_state_kur",
+          "note": "First-principles steady-state coherent KUR Eq. (14)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq20_kl_eq_incEntropyProduction",
+          "note": "Exact path-measure KL = total entropy production Eq. (20)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq24_and_eq27_coherent_transient_tur",
+          "note": "First-principles transient coherent TUR Eq. (24) & Eq. (27)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq26_and_eq27_coherent_steady_state_tur",
+          "note": "First-principles steady-state hyperbolic/exponential coherent TUR Eq. (26) & Eq. (27)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
+          "note": "Eq. (7) operator-exponential commutation."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
+          "note": "App. C Eq. (C1) effective no-jump propagator factorization."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.sixChannel_reversible_cic_ldb_and_eqS88",
+          "note": "6-channel reversible coherent model CIC, LDB & coherence EP decomposition (SM Eqs. S82-S88)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
+          "note": "3-level CIC & Eq. (29) coherent jump rate."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_steady_state_exact_and_coherence_tightening",
+          "note": "Exact analytic 3-level steady state (SM Eqs. S74-S81) & strict coherence KUR tightening."
+        }
+      ],
+      "rank": "A",
+      "target": "Complete continuous-time path-measure proof of Nishiyama and Hasegawa (2025): algebraic CIC (c001), continuous-time Lindblad ODE, K-simplex Dyson path measure, von Neumann entropy invariance & counting-observable CIC (c002), first-principles derivations of all KURs, hyperbolic/exponential/Barato-Seifert TURs & Eq. (27) transferred via CIC (c003), and exact analytic 3-level & 6-channel models (c004)."
+    },
     "resource": {
       "rank": "not_applicable",
       "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
     }
-  }
+  },
+  "coverage_review": {
+    "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+    "status": "reviewed"
+  },
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_eqS56_missing_theta_doubles_integral showing the printed integral equals exactly twice the claimed RHS and violates <= sigma tau at sigma tau = 1/10, M = 1, V = 20; restoring theta recovers Eq. (27) exactly.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/CoherentTUR25/PathMeasureAndClassicalTURTransfer.lean",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.erratum_eqS56_missing_theta_doubles_integral"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2505.09973v3"
+        ],
+        "locator": "Supplemental Material, Eq. (S56), SM p. 8 (PDF p. 17)"
+      },
+      "summary": "Supplemental Material Eq. (S56) (SM p. 8 / PDF p. 17) omits the factor theta in the integrand numerator of int_0^1 (4 E[J]^2)/(Var[J] + 4 theta(1-theta) E[J]^2) dtheta, doubling the integral to (4/sqrt(R+1)) arsinh(1/sqrt(R)) and violating <= sigma tau."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_eq24_steady_state_gamma_eq_two proving gamma(tau) = 2 != 1 in diffusive steady state (and gamma(tau) >= 1 generally with equality iff ballistic scaling V1 = V12 = V2/4). Eq. (26) itself holds unconditionally directly from Eqs. (S49)-(S50) (eq26_and_eq27_coherent_steady_state_tur).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "boundary",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/CoherentTUR25/PathMeasureAndClassicalTURTransfer.lean",
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.erratum_eq24_steady_state_gamma_eq_two"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2505.09973v3"
+        ],
+        "locator": "Sec. III, p. 4 immediately above Eq. (26)"
+      },
+      "summary": "Main text p. 4 prose immediately above Eq. (26) asserts that Eq. (24) reduces to Eq. (26) under the steady-state condition (implicitly gamma(tau) = 1), whereas Eq. (25)'s gamma(tau) evaluates to 2 != 1 for any steady-state diffusive current with Var[J(t)] = D t."
+    }
+  ],
+  "id": "CoherentTUR25",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c",
+    "url": "https://arxiv.org/abs/2505.09973v3",
+    "version": "v3"
+  },
+  "summary": "Complete unconditional first-principles formalization of Nishiyama and Hasegawa, Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach (arXiv:2505.09973v3): operator-exponential CIC commutation & Appendix C factorization (c001), full continuous-time Lindblad master equation, unitary conjugation rho_coh(t) = U(t) rho_inc(t) U(t)^dagger, unconditional von Neumann entropy invariance for all PSD rho_0, K-simplex Lebesgue path measure, Dyson series convergence, complete positivity, and continuous-time counting-observable & entropy-production CIC equivalence (c002), first-principles derivations of all finite-time/differential/steady-state/short-time KURs (Eqs. 12-14, S27-S38), KL = entropy production, second law, transient/steady-state hyperbolic & exponential TURs (Eqs. 20-27, S43-S55), Barato-Seifert quadratic TUR with unconditional CIC transfer, and formal Filter.Tendsto T -> infty, tau -> 0+, near-equilibrium, and large-deviation asymptotics (c003), plus exact analytic 3-level steady state (SM Eqs. S74-S81) and 6-channel reversible model (SM Eqs. S82-S88) (c004), together with two confirmed source errata (e001-e002).",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Unitarity and semigroup composition properties of the finite-dimensional matrix-exponential propagator U(t) = exp(-i H t)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint witness for confirmed typo erratum e001: SM Eq. (S56) omits theta in the integrand numerator, doubling the integral."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Disjoint witness for confirmed boundary erratum e002: Main p. 4 claims Eq. (24) reduces to Eq. (26) in steady state, whereas diffusive steady-state currents give gamma(tau) = 2 != 1."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
+      "note": "Proves Eq. (7) operator-exponential commutation law L_m U(t) = exp(-i omega_m t) U(t) L_m via power-series uniqueness."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL",
+      "note": "Proves [H, L_m^dag L_m] = 0 from [L_m, H] = omega_m L_m and Hermiticity of H."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp",
+      "note": "Proves [H, D] = 0 for the total decay operator D = sum_m L_m^dag L_m."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
+      "note": "Proves Appendix C Eq. (C1) factorization exp(-i H_eff t) = U(t) exp(-D t / 2)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation",
+      "note": "Proves by induction on finite jump lists that V_coh = exp(-i Phi) U(T) V_inc."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments",
+      "note": "Proves identical trajectory probabilities and identical expectation values of all trajectory observables (Eqs. 9-10)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux",
+      "note": "Proves identical jump-channel rates, dynamical activity, and environmental entropy flux (Eqs. 11, 16-17)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
+      "note": "Proves the closed-form hyperbolic entropy-production lower bound Eq. (27)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
+      "note": "Verifies the CIC eigenoperator conditions and exact coherent jump rates (Eq. 29) for the 3-level model."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_isUnitary",
+      "note": "Proves unitarity U(t)^dag U(t) = 1 of the matrix-exponential propagator.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_mul",
+      "note": "Proves semigroup composition U(t1) U(t2) = U(t1 + t2).",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.arccos_le_two_sqrt_div",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (arccos_le_two_sqrt_div)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.barato_seifert_markov_and_cic_transfer",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (barato_seifert_markov_and_cic_transfer)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.buresAngle_triangle",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (buresAngle_triangle)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.bwdSectorProb_nonneg",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (bwdSectorProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_activity_and_entropyProduction_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_activity_and_entropyProduction_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_contExpect_and_var_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_contExpect_and_var_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_contTrajOpDensity_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_contTrajOpDensity_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_contTrajProb_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_contTrajProb_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_sectorOp_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_sectorOp_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_sectorProb_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_sectorProb_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_state_unitary_conjugation",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_state_unitary_conjugation)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_vonNeumannEntropy_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cic_vonNeumannEntropy_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohExpect_countingObs_and_activity_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohExpect_countingObs_and_activity_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohLindbladianMat_mulVec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohLindbladianMat_mulVec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohState_add",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohState_add)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohState_posSemidef",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohState_posSemidef)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohState_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohState_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohTrajOpCont_snoc",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohTrajOpCont_snoc)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohTrajOpCont_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohTrajOpCont_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohTrajOp_append_singleton",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohTrajOp_append_singleton)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cohTrajProb_nonneg",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (cohTrajProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.contTraj_total_prob_eq_one",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (contTraj_total_prob_eq_one)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuousOn_incExpect_of_poly_bound",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (continuousOn_incExpect_of_poly_bound)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuousOn_matSetIntegral_twoSided",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuousOn_matSetIntegral_twoSided)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuousOn_twoSidedSectorOp_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuousOn_twoSidedSectorOp_entry)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_bwdPathDensity",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (continuous_bwdPathDensity)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_fwdPathDensity",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (continuous_fwdPathDensity)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_incTrajOpCont_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_incTrajOpCont_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_incTrajOpCont_joint",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_incTrajOpCont_joint)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_incTrajOpDensity_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_incTrajOpDensity_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_incTrajProb",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_incTrajProb)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_noJumpProp_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_noJumpProp_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.continuous_twoSidedTrajOpDensity_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (continuous_twoSidedTrajOpDensity_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.countingObs_one_eq_totalJumpObs",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (countingObs_one_eq_totalJumpObs)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.csch_sq_hInv_ge_exp_bound",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (csch_sq_hInv_ge_exp_bound)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.decayOp_isHermitian",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (decayOp_isHermitian)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_coh_hasSum_cohState",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (dyson_coh_hasSum_cohState)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_genTwoSided_hasSum",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (dyson_genTwoSided_hasSum)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_inc_hasSum_incState",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (dyson_inc_hasSum_incState)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.dyson_twoSided_hasSum_and_bound",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (dyson_twoSided_hasSum_and_bound)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq12_coherent_finite_time_activity_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq12_coherent_finite_time_activity_tur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq13_coherent_differential_kur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq13_coherent_differential_kur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq14_coherent_steady_state_kur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq14_coherent_steady_state_kur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq20_kl_eq_incEntropyProduction",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq20_kl_eq_incEntropyProduction)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq21_eq22_eq23_cic_fwd_bwd_moments",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq21_eq22_eq23_cic_fwd_bwd_moments)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq24_and_eq27_coherent_transient_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq24_and_eq27_coherent_transient_tur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq26_and_eq27_coherent_steady_state_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eq26_and_eq27_coherent_steady_state_tur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS27_noJump_prob_lower_bound",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS27_noJump_prob_lower_bound)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS29_petrov_inequality",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS29_petrov_inequality)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS30_and_eqS31_coherent_moment_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS30_and_eqS31_coherent_moment_tur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS31_coherent_short_time_kur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS31_coherent_short_time_kur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS36_buresAngle_le_integral",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS36_buresAngle_le_integral)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS37_twoSidedOverlap_le_bhattacharyya",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS37_twoSidedOverlap_le_bhattacharyya)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS38_bhattacharyya_mean_var_bound",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS38_bhattacharyya_mean_var_bound)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS43_detailed_fluctuation_ratio",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS43_detailed_fluctuation_ratio)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS49_kl_variance_lower_bound",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS49_kl_variance_lower_bound)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS51_exact_integral",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS51_exact_integral)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS53_iff_hyperbolic_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS53_iff_hyperbolic_tur)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqS55_arctanh_eq_arsinh",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (eqS55_arctanh_eq_arsinh)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.erratum_eq24_steady_state_gamma_eq_two",
+      "note": "Disjoint witness for confirmed boundary erratum e002: Main p. 4 above Eq. (26) asserts Eq. (24) reduces to Eq. (26) in steady state, whereas diffusive steady-state currents yield gamma(tau) = 2 != 1.",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.erratum_eqS56_missing_theta_doubles_integral",
+      "note": "Disjoint witness for confirmed typo erratum e001: SM Eq. (S56) omits factor theta in the integrand numerator, doubling the integral.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.exists_xTanh_eq",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (exists_xTanh_eq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.fwdSectorProb_nonneg",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (fwdSectorProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.fwd_bwd_sector_marginals",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (fwd_bwd_sector_marginals)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.genTwoSidedGenMat_mulVec",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (genTwoSidedGenMat_mulVec)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.genTwoSidedGenMat_self",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (genTwoSidedGenMat_self)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.genTwoSidedOverlap_le_bhattacharyya",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (genTwoSidedOverlap_le_bhattacharyya)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.genTwoSidedState_self",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (genTwoSidedState_self)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.genTwoSidedState_zero",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (genTwoSidedState_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hInv_mul_tanh",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hInv_mul_tanh)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hInv_nonneg",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hInv_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hInv_pos",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hInv_pos)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hInv_strictMonoOn",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hInv_strictMonoOn)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hInv_xTanh",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hInv_xTanh)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_cohState_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (hasDerivAt_cohState_entry)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_genTwoSidedState_entry",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hasDerivAt_genTwoSidedState_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_incActivity",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (hasDerivAt_incActivity)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_incState_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (hasDerivAt_incState_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_matUnvec_exp_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (hasDerivAt_matUnvec_exp_entry)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_tanh",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (hasDerivAt_tanh)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.hasDerivAt_twoSidedState_entry",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (hasDerivAt_twoSidedState_entry)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incExpect_countingObs_eq_integral",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incExpect_countingObs_eq_integral)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incLindbladianMat_mulVec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incLindbladianMat_mulVec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incSectorOp_trace_re",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incSectorOp_trace_re)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incSectorProb_nonneg",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incSectorProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incSectorProb_unitary_conj",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (incSectorProb_unitary_conj)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incState_add",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incState_add)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incState_eq_of_lindbladian_eq_zero",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (incState_eq_of_lindbladian_eq_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incState_posSemidef",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incState_posSemidef)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incState_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incState_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajOpCont_cons",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (incTrajOpCont_cons)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajOpCont_rev_eq_conjTranspose",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (incTrajOpCont_rev_eq_conjTranspose)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajOpCont_snoc",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incTrajOpCont_snoc)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajOpCont_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incTrajOpCont_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajOp_append_singleton",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incTrajOp_append_singleton)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incTrajProb_nonneg",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (incTrajProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.incoherent_channel_rescaling_cramer_rao",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (incoherent_channel_rescaling_cramer_rao)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.integrableOn_timeSimplex_of_continuous",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (integrableOn_timeSimplex_of_continuous)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.integral_kl_chi2_identity",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (integral_kl_chi2_identity)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.integral_pow_Icc",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (integral_pow_Icc)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.isCompact_timeSimplex",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (isCompact_timeSimplex)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.isHermitian_unitary_conj",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (isHermitian_unitary_conj)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.liouvilleLR_mul",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (liouvilleLR_mul)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.liouvilleLR_mulVec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (liouvilleLR_mulVec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.liouvilleLR_one_one",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (liouvilleLR_one_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matIntervalIntegral_mul_left",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matIntervalIntegral_mul_left)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matIntervalIntegral_mul_right",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matIntervalIntegral_mul_right)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matSetIntegral_mul_left",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matSetIntegral_mul_left)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matSetIntegral_mul_right",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matSetIntegral_mul_right)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matSetIntegral_timeSimplex_succ",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matSetIntegral_timeSimplex_succ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matSetIntegral_timeSimplex_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matSetIntegral_timeSimplex_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matSetIntegral_trace",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matSetIntegral_trace)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matUnvec_matVec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matUnvec_matVec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.matVec_matUnvec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (matVec_matUnvec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.measurableSet_timeSimplex",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (measurableSet_timeSimplex)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.noJumpProp_isHermitian",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (noJumpProp_isHermitian)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.noJumpProp_mul",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (noJumpProp_mul)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.norm_trace_mul_psd_mul_conjTranspose_le",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (norm_trace_mul_psd_mul_conjTranspose_le)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.norm_twoSidedOverlap_le_one",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (norm_twoSidedOverlap_le_one)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.one_sub_genTwoSidedOverlap_scaled",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (one_sub_genTwoSidedOverlap_scaled)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.one_sub_twoSidedOverlap_eq_integral",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (one_sub_twoSidedOverlap_eq_integral)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.poly_hellinger_key",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (poly_hellinger_key)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.revTimes_invol",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (revTimes_invol)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.revTimes_mem_timeSimplex",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (revTimes_mem_timeSimplex)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.revTimes_snoc",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (revTimes_snoc)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.revWord_invol",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (revWord_invol)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.revWord_snoc",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (revWord_snoc)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.second_law_and_ep_monotonicity",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (second_law_and_ep_monotonicity)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_one",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_rev",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_rev)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_scale",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_scale)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_succ",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_succ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_succ_first",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_succ_first)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.setIntegral_timeSimplex_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (setIntegral_timeSimplex_zero)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.sixChannel_reversible_cic_ldb_and_eqS88",
+      "note": "Exact 3-level steady state (SM Eqs. S74-S81) and 6-channel reversible model (SM Eqs. S82-S88) (sixChannel_reversible_cic_ldb_and_eqS88)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_large_deviation_R_zero",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_eq27_large_deviation_R_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_eq27_near_equilibrium_R_atTop",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_eq27_near_equilibrium_R_atTop)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_large_sigma",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_hyperbolic_and_exp_tur_large_sigma)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_hyperbolic_and_exp_tur_small_sigma",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_hyperbolic_and_exp_tur_small_sigma)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_barato_seifert_asymptotic",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_steady_state_barato_seifert_asymptotic)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_kur_asymptotic",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_steady_state_kur_asymptotic)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.tendsto_steady_state_short_time_tur",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (tendsto_steady_state_short_time_tur)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_steady_state_exact_and_coherence_tightening",
+      "note": "Exact 3-level steady state (SM Eqs. S74-S81) and 6-channel reversible model (SM Eqs. S82-S88) (threeLevel_steady_state_exact_and_coherence_tightening)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_cohLindbladian_eq_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_cohLindbladian_eq_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_cohState",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_cohState)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_dissipator_eq_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_dissipator_eq_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_incLindbladian_eq_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_incLindbladian_eq_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_incState",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_incState)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trace_twoSidedGen",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trace_twoSidedGen)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trajDuration_append",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trajDuration_append)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.trajDuration_trajJumpList",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (trajDuration_trajJumpList)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedGenMat_diag_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedGenMat_diag_eq)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedGenMat_mulVec",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedGenMat_mulVec)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedGen_diag_eq",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedGen_diag_eq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedOverlap_conj_symm",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (twoSidedOverlap_conj_symm)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedOverlap_gram_nonneg",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (twoSidedOverlap_gram_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedOverlap_self",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (twoSidedOverlap_self)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedSectorOp_diag_one",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedSectorOp_diag_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedSectorOp_succ",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedSectorOp_succ)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedSectorOp_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedSectorOp_zero)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedState_diag",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedState_diag)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedState_duhamel",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedState_duhamel)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.twoSidedState_zero",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (twoSidedState_zero)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.two_mul_sq_div_add_le_sub_mul_log",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (two_mul_sq_div_add_le_sub_mul_log)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitary_conj_incLindbladian",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (unitary_conj_incLindbladian)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.vonNeumannEntropy_unitary_conj",
+      "note": "Continuous-time Lindblad ODE, unitary conjugation, K-simplex path measure, and Dyson series (vonNeumannEntropy_unitary_conj)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.xTanh_strictMonoOn",
+      "note": "First-principles continuous-time KUR/TUR/Barato-Seifert derivations, CIC transfer, and asymptotics (xTanh_strictMonoOn)."
+    }
+  ],
+  "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
+  "venue": "arXiv preprint arXiv:2505.09973v3",
+  "year": "2025"
 }

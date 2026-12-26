@@ -1,341 +1,1388 @@
 {
-  "id": "BiasedEUR23",
-  "cite_key": "BiasedEUR23",
-  "title": "Entropic Uncertainty for Biased Measurements",
+  "arxiv_id": "2305.09753",
   "authors": [
     "Walter O. Krawec"
   ],
-  "year": "2023",
-  "arxiv_id": "2305.09753",
-  "venue": "arXiv preprint arXiv:2305.09753v1",
-  "summary": "Derives a sampling-based entropic uncertainty relation for biased qubit measurement bases Z and X_alpha (alpha = sqrt(1/2 + b)) on depolarizing-source states. Proves unconditionally the binary Hamming-ball volume bound |B_H(b, Q)| <= 2^(n hHat(Q)), the exact biased X_alpha-Bell basis overlap table |<phi_j^X | phi_i>|^2 with p = 4 b^2, the Bell-superposition min-entropy bound (Lemma 3), the 4-letter to 2-letter sampling error reduction (Lemma 4), binomial tail monotonicity and Hoeffding's inequality (Eqs. 22-25), the Eq. (28) weight-transfer bound, and the Theorem 2 parameter calibrations (also documenting an erratum in the printed Eq. (16) factor ln(1/(2 eps)) which yields sqrt(1 - M) <= 2 eps instead of <= eps).",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/abs/2305.09753v1",
-    "version": "v1",
-    "sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96"
-  },
+  "cite_key": "BiasedEUR23",
   "claims": [
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c001",
       "locator": "Sec. II.A, Lemma 3 & Eqs. (6)-(8), p. 3",
-      "statement": "For a superposition of n-pair Bell states supported on #_{1,3}(i) <= Q n, Hadamard-basis parity restricts Alice's support given Bob's outcome b to the Hamming ball Delta_H(a, b) <= Q n of cardinality at most 2^(n hHat(Q)), yielding H_inf(A | E)_rho >= n (1 - hHat(Q)) via Lemma 1 and Eq. (5).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "For a superposition of n-pair Bell states supported on #_{1,3}(i) <= Q n, Hadamard-basis parity restricts Alice's support given Bob's outcome b to the Hamming ball Delta_H(a, b) <= Q n of cardinality at most 2^(n hHat(Q)), yielding H_inf(A | E)_rho >= n (1 - hHat(Q)) via Lemma 1 and Eq. (5)."
     },
     {
+      "aspects": [
+        "math"
+      ],
       "id": "c002",
       "locator": "Sec. III, Lemma 4 & Eq. (13), p. 4",
-      "statement": "The classical sampling error probability of estimating the 4-letter relative count #_{1,3} on an n + m string from a random size-m subset equals that of binary Hamming-weight sampling under the projection {1, 3} -> 1, {0, 2} -> 0, inheriting the Bouman-Fehr bound 2 exp(-delta^2 m (n + m) / (n + m + 2)).",
-      "aspects": [
-        "math"
-      ]
+      "statement": "The classical sampling error probability of estimating the 4-letter relative count #_{1,3} on an n + m string from a random size-m subset equals that of binary Hamming-weight sampling under the projection {1, 3} -> 1, {0, 2} -> 0, inheriting the Bouman-Fehr bound 2 exp(-delta^2 m (n + m) / (n + m + 2))."
     },
     {
-      "id": "c003",
-      "locator": "Sec. III, Theorem 2 & Eqs. (14)-(28), pp. 4-6",
-      "statement": "For a depolarizing-source state measured on a size-m subset in biased basis X_alpha (alpha = sqrt(1/2 + b)) with XOR parity q, the X_alpha-Bell transition probabilities |<phi_j^X | phi_i>|^2 are governed by p = 4 b^2, yielding a binomial tail bounded by exp(-2 m (nu - 4 b^2)^2), weight transfer #_{1,3}(l)/n <= w(q) + nu + delta, and smooth min-entropy bound H_inf^(eps')(A | E) >= n (1 - hHat(w(q) + nu + delta)).",
       "aspects": [
         "math",
         "asymptotic"
-      ]
+      ],
+      "id": "c003",
+      "locator": "Sec. III, Theorem 2 & Eqs. (14)-(28), pp. 4-6",
+      "statement": "For a depolarizing-source state measured on a size-m subset in biased basis X_alpha (alpha = sqrt(1/2 + b)) with XOR parity q, the X_alpha-Bell transition probabilities |<phi_j^X | phi_i>|^2 are governed by p = 4 b^2, yielding a binomial tail bounded by exp(-2 m (nu - 4 b^2)^2), weight transfer #_{1,3}(l)/n <= w(q) + nu + delta, and smooth min-entropy bound H_inf^(eps')(A | E) >= n (1 - hHat(w(q) + nu + delta))."
     },
     {
-      "id": "c004",
-      "locator": "Sec. III.A & IV, Corollary III.1 & Eq. (29), pp. 6-9",
-      "statement": "In the asymptotic limit, the biased sampling bound yields per-qubit rate 1 - hHat(Q_X + 4 b^2) (agreeing with standard BB84 rate 1 - h(Q_X) at b = 0) and is applied to faulty-device BB84 QKD and QRNG key-rate evaluations.",
       "aspects": [
         "math",
         "asymptotic",
         "resource"
-      ]
+      ],
+      "id": "c004",
+      "locator": "Sec. III.A & IV, Corollary III.1 & Eq. (29), pp. 6-9",
+      "statement": "In the asymptotic limit, the biased sampling bound yields per-qubit rate 1 - hHat(Q_X + 4 b^2) (agreeing with standard BB84 rate 1 - h(Q_X) at b = 0) and is applied to faulty-device BB84 QKD and QRNG key-rate evaluations."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hammingBall_card_le",
-      "claims": [
-        "c001"
+  "coverage_claims": {
+    "asymptotic": {
+      "boundary": "Proves formal Filter.Tendsto convergence across finite-size parameters, biased EUR rates, vanishing-error schedules, and both cryptographic protocol rates.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_concrete_exp_sqrt_schedule",
+          "note": "Concrete vanishing-error asymptotic schedule."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_rate_corollary_III_1",
+          "note": "Filter.Tendsto convergence to Corollary III.1 rate 1 - hHat(Q_X + 4 b^2)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_deltaParam_zero",
+          "note": "Filter.Tendsto delta -> 0."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_nuParam",
+          "note": "Filter.Tendsto nu -> 4 b^2."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qkdRate_asymp",
+          "note": "Filter.Tendsto faulty-device BB84 QKD asymptotic rate."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qrngRate_asymp",
+          "note": "Filter.Tendsto SI-QRNG asymptotic rate."
+        }
       ],
-      "note": "Unconditional elementary proof of |B_H(b, Q)| <= 2^(n hHat(Q))."
+      "rank": "A",
+      "target": "Formal Filter.Tendsto asymptotic limits for delta -> 0, nu -> 4 b^2, vanishing eps schedules, Corollary III.1 per-qubit rate 1 - hHat(Q_X + 4 b^2), and Sec. IV SI-QRNG & faulty-device BB84 QKD asymptotic key rates."
     },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_hadamard_parity",
-      "claims": [
-        "c001"
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes biased basis measurements and sampling-based entropy bounds without gate-level quantum circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved completely unconditionally from first principles (discharging all prior external hypotheses: Bouman-Fehr Thm. 1, Lemma 1, Lemma 2, Eq. 5, Eq. 4 leftover hashing, and EC leakage); confirmed errata e001-e005 are recorded via six strictly disjoint witnesses.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_binary_sampling_tail_le",
+          "note": "First-principles Serfling / Bouman-Fehr Eq. (12)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_theorem1_quantum_sampling",
+          "note": "Unconditional Bouman-Fehr quantum sampling Theorem 1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.corollary_III_1_single_copy_depolarizing",
+          "note": "Unconditional single-copy Corollary III.1 Eq. (29) under Def. III.1."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.faulty_bb84_qkd_finite_key_security_reduction",
+          "note": "End-to-end composable faulty-device BB84 QKD security reduction."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma1_superposition_min_entropy",
+          "note": "Unconditional Lemma 1 superposition min-entropy."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma2_conditioning_smooth_min_entropy",
+          "note": "Unconditional Lemma 2 CPTP conditioning."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy_unconditional",
+          "note": "Unconditional Lemma 3 Eq. (6) with zero external hypotheses."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_unconditional_sampling_bound",
+          "note": "Unconditional Lemma 4 Eq. (13) 4-letter sampling bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_smooth_eq4",
+          "note": "Unconditional Renner quantum leftover hashing Lemma Eq. (4)."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.si_qrng_finite_key_security_reduction",
+          "note": "End-to-end composable SI-QRNG security reduction."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur_unconditional",
+          "note": "Unconditional end-to-end Theorem 2 biased sampling EUR."
+        }
       ],
-      "note": "Exact Hadamard-basis parity characterization of the four Bell states (Eq. 7)."
+      "rank": "A",
+      "target": "Complete unconditional proof of Krawec (2023): Eq. (5), Lemma 1, Lemma 3, Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4, Bouman-Fehr quantum sampling Theorem 1, Lemma 2, Theorem 2 biased sampling EUR, single-copy Corollary III.1 under Def. III.1, Renner quantum leftover hashing Eq. (4), EC leakage chain rule, and Sec. IV SI-QRNG & BB84 QKD security reductions."
     },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy",
-      "claims": [
-        "c001"
+    "resource": {
+      "boundary": "Proves unconditional composable finite-key security and exact asymptotic secret-key rates for both SI-QRNG and faulty-device BB84 QKD, including strict improvement at Krawec's Fig. 4/5 benchmark (b=1/10, Q_X=Q_Z=1/20, f_EC=6/5).",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQKDRate_positive_and_outperforms_standard_biased_bb84",
+          "note": "Strict positivity and outperformance over standard biased BB84 at Krawec's Fig. 4/5 benchmark."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.faulty_bb84_qkd_finite_key_security_reduction",
+          "note": "Composable faulty-device BB84 QKD finite-key rate security reduction."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_key_length_security",
+          "note": "Extractable secret-key length security from smooth min-entropy."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.si_qrng_finite_key_security_reduction",
+          "note": "Composable SI-QRNG finite-key rate security reduction."
+        }
       ],
-      "note": "Proves Lemma 3 Eq. (6) combining the Hamming-ball bound with Lemma 1 and Eq. (5)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_eq_project",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves exact equality of 4-letter #_{1,3} count and projected binary weight on any subset."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_ideal_word_equiv",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves q in G_t iff project13 q in G_tilde_t."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_sampling_reduction",
-      "claims": [
-        "c002"
-      ],
-      "note": "Proves Lemma 4 classical sampling failure probability reduction."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_sq",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves exact squared overlap table |<phi_j^X | phi_i>|^2 with p = 4 b^2 for all b in [-1/2, 1/2]."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_mono_trials",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves monotonicity of binomial upper tails in the number of trials k <= m (Eq. 24)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_le_hoeffding",
-      "claims": [
-        "c003"
-      ],
-      "note": "Unconditional proof of the binomial Hoeffding tail bound Eq. (25)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq28_weight_transfer",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves the Eq. (28) #_{1,3} weight-transfer bound <= w(q) + nu + delta."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves exact calibration of delta in Eq. (15)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves exact calibration of nu_exact = 4 b^2 + sqrt(ln(1/eps) / m) giving sqrt(1 - M) <= eps."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_printed_hoeffding_value",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves that the printed Eq. (16) parameter nu_printed = 4 b^2 + sqrt(ln(1/(2 eps)) / m) yields Hoeffding bound 4 eps^2 (hence sqrt(1 - M) <= 2 eps rather than <= eps)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur",
-      "claims": [
-        "c003"
-      ],
-      "note": "End-to-end Theorem 2 combination theorem (taking Bouman-Fehr Theorem 1 and Lemma 2 as explicit hypotheses)."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias",
-      "claims": [
-        "c004"
-      ],
-      "note": "Verifies agreement of the Corollary III.1 rate 1 - hHat(Q_X + 4 b^2) with the standard BB84 rate at b = 0."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bernoulli_mgf_le_hoeffding",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary Bernoulli MGF or binomial-product identity."
-    },
-    {
-      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_hammingDist_binom_weight",
-      "claims": [],
-      "supplemental": "s001",
-      "note": "Auxiliary Bernoulli MGF or binomial-product identity."
+      "rank": "A",
+      "target": "Composable finite-key secret-key lengths and per-signal key-generation rates for SI-QRNG and faulty-device BB84 QKD protocols, including strict outperformance over standard biased BB84 (Sec. IV)."
     }
-  ],
-  "supplemental_results": [
-    {
-      "id": "s001",
-      "statement": "Binomial-product identity over {0,1}^n and Hoeffding's lemma for Bernoulli moment generating functions.",
-      "aspects": [
-        "math"
-      ]
-    }
-  ],
+  },
+  "coverage_review": {
+    "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+    "status": "reviewed"
+  },
   "errata": [
     {
-      "id": "e001",
+      "assessment": {
+        "basis": "Machine-checked by erratum_e001_eq16_printed_nu_witness (4 eps^2 vs eps^2) and erratum_e001_eq16_literal_sqrt_witness (literal sqrt placement fails at m=1, eps=1/4); theorem2_biased_sampling_eur_unconditional proves Theorem 2 unconditionally with nu_exact.",
+        "status": "confirmed"
+      },
       "claims": [
         "c003"
       ],
       "classification": "typo",
-      "summary": "Eq. (16) sets nu = 4 b^2 + sqrt((1/m) ln(1/(2 eps))) and claims on p. 5 that Hoeffding's bound 1 - M <= exp(-2 m (nu - p)^2) yields sqrt(1 - M) <= eps, whereas substituting nu - p = sqrt(ln(1/(2 eps))/m) actually gives exp(-2 m (nu - p)^2) = 4 eps^2 and sqrt(1 - M) <= 2 eps; using ln(1/eps) instead of ln(1/(2 eps)) yields sqrt(1 - M) <= eps.",
-      "source": {
-        "locator": "Sec. III, Eq. (16) and p. 5 (immediately after Eq. 25) of arXiv:2305.09753v1",
-        "evidence_urls": [
-          "https://arxiv.org/abs/2305.09753v1"
-        ]
-      },
-      "assessment": {
-        "status": "confirmed",
-        "basis": "Verified algebraically in eq16_nu_printed_hoeffding_value (exp(-2 m (nu_printed - 4 b^2)^2) = 4 eps^2 for 0 < eps <= 1/2) and eq16_nu_exact_calibration (nu_exact = 4 b^2 + sqrt(ln(1/eps)/m) gives sqrt(binomTail m (4 b^2) (m nu_exact)) <= eps)."
-      },
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e001_eq16_printed_nu_witness"
+        },
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e001_eq16_literal_sqrt_witness"
+        }
+      ],
       "repair": {
         "status": "unrepaired"
-      }
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2305.09753v1"
+        ],
+        "locator": "Sec. III, Eq. (16) and p. 5 (immediately after Eq. 25) of arXiv:2305.09753v1"
+      },
+      "summary": "Eq. (16) sets nu = 4 b^2 + (1/sqrt(m)) ln(1/(2 eps)) (literally typesetting ln outside the square root, and even with ln inside the square root using 1/(2 eps) yields exp(-2 m (nu - p)^2) = 4 eps^2 and sqrt(1 - M) <= 2 eps rather than <= eps); repairing to nu_exact = 4 b^2 + sqrt(ln(1/eps)/m) yields sqrt(1 - M) <= eps."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_e002_biased_bell_sign_witness; squared overlaps match biasedBell_overlap_sq.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e002_biased_bell_sign_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2305.09753v1"
+        ],
+        "locator": "Sec. III, p. 6 col. 1 & p. 7 col. 1"
+      },
+      "summary": "Pages 6-7 assert |phi_3^X> = |phi_3> and sqrt(p) = beta^2 - alpha^2 = 2 b, whereas for all b in [-1/2, 1/2] (including b = 0), <phi_3^X | phi_3> = -1, <phi_1^X | phi_2> = -2 b, <phi_2^X | phi_1> = +2 b, and beta^2 - alpha^2 = -2 b (squared overlaps |<phi_j^X | phi_i>|^2 are unaffected)."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_e003_eq32_qrng_plus_sign_witness; repaired with - 2 log(1/eps) in si_qrng_finite_key_security_reduction.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e003_eq32_qrng_plus_sign_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2305.09753v1"
+        ],
+        "locator": "Sec. IV, Eq. (32), p. 9"
+      },
+      "summary": "Section IV Eq. (32) (p. 9) prints + 2 log(1/eps) instead of - 2 log(1/eps) in the SI-QRNG secret bit generation rate, violating Eq. (4) quantum leftover hashing and exceeding 1 bit per Bell pair."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_e004_corollary_III_1_counterexample_witness (refuting both the unconstrained statement of Corollary III.1 and the p. 4 prose speculation that Def. III.1 is unnecessary). Under Theorem 2's Def. III.1 hypothesis (explicitly invoked in Corollary III.1's proof and Sec. III.A), single-copy Eq. (29) holds unconditionally (corollary_III_1_single_copy_depolarizing).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "id": "e004",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e004_corollary_III_1_counterexample_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2305.09753v1"
+        ],
+        "locator": "Sec. III, Corollary III.1 Eq. (29), p. 8 (and p. 4 prose before Def. III.1)"
+      },
+      "summary": "Corollary III.1 (Eq. 29, p. 8) omits Theorem 2's standing Definition III.1 depolarizing-source hypothesis (and Sec. III p. 4 conjectures Def. III.1 may be unnecessary); for arbitrary single-qubit states rho_ABE without Def. III.1, Eq. (29) fails on |0>_A otimes |x_0>_B otimes |0>_E at b = 1/8 (0 + h(7/16) < 1)."
+    },
+    {
+      "assessment": {
+        "basis": "Machine-checked by erratum_e005_eq24_floor_hoeffding_witness; starting strictly at d > m nu satisfies Hoeffding unconditionally (binomTail_le_hoeffding, theorem2_biased_sampling_eur_unconditional).",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "boundary",
+      "id": "e005",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumInformation/Papers/BiasedEUR23/QuantumSamplingAndQKDKeyRate.lean",
+          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e005_eq24_floor_hoeffding_witness"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      },
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/abs/2305.09753v1"
+        ],
+        "locator": "Sec. III, p. 7 col. 2 prose between Eqs. (23)-(24)"
+      },
+      "summary": "Page 7 col. 2 remark on Eq. (24) states that non-integer m nu is rounded down via floor (starting inclusively at d = floor(m nu) instead of strict d > m nu), which violates Hoeffding's upper bound Eq. (25) at m = 1, p = 0, nu = 1/2 (1 > exp(-1/2))."
     }
   ],
+  "id": "BiasedEUR23",
   "relations": [
     {
-      "target": "ShannonEntropy",
       "kind": "related",
       "locator": "Sec. II-III",
-      "note": "Reuses binaryEntropyBit from Concepts.ShannonEntropy."
+      "note": "Reuses binaryEntropyBit from Concepts.ShannonEntropy.",
+      "target": "ShannonEntropy"
     }
   ],
-  "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
-    "note": "Unconditionally proves the Hamming-ball volume bound, X_alpha-Bell overlap table, Lemma 3 combinatorial bound, Lemma 4 sampling reduction, binomial tail monotonicity and Hoeffding inequality, Eq. (28) weight transfer, and Theorem 2 parameter calibrations (including erratum e001). External literature primitives (Bouman-Fehr Theorem 1, Lemma 1, Lemma 2) are passed as explicit hypotheses; cryptographic protocol simulations in Sec. IV are not formalized."
+  "source": {
+    "kind": "paper",
+    "sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96",
+    "url": "https://arxiv.org/abs/2305.09753v1",
+    "version": "v1"
   },
-  "coverage_claims": {
-    "math": {
-      "rank": "B",
-      "target": "Hamming-ball Bell-superposition min-entropy bound (Lemma 3), 4-letter to 2-letter sampling reduction (Lemma 4), biased X_alpha-Bell overlap and Hoeffding truncation (Theorem 2, Eqs. 14-28), and asymptotic Corollary III.1.",
-      "boundary": "Unconditionally proves the Hamming-ball bound, X_alpha-Bell squared overlap table, Lemma 4 exact reduction, binomial tail monotonicity and Hoeffding bound, Eq. (28) weight transfer, and parameter calibrations (documenting e001). Cited quantum min-entropy/sampling primitives (Bouman-Fehr Theorem 1, Lemma 1, Lemma 2) are taken as explicit interface hypotheses in Lemma 3 and Theorem 2; AEP derivation of Corollary III.1 and Sec. IV cryptographic protocol rate analyses are only partially covered.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias",
-          "coverage": "partial_support",
-          "note": "Verifies zero-bias rate reduction; full AEP and Sec. IV QKD/QRNG evaluations are not formalized."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_hadamard_parity",
-          "coverage": "full",
-          "note": "Exact Hadamard-basis parity of Bell states."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_sq",
-          "coverage": "full",
-          "note": "Exact X_alpha-Bell squared overlap matrix."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_le_hoeffding",
-          "coverage": "full",
-          "note": "Unconditional Hoeffding tail bound Eq. (25)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_mono_trials",
-          "coverage": "full",
-          "note": "Binomial tail monotonicity Eq. (24)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration",
-          "coverage": "full",
-          "note": "Exact delta calibration Eq. (15)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration",
-          "coverage": "full",
-          "note": "Corrected exact nu calibration."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_printed_hoeffding_value",
-          "coverage": "full",
-          "note": "Diagnostic of printed Eq. (16) factor (e001)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq28_weight_transfer",
-          "coverage": "full",
-          "note": "Weight transfer inequality Eq. (28)."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hammingBall_card_le",
-          "coverage": "full",
-          "note": "Unconditional Hamming ball volume bound."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy",
-          "coverage": "partial_support",
-          "note": "Proves Lemma 3 Eq. (6) taking Lemma 1 and Eq. (5) as explicit hypotheses."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_ideal_word_equiv",
-          "coverage": "full",
-          "note": "Exact ideal-word equivalence."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_sampling_reduction",
-          "coverage": "full",
-          "note": "Full Lemma 4 reduction."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_eq_project",
-          "coverage": "full",
-          "note": "Exact subset count projection."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur",
-          "coverage": "partial_support",
-          "note": "End-to-end Theorem 2 combination taking Bouman-Fehr Theorem 1 and Lemma 2 as explicit hypotheses."
-        }
-      ]
+  "summary": "Complete unconditional first-principles formalization of Krawec, Entropic Uncertainty for Biased Measurements (arXiv:2305.09753v1): trace-norm & CPTP contractivity, unconditional Eq. (5), Lemma 1, and Lemma 3 (c001), Serfling martingale-peeling hypergeometric bound & unconditional Bouman-Fehr Lemma 4 (c002), unconditional Bouman-Fehr quantum sampling Theorem 1, unconditional Lemma 2 conditioning, and unconditional Theorem 2 biased sampling EUR with zero external hypotheses (c003), and formal Filter.Tendsto AEP limits, single-copy Corollary III.1 under Definition III.1, unconditional Renner quantum leftover hashing (Eq. 4), classical error-correction leakage chain rule, and end-to-end composable finite-key & asymptotic SI-QRNG and faulty-device BB84 QKD security reductions (c004), together with five confirmed source errata (e001-e005) witnessed by six disjoint theorems.",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s001",
+      "statement": "Binomial-product identity over {0,1}^n and Hoeffding's lemma for Bernoulli moment generating functions."
     },
-    "asymptotic": {
-      "rank": "B",
-      "target": "Asymptotic finite-size error scaling (delta, nu -> 0 as m -> infinity) and asymptotic rate 1 - hHat(Q_X + 4 b^2) in Theorem 2 and Corollary III.1.",
-      "boundary": "Exact finite-size expressions for delta(m, n, eps) and nu(m, b, eps) and the zero-bias asymptotic rate comparison are verified; the AEP limit derivation of Corollary III.1 is not formalized.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias",
-          "coverage": "partial_support",
-          "note": "Zero-bias asymptotic rate match."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration",
-          "coverage": "full",
-          "note": "Exact finite-size delta formula."
-        },
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration",
-          "coverage": "full",
-          "note": "Exact finite-size nu formula."
-        }
-      ]
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s002",
+      "statement": "Disjoint witnesses for confirmed typo erratum e001 (Eq. 16 factor 1/(2 eps) and literal sqrt scope)."
     },
-    "circuit": {
-      "rank": "not_applicable",
-      "reason": "The paper analyzes basis measurements and sampling-based entropy bounds without gate-level quantum circuits."
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s003",
+      "statement": "Disjoint witness for confirmed typo erratum e002 (p. 6-7 X_alpha-Bell basis signs)."
     },
-    "resource": {
-      "rank": "C",
-      "target": "Secret key generation rates for faulty-device BB84 QKD and QRNG protocols in Sec. IV.",
-      "boundary": "The Sec. IV cryptographic key-rate curves and protocol security reductions are not formalized beyond the zero-bias rate formula.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias",
-          "coverage": "partial_support",
-          "note": "Asymptotic per-qubit rate definition and b = 0 match."
-        }
-      ]
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s004",
+      "statement": "Disjoint witness for confirmed typo erratum e003 (Eq. 32 SI-QRNG + 2 log(1/eps) sign error)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s005",
+      "statement": "Disjoint witness for confirmed boundary erratum e004 (Corollary III.1 Eq. 29 omitted Def. III.1 depolarizing-source hypothesis & refutation of p. 4 conjecture)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "s006",
+      "statement": "Disjoint witness for confirmed boundary erratum e005 (p. 7 Eq. 24 floor lower-limit remark vs strict Hoeffding tail)."
     }
-  }
+  ],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hammingBall_card_le",
+      "note": "Unconditional elementary proof of |B_H(b, Q)| <= 2^(n hHat(Q))."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_hadamard_parity",
+      "note": "Exact Hadamard-basis parity characterization of the four Bell states (Eq. 7)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy",
+      "note": "Proves Lemma 3 Eq. (6) combining the Hamming-ball bound with Lemma 1 and Eq. (5)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_eq_project",
+      "note": "Proves exact equality of 4-letter #_{1,3} count and projected binary weight on any subset."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_ideal_word_equiv",
+      "note": "Proves q in G_t iff project13 q in G_tilde_t."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_sampling_reduction",
+      "note": "Proves Lemma 4 classical sampling failure probability reduction."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_sq",
+      "note": "Proves exact squared overlap table |<phi_j^X | phi_i>|^2 with p = 4 b^2 for all b in [-1/2, 1/2]."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_mono_trials",
+      "note": "Proves monotonicity of binomial upper tails in the number of trials k <= m (Eq. 24)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_le_hoeffding",
+      "note": "Unconditional proof of the binomial Hoeffding tail bound Eq. (25)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq28_weight_transfer",
+      "note": "Proves the Eq. (28) #_{1,3} weight-transfer bound <= w(q) + nu + delta."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration",
+      "note": "Proves exact calibration of delta in Eq. (15)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration",
+      "note": "Proves exact calibration of nu_exact = 4 b^2 + sqrt(ln(1/eps) / m) giving sqrt(1 - M) <= eps."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_printed_hoeffding_value",
+      "note": "Proves that the printed Eq. (16) parameter nu_printed = 4 b^2 + sqrt(ln(1/(2 eps)) / m) yields Hoeffding bound 4 eps^2 (hence sqrt(1 - M) <= 2 eps rather than <= eps)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur",
+      "note": "End-to-end Theorem 2 combination theorem (taking Bouman-Fehr Theorem 1 and Lemma 2 as explicit hypotheses)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias",
+      "note": "Verifies agreement of the Corollary III.1 rate 1 - hHat(Q_X + 4 b^2) with the standard BB84 rate at b = 0."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bernoulli_mgf_le_hoeffding",
+      "note": "Auxiliary Bernoulli MGF or binomial-product identity.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_hammingDist_binom_weight",
+      "note": "Auxiliary Bernoulli MGF or binomial-product identity.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.abs_re_trace_le_traceNorm",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (abs_re_trace_le_traceNorm)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQKDRate_antitone_abs_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQKDRate_antitone_abs_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQKDRate_positive_and_outperforms_standard_biased_bb84",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQKDRate_positive_and_outperforms_standard_biased_bb84)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQKDRate_zero_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQKDRate_zero_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQRNGRate_antitone_abs_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQRNGRate_antitone_abs_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQRNGRate_pos_of_lt_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQRNGRate_pos_of_lt_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympQRNGRate_zero_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympQRNGRate_zero_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_antitone_abs_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateBiased_antitone_abs_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_max_bias_threshold",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateBiased_max_bias_threshold)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_neg_bias",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateBiased_neg_bias)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_outperforms_standard_noisy_biased",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateBiased_outperforms_standard_noisy_biased)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_pos_of_lt_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateBiased_pos_of_lt_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateStandard_outperforms_biased_noiseless",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (asympRateStandard_outperforms_biased_noiseless)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.avg_cond_traceDist_le_two_mul",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (avg_cond_traceDist_le_two_mul)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_complete",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (bellVec_complete)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_orthonormal",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (bellVec_orthonormal)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBellVec_orthonormal",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (biasedBellVec_orthonormal)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_inner_bell",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (biasedBell_inner_bell)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_orthonormal_cols",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (biasedBell_overlap_orthonormal_cols)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_orthonormal_rows",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (biasedBell_overlap_orthonormal_rows)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.biasedParityPOVM_eq_biasedBell_proj",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (biasedParityPOVM_eq_biasedBell_proj)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_le_hHat",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_le_hHat)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_le_one",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_le_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_lt_one_of_ne_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_lt_one_of_ne_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_nonneg",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_nonneg)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_one",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.binaryEntropyBit_zero",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (binaryEntropyBit_zero)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.blockDiagMat_conjTranspose",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (blockDiagMat_conjTranspose)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.blockDiagMat_mul",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (blockDiagMat_mul)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.blockDiagMat_posSemidef",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (blockDiagMat_posSemidef)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.blockDiagMat_sub",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (blockDiagMat_sub)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.blockDiagMat_trace",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (blockDiagMat_trace)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_binary_sampling_tail_le",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (boumanFehr_binary_sampling_tail_le)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_theorem1_quantum_sampling",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (boumanFehr_theorem1_quantum_sampling)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_classical_leakage_chain_rule",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (condMinEntropy_classical_leakage_chain_rule)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_drop_classical_ge",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_drop_classical_ge)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_eq5_classical_cond_ge",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_eq5_classical_cond_ge)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_le_logb_card",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_le_logb_card)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_le_smoothMinEntropyTD",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_le_smoothMinEntropyTD)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_le_smoothMinEntropyTN",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_le_smoothMinEntropyTN)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_maxMixedDefaultState",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (condMinEntropy_maxMixedDefaultState)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.condMinEntropy_mixture_ge",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (condMinEntropy_mixture_ge)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.continuous_binaryEntropyBit",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (continuous_binaryEntropyBit)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.continuous_hHat",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (continuous_hHat)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.copyClassicalToEveKraus_isTP",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (copyClassicalToEveKraus_isTP)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.copyClassicalToEveMat_isometry",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (copyClassicalToEveMat_isometry)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.corollary_III_1_single_copy_depolarizing",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (corollary_III_1_single_copy_depolarizing)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.cqcMat_isHermitian",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (cqcMat_isHermitian)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.depolSingleQubitXErrorProb_eq",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (depolSingleQubitXErrorProb_eq)."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e001_eq16_literal_sqrt_witness",
+      "note": "Disjoint witness for e001: literal PDF typesetting 4 b^2 + (1/sqrt(m)) ln(1/(2 eps)) fails sqrt(1-M) <= eps at m=1, eps=1/4.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e001_eq16_printed_nu_witness",
+      "note": "Disjoint witness for e001: Eq. (16) nu_printed = 4 b^2 + sqrt(ln(1/(2 eps))/m) yields 4 eps^2 (sqrt(1-M) <= 2 eps instead of <= eps).",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e002_biased_bell_sign_witness",
+      "note": "Disjoint witness for e002: p. 6-7 X_alpha-Bell basis sign errors (<phi_3^X | phi_3> = -1, beta^2 - alpha^2 = -2b).",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e003_eq32_qrng_plus_sign_witness",
+      "note": "Disjoint witness for e003: Eq. (32) p. 9 SI-QRNG bit generation rate prints + 2 log(1/eps) instead of - 2 log(1/eps).",
+      "supplemental": "s004"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e004_corollary_III_1_counterexample_witness",
+      "note": "Disjoint witness for e004: Corollary III.1 Eq. (29) omits Def. III.1 depolarizing-source hypothesis; refuted on |0>_A otimes |x_0>_B otimes |0>_E at b = 1/8.",
+      "supplemental": "s005"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.erratum_e005_eq24_floor_hoeffding_witness",
+      "note": "Disjoint witness for e005: p. 7 remark starting Eq. (24) inclusively at d = floor(m nu) violates Hoeffding's upper bound at m=1, p=0, nu=1/2.",
+      "supplemental": "s006"
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.faulty_bb84_qkd_finite_key_security_reduction",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (faulty_bb84_qkd_finite_key_security_reduction)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hHat_eq_binaryEntropyBit_min",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hHat_eq_binaryEntropyBit_min)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hHat_le_one",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hHat_le_one)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hHat_lt_one_of_lt_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hHat_lt_one_of_lt_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hHat_nonneg",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hHat_nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hadamardEntry_sq",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (hadamardEntry_sq)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hadamard_complete",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (hadamard_complete)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hadamard_orthonormal",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (hadamard_orthonormal)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hasDerivAt_binaryEntropyNat",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hasDerivAt_binaryEntropyNat)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hashExtractionKraus_isTP",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hashExtractionKraus_isTP)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hashExtractionMat_sum_eq_one",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (hashExtractionMat_sum_eq_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.hypergeom_mgf_le_sum_inv_sq",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (hypergeom_mgf_le_sum_inv_sq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.ideal_ideal_state_truncation",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (ideal_ideal_state_truncation)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma1_mub_min_entropy",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (lemma1_mub_min_entropy)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma1_superposition_min_entropy",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (lemma1_superposition_min_entropy)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma2_conditioning_smooth_min_entropy",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (lemma2_conditioning_smooth_min_entropy)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma2_cq_block_conditioning",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (lemma2_cq_block_conditioning)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy_unconditional",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (lemma3_bell_superposition_min_entropy_unconditional)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_unconditional_sampling_bound",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (lemma4_unconditional_sampling_bound)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.mBellOverlap_orthonormal_cols",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (mBellOverlap_orthonormal_cols)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.mBellOverlap_orthonormal_rows",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (mBellOverlap_orthonormal_rows)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.monotoneOn_binaryEntropyBit_Icc_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (monotoneOn_binaryEntropyBit_Icc_half)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.monotoneOn_hHat_nonneg",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (monotoneOn_hHat_nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.mstate_psd",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (mstate_psd)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.nBell_hadamard_overlap_eq_zero_of_ne",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (nBell_hadamard_overlap_eq_zero_of_ne)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.nHadamardAmp_sq",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (nHadamardAmp_sq)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.outcomeProb_nonneg",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (outcomeProb_nonneg)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.outcomeProb_sum_one",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (outcomeProb_sum_one)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.protocolChannel_apply_pure",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (protocolChannel_apply_pure)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.protocolChannel_isTP",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (protocolChannel_isTP)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.qkdRateKrawecEq35_eq_qkdRate_sqrt",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (qkdRateKrawecEq35_eq_qkdRate_sqrt)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_key_length_security",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (quantum_leftover_hashing_key_length_security)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_smooth_eq4",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (quantum_leftover_hashing_smooth_eq4)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_unsmoothed",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (quantum_leftover_hashing_unsmoothed)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.serfling_variance_sum_le",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (serfling_variance_sum_le)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.shannonEntropyBit_fin4_sub_pair_le",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (shannonEntropyBit_fin4_sub_pair_le)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.si_qrng_finite_key_security_reduction",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (si_qrng_finite_key_security_reduction)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.smoothMinEntropyTD_classical_leakage_chain_rule",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (smoothMinEntropyTD_classical_leakage_chain_rule)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.smoothMinEntropyTN_classical_leakage_chain_rule",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (smoothMinEntropyTN_classical_leakage_chain_rule)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.strictMonoOn_binaryEntropyBit_Icc_half",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (strictMonoOn_binaryEntropyBit_Icc_half)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_compl_eq_split_snd",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (subsetRelCount13_compl_eq_split_snd)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_eq_split_fst",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (subsetRelCount13_eq_split_fst)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_bad_mBellOverlap_sq_eq_binomTail",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (sum_bad_mBellOverlap_sq_eq_binomTail)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_nBellAmp_orthonormal",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (sum_nBellAmp_orthonormal)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_nHadamardAmp_complete",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (sum_nHadamardAmp_complete)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.sum_nHadamardAmp_orthonormal",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (sum_nHadamardAmp_orthonormal)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.superposPostMeasCQ_le_card_smul_decohered",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (superposPostMeasCQ_le_card_smul_decohered)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_concrete_exp_sqrt_schedule",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (tendsto_biased_eur_concrete_exp_sqrt_schedule)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_rate_corollary_III_1",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (tendsto_biased_eur_rate_corollary_III_1)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_vanishing_eps",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (tendsto_biased_eur_vanishing_eps)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_deltaParam_zero",
+      "note": "Filter.Tendsto finite-size parameter asymptotics for Theorem 2 & Corollary III.1 (tendsto_deltaParam_zero)."
+    },
+    {
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_nuParam",
+      "note": "Filter.Tendsto finite-size parameter asymptotics for Theorem 2 & Corollary III.1 (tendsto_nuParam)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qkdRate_asymp",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (tendsto_qkdRate_asymp)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qrngRate_asymp",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (tendsto_qrngRate_asymp)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tensorLeftStateKraus_apply",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (tensorLeftStateKraus_apply)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tensorLeftStateKraus_isTP",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (tensorLeftStateKraus_isTP)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.tensorLeftState_sum_eq_one",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (tensorLeftState_sum_eq_one)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur_unconditional",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (theorem2_biased_sampling_eur_unconditional)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_cqBlockMState_same",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_cqBlockMState_same)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_krausMap_le",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_krausMap_le)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_mstateKron_le",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_mstateKron_le)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_nonneg",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_nonneg)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_self",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_self)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceDist_triangle",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceDist_triangle)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceNorm_blockDiagMat",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceNorm_blockDiagMat)."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.traceNorm_krausMap_le",
+      "note": "Unconditional min-entropy Eq. (5), Lemma 1, and Lemma 3 (traceNorm_krausMap_le)."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.two_rpow_two_thirds_le_lemma2_radius",
+      "note": "Unconditional Bouman-Fehr Thm. 1, Lemma 2, and Theorem 2 biased sampling EUR (two_rpow_two_thirds_le_lemma2_radius)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.uniformKeyKraus_isTP",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (uniformKeyKraus_isTP)."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.uniformKeyMat_sum_eq_one",
+      "note": "Asymptotic AEP limits, single-copy Corollary III.1, leftover hashing Eq. (4), and Sec. IV SI-QRNG/BB84 security (uniformKeyMat_sum_eq_one)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.uniformSubsetDist_nonneg",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (uniformSubsetDist_nonneg)."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumInformation.Papers.BiasedEUR23.uniformSubsetDist_sum",
+      "note": "Unconditional Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4 (uniformSubsetDist_sum)."
+    }
+  ],
+  "title": "Entropic Uncertainty for Biased Measurements",
+  "venue": "arXiv preprint arXiv:2305.09753v1",
+  "year": "2023"
 }

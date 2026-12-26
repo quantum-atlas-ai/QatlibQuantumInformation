@@ -1,0 +1,214 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "boundary": "Proves formal Filter.Tendsto convergence across finite-size parameters, biased EUR rates, vanishing-error schedules, and both cryptographic protocol rates.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_deltaParam_zero": {
+              "coverage": "full",
+              "note": "Filter.Tendsto delta -> 0."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_nuParam": {
+              "coverage": "full",
+              "note": "Filter.Tendsto nu -> 4 b^2."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_concrete_exp_sqrt_schedule": {
+              "coverage": "full",
+              "note": "Concrete vanishing-error asymptotic schedule."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_biased_eur_rate_corollary_III_1": {
+              "coverage": "full",
+              "note": "Filter.Tendsto convergence to Corollary III.1 rate 1 - hHat(Q_X + 4 b^2)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qkdRate_asymp": {
+              "coverage": "full",
+              "note": "Filter.Tendsto faulty-device BB84 QKD asymptotic rate."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.tendsto_qrngRate_asymp": {
+              "coverage": "full",
+              "note": "Filter.Tendsto SI-QRNG asymptotic rate."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Formal Filter.Tendsto asymptotic limits for delta -> 0, nu -> 4 b^2, vanishing eps schedules, Corollary III.1 per-qubit rate 1 - hHat(Q_X + 4 b^2), and Sec. IV SI-QRNG & faulty-device BB84 QKD asymptotic key rates."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper analyzes biased basis measurements and sampling-based entropy bounds without gate-level quantum circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 are proved completely unconditionally from first principles (discharging all prior external hypotheses: Bouman-Fehr Thm. 1, Lemma 1, Lemma 2, Eq. 5, Eq. 4 leftover hashing, and EC leakage); confirmed errata e001-e005 are recorded via six strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma1_superposition_min_entropy": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 1 superposition min-entropy."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 3 Eq. (6) with zero external hypotheses."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_binary_sampling_tail_le": {
+              "coverage": "full",
+              "note": "First-principles Serfling / Bouman-Fehr Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_unconditional_sampling_bound": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 4 Eq. (13) 4-letter sampling bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.boumanFehr_theorem1_quantum_sampling": {
+              "coverage": "full",
+              "note": "Unconditional Bouman-Fehr quantum sampling Theorem 1."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma2_conditioning_smooth_min_entropy": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 2 CPTP conditioning."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur_unconditional": {
+              "coverage": "full",
+              "note": "Unconditional end-to-end Theorem 2 biased sampling EUR."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.corollary_III_1_single_copy_depolarizing": {
+              "coverage": "full",
+              "note": "Unconditional single-copy Corollary III.1 Eq. (29) under Def. III.1."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.faulty_bb84_qkd_finite_key_security_reduction": {
+              "coverage": "full",
+              "note": "End-to-end composable faulty-device BB84 QKD security reduction."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_smooth_eq4": {
+              "coverage": "full",
+              "note": "Unconditional Renner quantum leftover hashing Lemma Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.si_qrng_finite_key_security_reduction": {
+              "coverage": "full",
+              "note": "End-to-end composable SI-QRNG security reduction."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete unconditional proof of Krawec (2023): Eq. (5), Lemma 1, Lemma 3, Serfling / Bouman-Fehr hypergeometric sampling & Lemma 4, Bouman-Fehr quantum sampling Theorem 1, Lemma 2, Theorem 2 biased sampling EUR, single-copy Corollary III.1 under Def. III.1, Renner quantum leftover hashing Eq. (4), EC leakage chain rule, and Sec. IV SI-QRNG & BB84 QKD security reductions."
+    },
+    "resource": {
+      "boundary": "Proves unconditional composable finite-key security and exact asymptotic secret-key rates for both SI-QRNG and faulty-device BB84 QKD, including strict improvement at Krawec's Fig. 4/5 benchmark (b=1/10, Q_X=Q_Z=1/20, f_EC=6/5).",
+      "claims": {
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.asympQKDRate_positive_and_outperforms_standard_biased_bb84": {
+              "coverage": "full",
+              "note": "Strict positivity and outperformance over standard biased BB84 at Krawec's Fig. 4/5 benchmark."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.faulty_bb84_qkd_finite_key_security_reduction": {
+              "coverage": "full",
+              "note": "Composable faulty-device BB84 QKD finite-key rate security reduction."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.quantum_leftover_hashing_key_length_security": {
+              "coverage": "full",
+              "note": "Extractable secret-key length security from smooth min-entropy."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.si_qrng_finite_key_security_reduction": {
+              "coverage": "full",
+              "note": "Composable SI-QRNG finite-key rate security reduction."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Composable finite-key secret-key lengths and per-signal key-generation rates for SI-QRNG and faulty-device BB84 QKD protocols, including strict outperformance over standard biased BB84 (Sec. IV)."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. II.A Lemma 3 & Eqs. (5)-(8) prove H_inf(A|E) >= n(1 - hHat(Q)) unconditionally from Hamming-ball volume, Eq. (5), and Lemma 1."
+      },
+      "c002": {
+        "math": "Sec. III Lemma 4 & Eqs. (12)-(13) prove 4-letter to 2-letter sampling reduction inheriting the Serfling / Bouman-Fehr bound 2 exp(-delta^2 m(n+m)/(n+m+2))."
+      },
+      "c003": {
+        "asymptotic": "Sec. III Eqs. (15)-(16) characterize finite-size delta(m, n, eps) -> 0 and nu(m, b, eps) -> 4 b^2 scaling.",
+        "math": "Sec. III Theorem 2 & Eqs. (10), (14)-(28) prove the biased X_alpha quantum sampling EUR unconditionally via Bouman-Fehr Thm. 1, Lemma 2, and Hoeffding truncation."
+      },
+      "c004": {
+        "asymptotic": "Corollary III.1 & Sec. IV prove Filter.Tendsto convergence of finite-key biased EUR, SI-QRNG, and faulty-device BB84 QKD rates to their asymptotic limits.",
+        "math": "Sec. III.A & IV Corollary III.1 Eq. (29) prove per-qubit rate 1 - hHat(Q_X + 4 b^2) under Def. III.1 and composable SI-QRNG / faulty-device BB84 QKD security via quantum leftover hashing Eq. (4).",
+        "resource": "Sec. IV proves composable finite-key secret-key lengths & per-signal bit generation rates for SI-QRNG and faulty-device BB84 QKD (including strict outperformance over standard biased BB84)."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified trace-norm/CPTP contractivity, unconditional Eq. (5), Lemma 1, and unconditional Lemma 3 Eq. (6)."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified first-principles Serfling hypergeometric MGF, Bouman-Fehr Eq. (12), and unconditional Lemma 4 Eq. (13)."
+      },
+      "c003": {
+        "errata": [
+          "e001",
+          "e002",
+          "e005"
+        ],
+        "test": "Verified unconditional Bouman-Fehr Theorem 1, unconditional Lemma 2, and unconditional Theorem 2 with repaired nu_exact; confirmed Eq. (16) factor/sqrt typo e001, X_alpha-Bell sign typo e002, and Eq. (24) floor boundary e005."
+      },
+      "c004": {
+        "errata": [
+          "e003",
+          "e004"
+        ],
+        "test": "Verified Filter.Tendsto AEP limits, single-copy Corollary III.1 under Def. III.1, unconditional Renner leftover hashing Eq. (4), EC leakage chain rule, and composable SI-QRNG / faulty-device BB84 QKD security reductions; confirmed Eq. (32) +2 log(1/eps) sign typo e003 and Corollary III.1 omitted Def. III.1 boundary e004."
+      }
+    },
+    "contributions": {
+      "Sec. II.A, Lemma 3 & Eqs. (6)-(8), p. 3": [
+        "c001"
+      ],
+      "Sec. III, Lemma 4 & Eq. (13), p. 4": [
+        "c002"
+      ],
+      "Sec. III, Theorem 2 & Eqs. (14)-(28), pp. 4-6": [
+        "c003"
+      ],
+      "Sec. III.A & IV, Corollary III.1 & Eq. (29), pp. 6-9": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "paper_id": "BiasedEUR23",
+  "source_sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96"
+}

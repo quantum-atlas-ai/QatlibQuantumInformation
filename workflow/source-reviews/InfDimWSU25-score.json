@@ -1,0 +1,165 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact infinite-dimensional operator/form inequalities and leaves asymptotic MLE/sieve estimation rates as open discussion in Sec. 6.1."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c003 are proved unconditionally from first principles on concrete infinite-dimensional H = l^2(N) (discharging all prior abstract model hypotheses: Kadison-Schwarz, spectral norm-preservation, soundness, and complex-RLD dominance); confirmed errata e001-e004 are documented via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.lemma2_1_complex_pseudoInv": {
+              "coverage": "full",
+              "note": "Complex Lemma 2.1 pseudo-inverse."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.theorem2_2_complex_order_reversal": {
+              "coverage": "full",
+              "note": "Complex Theorem 2.2 order reversal."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.lemma2_1_real_pseudoInv": {
+              "coverage": "full",
+              "note": "Real Lemma 2.1 pseudo-inverse existence and polarization."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.theorem2_2_real_order_reversal": {
+              "coverage": "full",
+              "note": "Real Theorem 2.2 order reversal."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.section2_2_hilbert_factor_justification": {
+              "coverage": "full",
+              "note": "Sec. 2.2 Hilbert-space factored operator justification."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.concrete_complex_rld_dominance": {
+              "coverage": "full",
+              "note": "Unconditional complex-RLD dominance completing the paper's proof."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.concrete_theorem3_1_classical_cramer_rao": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 3.1 classical Cramer-Rao on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.concrete_theorem4_1_quantum_cramer_rao": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 4.1 quantum Cramer-Rao on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.kadison_schwarz_contraction": {
+              "coverage": "full",
+              "note": "Unconditional Kadison-Schwarz POVM contraction on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePVM.concrete_lemma4_2_spectral_norm_preservation": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 4.2 spectral PVM norm preservation."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.concrete_theorem4_3_sld_attainability": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 4.3 SLD attainability over concrete PVMs on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.sepHilbert_infinite_dimensional": {
+              "coverage": "full",
+              "note": "Proof that concrete model H = l^2(N) is genuinely infinite-dimensional."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.concrete_lemma5_3_wsu_error_nonneg": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 5.3 WSU error nonnegativity."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePOVM.concrete_theorem5_6_strengthened_wsu_uncertainty_DS": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 5.6 strengthened WSU uncertainty on D_theta^S."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.ConcretePVM.concrete_theorem5_5_wsu_soundness": {
+              "coverage": "full",
+              "note": "Unconditional Theorem 5.5 spectral-measure soundness."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.FiniteRankTangent.lemma5_2_dense_sld_range": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 5.2 dense SLD range."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.concrete_lemma5_1_sld_pseudoInv_eq_var": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 5.1 on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.concrete_lemma5_4_explicit_error_formula": {
+              "coverage": "full",
+              "note": "Unconditional Lemma 5.4 explicit error formula."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteModel.harmonic_oscillator_wsu_uncertainty": {
+              "coverage": "full",
+              "note": "Unbounded non-commuting thermal harmonic-oscillator (Q, P) WSU witness."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete unconditional formalization of Nogami (2025): Sec. 2 abstract real/complex pseudo-inverse forms (c001), concrete infinite-dimensional H = l^2(N) trace-class density model with unconditional Kadison-Schwarz, complex-RLD dominance, Theorems 3.1, 4.1, Lemma 4.2, and Theorem 4.3 (c002), and concrete tangent cores D_theta^S / D_{0,theta}, Lemmas 5.1-5.4, Theorem 5.5 soundness, Theorem 5.6 strengthened WSU uncertainty, and unbounded non-commuting thermal (Q, P) witnesses (c003)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. 2 Lemma 2.1, Theorem 2.2, and Sec. 2.2 construct unique real/complex pseudo-inverse forms J^+, prove order reversal J_1 <= J_2 => J_2^+ <= J_1^+, and prove Hilbert-space operator justification."
+      },
+      "c002": {
+        "math": "Secs. 3-4 Theorems 3.1, 4.1, Lemma 4.2, and Theorem 4.3 prove infinite-dimensional classical/quantum Cramer-Rao bounds, spectral norm preservation, and SLD attainability on concrete trace-class models."
+      },
+      "c003": {
+        "math": "Sec. 5 Lemmas 5.1-5.4 and Theorems 5.5-5.6 prove WSU error variance identity, dense SLD range, nonnegativity, spectral soundness, and the strengthened infinite-dimensional WSU error-error uncertainty relation."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [
+          "e002"
+        ],
+        "test": "Verified real & complex Lemma 2.1, Theorem 2.2, and Sec. 2.2 Hilbert justification; confirmed Sec. 2.2 Eqs. (20)-(22) missing lambda^{-1} typo e002."
+      },
+      "c002": {
+        "errata": [
+          "e003"
+        ],
+        "test": "Constructed concrete infinite-dimensional H = l^2(N) full-rank trace-class density model, proved unconditional Kadison-Schwarz, complex-RLD dominance, Theorems 3.1/4.1, Lemma 4.2, and Theorem 4.3 SLD attainability; confirmed Eq. (40) inverted domain inclusion typo e003."
+      },
+      "c003": {
+        "errata": [
+          "e001",
+          "e004"
+        ],
+        "test": "Proved unconditional Lemmas 5.1-5.4, Theorem 5.5 soundness, Theorem 5.6 strengthened WSU uncertainty on both D_{0,theta} and D_theta^S, and thermal harmonic-oscillator (Q, P) witness; confirmed Eqs. (109)-(111) real-vs-complex RLD proof gap e001 and Eq. (73) missing eigenvalue weight typo e004."
+      }
+    },
+    "contributions": {
+      "Sec. 2, Lemma 2.1, Theorem 2.2, Eqs. (2)-(26), pp. 3-7": [
+        "c001"
+      ],
+      "Sec. 3-4, Theorems 3.1, 4.1 & 4.3, Lemma 4.2, Eqs. (36)-(61), pp. 8-15": [
+        "c002"
+      ],
+      "Sec. 5, Lemmas 5.1-5.4, Theorems 5.5 & 5.6, Eqs. (62)-(111), pp. 15-22": [
+        "c003"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "paper_id": "InfDimWSU25",
+  "source_sha256": "36ae4945fb9fe1571531a854c48f854cfaff2c73c73827c47a6bb6354ccf27f1"
+}

@@ -1,0 +1,173 @@
+{
+  "dimensions": {
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact finite-N inequalities rather than asymptotic limit theorems."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "math": {
+      "boundary": "All mathematical claims c001-c004 across Secs. 2-5 are proved unconditionally from first principles (discharging all prior continuous-spectrum and relativistic gaps); visually verified PDF typos e001-e002 are recorded via strictly disjoint witnesses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9": {
+              "coverage": "full",
+              "note": "N-replica classical Cramer-Rao bound."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9": {
+              "coverage": "full",
+              "note": "Single-replica classical Cramer-Rao bound."
+            }
+          },
+          "extent": "full"
+        },
+        "c002": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14": {
+              "coverage": "full",
+              "note": "Product-state QFI additivity Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9": {
+              "coverage": "full",
+              "note": "Braunstein-Caves quantum Cramer-Rao bound Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov": {
+              "coverage": "full",
+              "note": "SLD Lyapunov equation Eq. (12)."
+            }
+          },
+          "extent": "full"
+        },
+        "c003": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31": {
+              "coverage": "full",
+              "note": "N-replica generalized Mandelstam-Tamm UR Eqs. (18), (19), (31)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26": {
+              "coverage": "full",
+              "note": "Pure-state saturation Eqs. (25)-(26)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17": {
+              "coverage": "full",
+              "note": "Unitary QFI bound <= 4 <(Delta h)^2>."
+            }
+          },
+          "extent": "full"
+        },
+        "c004": {
+          "core": true,
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.cont_cramer_rao_n_replicas": {
+              "coverage": "full",
+              "note": "Continuous-outcome N-replica Cramer-Rao bound."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.covariant_poincare_multiparameter_ur": {
+              "coverage": "full",
+              "note": "Sec. 5 covariant multiparameter Poincare Cramer-Rao matrix UR."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.freeParticle_time_energy_ur_eq156_184": {
+              "coverage": "full",
+              "note": "Sec. 4.3 free-particle elapsed time-energy UR & time POVM."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.harmonic_oscillator_phase_number_ur_eq137": {
+              "coverage": "full",
+              "note": "Sec. 4.2 harmonic-oscillator phase-number UR on l^2(N)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.infdim_pure_quantum_cramer_rao": {
+              "coverage": "full",
+              "note": "Infinite-dimensional pure-state quantum Cramer-Rao bound."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.lorentz_rotation_boost_spin_ur_eq206_208": {
+              "coverage": "full",
+              "note": "Sec. 5 Lorentz rotation/boost/spin URs Eqs. (206)-(208)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.poincare_lie_algebra_commutators": {
+              "coverage": "full",
+              "note": "Exact Poincare Lie algebra commutation relations."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.position_momentum_uncertainty_eq84_101": {
+              "coverage": "full",
+              "note": "Sec. 4.1 position-momentum UR & Gaussian/squeezed-vacuum saturation."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.spacetime_translation_invariant_interval_ur_eq195_197": {
+              "coverage": "full",
+              "note": "Sec. 5 Lorentz-invariant spacetime translation UR Eqs. (195)-(197)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.squeezed_vacuum_optimal_quadrature_eq123_134": {
+              "coverage": "full",
+              "note": "Sec. 4.1 squeezed-vacuum optimal quadrature Eqs. (123)-(134)."
+            }
+          },
+          "extent": "full"
+        }
+      },
+      "target": "Complete formalization of Braunstein, Caves, and Milburn (1996): Sec. 2 finite-dimensional Fisher/SLD/QCRB/Mandelstam-Tamm core (c001-c003) plus Secs. 3-5 continuous-outcome Cramer-Rao, infinite-dimensional pure-state QFI, position/momentum, phase/number, time/energy, and Lorentz-invariant Poincare-group uncertainty relations (c004)."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "extraction": {
+    "assertions": {
+      "c001": {
+        "math": "Sec. 2.1 Eqs. (8)-(10) prove unit-corrected classical Cramer-Rao and N-replica i.i.d. Fisher additivity."
+      },
+      "c002": {
+        "math": "Sec. 2.2 Eqs. (9), (11)-(14) construct the SLD solving the Lyapunov equation, prove Braunstein-Caves F(E) <= ds^2/dX^2, and prove product-state QFI additivity."
+      },
+      "c003": {
+        "math": "Secs. 2.3-2.4 Eqs. (15)-(19), (25)-(26), (31) prove unitary QFI <= 4 <(Delta h)^2>, pure-state saturation, and N-replica generalized Mandelstam-Tamm UR."
+      },
+      "c004": {
+        "math": "Secs. 3-5 Eqs. (32)-(208) prove continuous-outcome Cramer-Rao & infinite-dimensional pure-state QFI, nonrelativistic examples (position/momentum & squeezed vacuum, harmonic-oscillator phase/number & coherent states, time/energy & free-particle time POVM), and covariant multiparameter Lorentz-invariant Poincare-group URs."
+      }
+    },
+    "checks": {
+      "c001": {
+        "errata": [],
+        "test": "Verified classical Cramer-Rao and N-replica Fisher additivity Eqs. (8)-(10)."
+      },
+      "c002": {
+        "errata": [],
+        "test": "Verified SLD Lyapunov equation, QFI line elements, Braunstein-Caves QCRB, and Kronecker additivity Eqs. (9), (11)-(14)."
+      },
+      "c003": {
+        "errata": [],
+        "test": "Verified unitary QFI upper bound, pure-state saturation, and N-replica generalized Mandelstam-Tamm UR Eqs. (15)-(19), (25)-(26), (31)."
+      },
+      "c004": {
+        "errata": [
+          "e001",
+          "e002"
+        ],
+        "test": "Verified continuous-outcome Cramer-Rao, infinite-dimensional pure-state QFI, all three Sec. 4 continuous-spectrum examples, and Sec. 5 Minkowski/Lorentz/Poincare multiparameter URs; confirmed visually verified PDF typos Eq. (53) missing 1/N (e001) and Eq. (66) missing x (e002)."
+      }
+    },
+    "contributions": {
+      "Sec. 2.1, Eqs. (8)-(10), pp. 5-7": [
+        "c001"
+      ],
+      "Sec. 2.2, Eqs. (9), (11)-(14), pp. 7-10": [
+        "c002"
+      ],
+      "Secs. 2.3-2.4, Eqs. (15)-(19), (25)-(26), (31), pp. 10-16": [
+        "c003"
+      ],
+      "Secs. 3-4, pp. 16-39": [
+        "c004"
+      ]
+    },
+    "kind": "original_theory"
+  },
+  "library_commit": "d2d1a7423ce824d886e838f372f8a05ffbcd82db",
+  "paper_id": "GenMandelTamm96",
+  "source_sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c"
+}

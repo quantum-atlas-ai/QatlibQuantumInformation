@@ -154,10 +154,11 @@
     "claims": 4,
     "file": "metadata/papers/BiasedEUR23.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR"
+      "QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR",
+      "QatlibQuantumInformation.Papers.BiasedEUR23.QuantumSamplingAndQKDKeyRate"
     ],
-    "supplemental_results": 1,
-    "theorems": 17,
+    "supplemental_results": 6,
+    "theorems": 144,
     "title": "Entropic Uncertainty for Biased Measurements",
     "year": "2023"
   },
@@ -191,10 +192,11 @@
     "claims": 4,
     "file": "metadata/papers/CoherentTUR25.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR"
+      "QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR",
+      "QatlibQuantumInformation.Papers.CoherentTUR25.PathMeasureAndClassicalTURTransfer"
     ],
-    "supplemental_results": 1,
-    "theorems": 11,
+    "supplemental_results": 3,
+    "theorems": 178,
     "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
     "year": "2025"
   },
@@ -537,10 +539,11 @@
     "doi": "10.1006/aphy.1996.0040",
     "file": "metadata/papers/GenMandelTamm96.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.GenMandelTamm96.ContinuousExamplesAndPoincareUR",
       "QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm"
     ],
-    "supplemental_results": 0,
-    "theorems": 18,
+    "supplemental_results": 2,
+    "theorems": 80,
     "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
     "year": "1996"
   },
@@ -717,10 +720,11 @@
     "doi": "10.1093/ptep/ptaf137",
     "file": "metadata/papers/InfDimWSU25.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.InfDimWSU25.ConcreteTraceClassAndSpectralModel",
       "QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU"
     ],
-    "supplemental_results": 1,
-    "theorems": 55,
+    "supplemental_results": 5,
+    "theorems": 230,
     "title": "Extension of the Watanabe-Sagawa-Ueda uncertainty relation for measurement errors to infinite-dimensional systems",
     "year": "2025"
   },
@@ -796,10 +800,11 @@
     "file": "metadata/papers/JointMeasEUR15.json",
     "modules": [
       "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+      "QatlibQuantumInformation.Papers.JointMeasEUR15.KrishnaParthasarathyAndWernerSteering",
       "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample"
     ],
-    "supplemental_results": 3,
-    "theorems": 13,
+    "supplemental_results": 5,
+    "theorems": 106,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
   },
